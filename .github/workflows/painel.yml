@@ -76,31 +76,29 @@ jobs:
       - name: Há mudança nos dados?
         id: mudou
         run: |
-          # ignora a data de atualização: só publica se algum dado mudou
+          # compara só os arquivos do painel (CSV/JSON), ignorando a data de atualização;
+          # os Parquet de data-raw mudam de bytes a cada gravação mesmo sem mudança nos dados
           if [ "${{ inputs.publicar }}" != "true" ] && \
-             git diff --quiet -- dashboard/data-raw && \
              git diff --quiet -I '"atualizado_em"' -- dashboard/data; then
             echo "sim=false" >> "$GITHUB_OUTPUT"
           else
             echo "sim=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Quarto já instalado?
-        id: quarto
+      - name: Instala o Quarto (mesma versão usada localmente)
         if: steps.mudou.outputs.sim == 'true'
+        env:
+          QUARTO_VERSAO: "1.9.36"
         run: |
-          if command -v quarto >/dev/null; then quarto --version; echo "tem=true" >> "$GITHUB_OUTPUT";
-          else echo "tem=false" >> "$GITHUB_OUTPUT"; fi
-
-      - uses: quarto-dev/quarto-actions/setup@v2
-        if: steps.mudou.outputs.sim == 'true' && steps.quarto.outputs.tem != 'true'
-        with:
-          version: release
+          curl -fsSL "https://github.com/quarto-dev/quarto-cli/releases/download/v${QUARTO_VERSAO}/quarto-${QUARTO_VERSAO}-linux-amd64.tar.gz" \
+            | tar -xz -C "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/quarto-${QUARTO_VERSAO}/bin" >> "$GITHUB_PATH"
 
       - name: Renderiza o site
         if: steps.mudou.outputs.sim == 'true'
         run: |
           python3 -m pip install --quiet pillow   # imagens de compartilhamento (pre-render)
+          quarto --version
           quarto render
 
       - name: Publica
