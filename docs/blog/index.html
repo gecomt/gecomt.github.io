@@ -6,6 +6,7 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
+<meta name="description" content="Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho.">
 
 <title>Blog do GECOMT – GECOMT</title>
 <style>
@@ -47,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-975e726794ce811e14261b5ab5acfd7c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-6afa750bc46ac913084aa696afea455f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-b00cfc717ee21d418bb566114a12777e.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-6afa750bc46ac913084aa696afea455f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0441964e61f4c31353dc3933e0c73bb6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b2f406ef9f476743353262fdb7f07b90.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-0441964e61f4c31353dc3933e0c73bb6.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -87,41 +88,13 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-author','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-date","listing-title","listing-author","listing-image","listing-description","listing-categories"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-posts'] = new List('listing-posts', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-indice .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-project','listing-website','listing-syntax-highlighting','listing-respect-user-color-scheme','listing-format','listing-lang','listing-execute','listing-engines','listing-language','listing-title-block-banner','listing-toc-location','listing-author','listing-date-format','listing-citation','listing-google-scholar','listing-appendix-cite-as','listing-comments','listing-title','listing-date','listing-categories','listing-image','listing-aliases','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image-alt',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-author','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
       searchColumns: ["listing-project","listing-website","listing-syntax-highlighting","listing-respect-user-color-scheme","listing-format","listing-lang","listing-execute","listing-engines","listing-language","listing-title-block-banner","listing-toc-location","listing-author","listing-date-format","listing-citation","listing-google-scholar","listing-appendix-cite-as","listing-comments","listing-title","listing-date","listing-categories","listing-image","listing-aliases","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image-alt"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-indice'] = new List('listing-indice', options);
+    window['quarto-listings']['listing-posts'] = new List('listing-posts', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -180,20 +153,20 @@ window.Quarto = {
 </script>
 
 <link rel="alternate" type="application/rss+xml" title="GECOMT" href="index.xml" data-external="1"><meta property="og:title" content="Blog do GECOMT – GECOMT">
-<meta property="og:description" content="Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho">
+<meta property="og:description" content="Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho.">
 <meta property="og:image" content="https://gecomt.github.io/assets/images/gecomt-og.png">
 <meta property="og:site_name" content="GECOMT">
 <meta property="og:image:height" content="630">
 <meta property="og:image:width" content="1200">
 <meta name="twitter:title" content="Blog do GECOMT – GECOMT">
-<meta name="twitter:description" content="Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho">
+<meta name="twitter:description" content="Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho.">
 <meta name="twitter:image" content="https://gecomt.github.io/assets/images/gecomt-og.png">
 <meta name="twitter:image-height" content="630">
 <meta name="twitter:image-width" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 </head>
 
-<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-fixed nv-blog-indice quarto-light"><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -367,7 +340,7 @@ window.Quarto = {
   </script>
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top quarto-banner">
+  <header id="quarto-header" class="headroom fixed-top">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
@@ -445,338 +418,311 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<header id="title-block-header" class="quarto-title-block default page-columns page-full">
-  <div class="quarto-title-banner page-columns page-full">
-    <div class="quarto-title column-page-left">
-      <h1 class="title">Blog do GECOMT</h1>
-            <p class="subtitle lead">Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho</p>
-                      </div>
-  </div>
-    
-  
-  <div class="quarto-title-meta column-page-left">
-
-      
-    
-      
-    </div>
-    
-  
-  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <h5 class="quarto-listing-category-title">Categorias</h5><div class="quarto-listing-category category-default"><div class="category" data-category="">Todos <span class="quarto-category-count">(16)</span></div><div class="category" data-category="QW4lQzMlQkFuY2lv">Anúncio <span class="quarto-category-count">(2)</span></div><div class="category" data-category="Q2klQzMlQUFuY2lhJTIwZGUlMjBkYWRvcw==">Ciência de dados <span class="quarto-category-count">(6)</span></div><div class="category" data-category="RGFkb3MlMjBhYmVydG9z">Dados abertos <span class="quarto-category-count">(6)</span></div><div class="category" data-category="ZGF0YUNBR0VE">dataCAGED <span class="quarto-category-count">(4)</span></div><div class="category" data-category="ZGF0YVJBSVM=">dataRAIS <span class="quarto-category-count">(2)</span></div><div class="category" data-category="R0VDT01U">GECOMT <span class="quarto-category-count">(2)</span></div><div class="category" data-category="TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8=">Mercado de trabalho <span class="quarto-category-count">(6)</span></div><div class="category" data-category="UGFjb3Rlcw==">Pacotes <span class="quarto-category-count">(4)</span></div><div class="category" data-category="Ug==">R <span class="quarto-category-count">(12)</span></div></div></div>
+    
 <!-- main -->
-<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
+<main class="content page-columns page-full column-body" id="quarto-document-content"><header id="title-block-header" class="quarto-title-block"><h1 class="title display-7">Blog do GECOMT</h1></header>
 
 
+<header id="title-block-header">
 
 
+</header>
 
 
-<div id="listing-posts" class="quarto-listing quarto-listing-container-default">
+<div class="nv-blog-hero column-screen">
+<div class="nv-blog-hero-interno">
+<p><span class="nv-blog-sobretitulo">Blog</span></p>
+<section id="blog-do-gecomt" class="level1 nv-blog-titulo unlisted">
+<h1 class="nv-blog-titulo unlisted">Blog do GECOMT</h1>
+<p>Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho, escritos pelos integrantes do grupo.</p>
+<div class="nv-blog-acoes">
+  <a class="btn btn-gecomt btn-gecomt-gold" href="index.xml"><i class="bi bi-rss-fill"></i> Assinar o RSS</a>
+  <a class="btn btn-gecomt btn-gecomt-outline" href="../dashboard/"><i class="bi bi-bar-chart-line"></i> Painel do mercado de trabalho</a>
+</div>
+</section>
+</div>
+</div>
+<div id="listing-posts" class="column-page quarto-listing quarto-listing-container-custom">
 <div class="listing-actions-group">
-   <div class="input-group input-group-sm quarto-listing-sort">
-    <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
-    <select id="listing-posts-sort" class="form-select" aria-label="Ordenar por" onchange="window['quarto-listings']['listing-posts'].sort(this.options[this.selectedIndex].value, { order: this.options[this.selectedIndex].getAttribute('data-direction')})">
-      <option value="" disabled="" selected="" hidden="">Ordenar por</option>
-      <option value="index" data-direction="asc">Padrão</option>
-      <option value="listing-title" data-direction="asc">
-        Título
-      </option>
-      <option value="listing-date-sort" data-direction="asc">
-        Data - Mais antigo
-      </option>
-      <option value="listing-date-sort" data-direction="desc">
-        Data - O mais novo
-      </option>
-      <option value="listing-author" data-direction="asc">
-        Autor
-      </option>
-    </select>
-  </div>
     <div class="input-group input-group-sm quarto-listing-filter">
       <span class="input-group-text"><i class="bi bi-search"></i></span>
-      <input type="text" class="search form-control" placeholder="Filtro">
+      <input type="text" class="search form-control" placeholder="Buscar no blog">
     </div>
 </div>
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-categories="QW4lQzMlQkFuY2lvJTJDR0VDT01U" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794604895022" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="224">
-<div class="thumbnail"><a href="../blog/posts/2026-11-13-boas-vindas/index.html" class="no-external">
+<nav class="nv-temas" aria-label="Filtrar por tema">
+  <div class="quarto-listing-category nv-temas-lista">
+    <button type="button" class="category active" data-category="">Todos <span class="nv-qtd">8</span></button>
+    
+    <button type="button" class="category" data-category="Ug==">R <span class="nv-qtd">6</span></button>
+    
+    <button type="button" class="category" data-category="Q2klQzMlQUFuY2lhJTIwZGUlMjBkYWRvcw==">Ciência de dados <span class="nv-qtd">3</span></button>
+    
+    <button type="button" class="category" data-category="RGFkb3MlMjBhYmVydG9z">Dados abertos <span class="nv-qtd">3</span></button>
+    
+    <button type="button" class="category" data-category="TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8=">Mercado de trabalho <span class="nv-qtd">3</span></button>
+    
+    <button type="button" class="category" data-category="ZGF0YUNBR0VE">dataCAGED <span class="nv-qtd">2</span></button>
+    
+    <button type="button" class="category" data-category="UGFjb3Rlcw==">Pacotes <span class="nv-qtd">2</span></button>
+    
+    <button type="button" class="category" data-category="QW4lQzMlQkFuY2lv">Anúncio <span class="nv-qtd">1</span></button>
+    
+    <button type="button" class="category" data-category="ZGF0YVJBSVM=">dataRAIS <span class="nv-qtd">1</span></button>
+    
+    <button type="button" class="category" data-category="R0VDT01U">GECOMT <span class="nv-qtd">1</span></button>
+    
+  </div>
+</nav>
 
-<img loading="lazy" src="../blog/posts/2026-11-13-boas-vindas/thumbnail.png" class="thumbnail-image" alt="Cartão com o título Boas-vindas ao blog do GECOMT sobre fundo azul institucional.">
+<div class="list nv-grade">
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2026-11-13-boas-vindas/index.html" class="no-external">Boas-vindas ao blog do GECOMT</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('QW4lQzMlQkFuY2lv'); return false;">Anúncio</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('R0VDT01U'); return false;">GECOMT</div>
-
+  <article data-index="0" data-categories="QW4lQzMlQkFuY2lvJTJDR0VDT01U" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794604895022" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="224">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-boas-vindas/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-boas-vindas/thumbnail.png" alt="Cartão com o título Boas-vindas ao blog do GECOMT sobre fundo azul institucional." loading="eager" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        <span class="nv-selo">Mais recente</span>
+        
+        <p class="nv-cartao-temas listing-categories">Anúncio · GECOMT</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Boas-vindas ao blog do GECOMT</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O Grupo de Estudos sobre Contabilidade e Mercado de Trabalho inaugura um espaço para divulgar
+pesquisas, tutoriais com dados abertos e reflexões sobre temas contábeis e trabalhistas.
 </div>
-<div class="delink listing-description"><a href="../blog/posts/2026-11-13-boas-vindas/index.html" class="no-external">
-<p>O Grupo de Estudos sobre Contabilidade e Mercado de Trabalho inaugura um espaço para divulgar pesquisas, tutoriais com dados abertos e reflexões sobre temas contábeis e trabalhistas.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2026-11-13-boas-vindas/index.html" class="no-external">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-<div class="listing-author">
-Equipe GECOMT
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
-<div class="thumbnail"><a href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="no-external">
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Equipe GECOMT</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<img loading="lazy" src="../blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" class="thumbnail-image" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote.">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="no-external">Conheça o dataCAGED: microdados do CAGED direto no DuckDB</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YUNBR0VE'); return false;">dataCAGED</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGFjb3Rlcw=='); return false;">Pacotes</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGFkb3MlMjBhYmVydG9z'); return false;">Dados abertos</div>
-
+  <article data-index="1" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote." loading="eager" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">dataCAGED · Pacotes · R</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Conheça o dataCAGED: microdados do CAGED direto no DuckDB</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o
+trabalho de baixar, ler e organizar os microdados do CAGED.
 </div>
-<div class="delink listing-description"><a href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="no-external">
-<p>O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o trabalho de baixar, ler e organizar os microdados do CAGED.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="no-external">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-<div class="listing-author">
-Equipe GECOMT
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-categories="ZGF0YVJBSVMlMkNQYWNvdGVzJTJDUiUyQ0RhZG9zJTIwYWJlcnRvcyUyQ01lcmNhZG8lMjBkZSUyMHRyYWJhbGhv" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
-<div class="thumbnail"><a href="../blog/posts/2026-11-13-conheca-o-datarais/index.html" class="no-external">
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Equipe GECOMT</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<img loading="lazy" src="../blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png" class="thumbnail-image" alt="Cartão com o título Conheça o dataRAIS e o logo hexagonal do pacote.">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2026-11-13-conheca-o-datarais/index.html" class="no-external">Conheça o dataRAIS: quatro décadas de RAIS em R</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YVJBSVM='); return false;">dataRAIS</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGFjb3Rlcw=='); return false;">Pacotes</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGFkb3MlMjBhYmVydG9z'); return false;">Dados abertos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8='); return false;">Mercado de trabalho</div>
-
+  <article data-index="2" data-categories="ZGF0YVJBSVMlMkNQYWNvdGVzJTJDUiUyQ0RhZG9zJTIwYWJlcnRvcyUyQ01lcmNhZG8lMjBkZSUyMHRyYWJhbGhv" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-conheca-o-datarais/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png" alt="Cartão com o título Conheça o dataRAIS e o logo hexagonal do pacote." loading="eager" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">dataRAIS · Pacotes · R</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Conheça o dataRAIS: quatro décadas de RAIS em R</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas
+entre leiautes e consultas rápidas em DuckDB.
 </div>
-<div class="delink listing-description"><a href="../blog/posts/2026-11-13-conheca-o-datarais/index.html" class="no-external">
-<p>O novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas entre leiautes e consultas rápidas em DuckDB.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2026-11-13-conheca-o-datarais/index.html" class="no-external">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-<div class="listing-author">
-Equipe GECOMT
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="3" data-categories="ZGF0YUNBR0VEJTJDTWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8lMkNEYWRvcyUyMGFiZXJ0b3MlMkNS" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597514000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="336">
-<div class="thumbnail"><a href="../blog/posts/2026-11-13-microdados-novo-caged/index.html" class="no-external">
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Equipe GECOMT</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<img loading="lazy" src="../blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png" class="thumbnail-image" alt="Cartão com o título Microdados do Novo CAGED: primeiros passos em R.">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2026-11-13-microdados-novo-caged/index.html" class="no-external">Microdados do Novo CAGED: primeiros passos em R</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YUNBR0VE'); return false;">dataCAGED</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8='); return false;">Mercado de trabalho</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGFkb3MlMjBhYmVydG9z'); return false;">Dados abertos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
+  <article data-index="3" data-categories="ZGF0YUNBR0VEJTJDTWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8lMkNEYWRvcyUyMGFiZXJ0b3MlMkNS" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597514000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="336">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-microdados-novo-caged/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png" alt="Cartão com o título Microdados do Novo CAGED: primeiros passos em R." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">dataCAGED · Mercado de trabalho · Dados abertos</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Microdados do Novo CAGED: primeiros passos em R</h3>
+        
+        <div class="nv-cartao-resumo listing-description">Roteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote
+dataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do Norte.
 </div>
-<div class="delink listing-description"><a href="../blog/posts/2026-11-13-microdados-novo-caged/index.html" class="no-external">
-<p>Roteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote dataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do Norte.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2026-11-13-microdados-novo-caged/index.html" class="no-external">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-<div class="listing-author">
-Equipe GECOMT
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="4" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723604400000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="141">
-<div class="thumbnail"><a href="../blog/posts/2024-08-14-treinamento-r-rstudio/index.html" class="no-external">
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Equipe GECOMT</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<img loading="lazy" src="../blog/posts/2024-08-14-treinamento-r-rstudio/treinamento.webp" class="thumbnail-image">
+  <article data-index="4" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723604400000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="1" data-listing-word-count-sort="141">
+    <a class="nv-cartao" href="../blog/posts/2024-08-14-treinamento-r-rstudio/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2024-08-14-treinamento-r-rstudio/treinamento.webp" alt="" loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">R · Ciência de dados</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Treinamento: R e Rstudio</h3>
+        
+        <div class="nv-cartao-resumo listing-description">Durante o treinamento, discutimos três pontos principais. Primeiro, abordamos a instalação do R, RStudio e RTools. O R é a base para a programação, enquanto o RStudio…</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Alexsandro Prado</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2024-08-14">14 de agosto de 2024</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>1 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2024-08-14-treinamento-r-rstudio/index.html" class="no-external">Treinamento: R e Rstudio</a>
-</h3>
-<div class="listing-categories">
+  <article data-index="5" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="512">
+    <a class="nv-cartao" href="../blog/posts/2024-08-11-boas-praticas-r/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2024-08-11-boas-praticas-r/boaspraticasr.webp" alt="" loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">R · Ciência de dados</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Boas práticas no Uso do R - parte I</h3>
+        
+        <div class="nv-cartao-resumo listing-description">Trabalhar com o R de maneira eficiente e organizada é essencial para garantir a reprodutibilidade e a manutenção do seu código ao longo do tempo. Uma das principais boas…<code></code></div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Alexsandro Prado</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2024-08-11">11 de agosto de 2024</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>3 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
+  <article data-index="6" data-categories="TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="663">
+    <a class="nv-cartao" href="../blog/posts/2024-08-11-contador-mercado-trabalho/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2024-08-11-contador-mercado-trabalho/contadortrabalho.webp" alt="" loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">Mercado de trabalho</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">O Contador e o Mercado de Trabalho</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O contador é um profissional fundamental no mundo dos negócios, desempenhando um papel crucial em diversas áreas que vão muito além da simples escrituração contábil. Com a…</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Alexsandro Prado</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2024-08-11">11 de agosto de 2024</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>4 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('Q2klQzMlQUFuY2lhJTIwZGUlMjBkYWRvcw=='); return false;">Ciência de dados</div>
-
-</div>
-<div class="delink listing-description"><a href="../blog/posts/2024-08-14-treinamento-r-rstudio/index.html" class="no-external">
-Durante o treinamento, discutimos três pontos principais. Primeiro, abordamos a instalação do R, RStudio e RTools. O R é a base para a programação, enquanto o RStudio…
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2024-08-14-treinamento-r-rstudio/index.html" class="no-external">
-<div class="listing-date">
-14 de agosto de 2024
-</div>
-<div class="listing-author">
-Alexsandro Prado
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="5" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="3" data-listing-word-count-sort="512">
-<div class="thumbnail"><a href="../blog/posts/2024-08-11-boas-praticas-r/index.html" class="no-external">
-
-<img loading="lazy" src="../blog/posts/2024-08-11-boas-praticas-r/boaspraticasr.webp" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2024-08-11-boas-praticas-r/index.html" class="no-external">Boas práticas no Uso do R - parte I</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2klQzMlQUFuY2lhJTIwZGUlMjBkYWRvcw=='); return false;">Ciência de dados</div>
-
-</div>
-<div class="delink listing-description"><a href="../blog/posts/2024-08-11-boas-praticas-r/index.html" class="no-external">
-Trabalhar com o R de maneira eficiente e organizada é essencial para garantir a reprodutibilidade e a manutenção do seu código ao longo do tempo. Uma das principais boas…<code></code>
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2024-08-11-boas-praticas-r/index.html" class="no-external">
-<div class="listing-date">
-11 de agosto de 2024
-</div>
-<div class="listing-author">
-Alexsandro Prado
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="6" data-categories="TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="4" data-listing-word-count-sort="663">
-<div class="thumbnail"><a href="../blog/posts/2024-08-11-contador-mercado-trabalho/index.html" class="no-external">
-
-<img loading="lazy" src="../blog/posts/2024-08-11-contador-mercado-trabalho/contadortrabalho.webp" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2024-08-11-contador-mercado-trabalho/index.html" class="no-external">O Contador e o Mercado de Trabalho</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8='); return false;">Mercado de trabalho</div>
-
-</div>
-<div class="delink listing-description"><a href="../blog/posts/2024-08-11-contador-mercado-trabalho/index.html" class="no-external">
-O contador é um profissional fundamental no mundo dos negócios, desempenhando um papel crucial em diversas áreas que vão muito além da simples escrituração contábil. Com a…
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2024-08-11-contador-mercado-trabalho/index.html" class="no-external">
-<div class="listing-date">
-11 de agosto de 2024
-</div>
-<div class="listing-author">
-Alexsandro Prado
-</div>
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="7" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="973">
-<div class="thumbnail"><a href="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html" class="no-external">
-
-<img loading="lazy" src="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/rinstalacao.webp" class="thumbnail-image">
-
-</a></div>
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html" class="no-external">Instalação do R, RStudio e Rtools no Windows</a>
-</h3>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Q2klQzMlQUFuY2lhJTIwZGUlMjBkYWRvcw=='); return false;">Ciência de dados</div>
+  <article data-index="7" data-categories="UiUyQ0NpJUMzJUFBbmNpYSUyMGRlJTIwZGFkb3M=" data-listing-date-sort="1723345200000" data-listing-file-modified-sort="1794597936000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="5" data-listing-word-count-sort="973">
+    <a class="nv-cartao" href="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/rinstalacao.webp" alt="" loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        
+        <p class="nv-cartao-temas listing-categories">R · Ciência de dados</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Instalação do R, RStudio e Rtools no Windows</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O R permite manipular, analisar e visualizar dados, desde a escrita de pequenas linhas de código até o desenvolvimento de programas completos. Ele é uma versão de código…</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author">Alexsandro Prado</span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="2024-08-11">11 de agosto de 2024</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>5 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
 </div>
-<div class="delink listing-description"><a href="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html" class="no-external">
-O R permite manipular, analisar e visualizar dados, desde a escrita de pequenas linhas de código até o desenvolvimento de programas completos. Ele é uma versão de código…
-</a></div>
-</div>
-<div class="metadata">
-<a href="../blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html" class="no-external">
-<div class="listing-date">
-11 de agosto de 2024
-</div>
-<div class="listing-author">
-Alexsandro Prado
-</div>
-</a>
-</div>
-</div>
-</div>
-<div class="listing-no-matching d-none">Sem itens correspondentes</div>
-</div>
-<div id="listing-indice" class="quarto-listing quarto-listing-container-custom">
+
 <script type="application/json" id="nv-indice-posts">[{"t":"Boas-vindas ao blog do GECOMT","u":"/blog/posts/2026-11-13-boas-vindas/","d":"2026-11-13","c":["Anúncio","GECOMT"],"i":"/blog/posts/2026-11-13-boas-vindas/thumbnail.png"},{"t":"Conheça o dataCAGED: microdados do CAGED direto no DuckDB","u":"/blog/posts/2026-11-13-conheca-o-datacaged/","d":"2026-11-13","c":["dataCAGED","Pacotes","R","Dados abertos"],"i":"/blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png"},{"t":"Conheça o dataRAIS: quatro décadas de RAIS em R","u":"/blog/posts/2026-11-13-conheca-o-datarais/","d":"2026-11-13","c":["dataRAIS","Pacotes","R","Dados abertos","Mercado de trabalho"],"i":"/blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png"},{"t":"Microdados do Novo CAGED: primeiros passos em R","u":"/blog/posts/2026-11-13-microdados-novo-caged/","d":"2026-11-13","c":["dataCAGED","Mercado de trabalho","Dados abertos","R"],"i":"/blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png"},{"t":"Treinamento: R e Rstudio","u":"/blog/posts/2024-08-14-treinamento-r-rstudio/","d":"2024-08-14","c":["R","Ciência de dados"],"i":"/blog/posts/2024-08-14-treinamento-r-rstudio/treinamento.webp"},{"t":"Boas práticas no Uso do R - parte I","u":"/blog/posts/2024-08-11-boas-praticas-r/","d":"2024-08-11","c":["R","Ciência de dados"],"i":"/blog/posts/2024-08-11-boas-praticas-r/boaspraticasr.webp"},{"t":"O Contador e o Mercado de Trabalho","u":"/blog/posts/2024-08-11-contador-mercado-trabalho/","d":"2024-08-11","c":["Mercado de trabalho"],"i":"/blog/posts/2024-08-11-contador-mercado-trabalho/contadortrabalho.webp"},{"t":"Instalação do R, RStudio e Rtools no Windows","u":"/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/","d":"2024-08-11","c":["R","Ciência de dados"],"i":"/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/rinstalacao.webp"}]</script>
-<div class="listing-no-matching d-none">Sem itens correspondentes</div>
+<div class="listing-no-matching d-none">Nenhum post encontrado.</div>
 </div>
 
 

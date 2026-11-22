@@ -1,0 +1,77 @@
+<%
+// Listagem do blog do GECOMT: barra de temas, cartões (o primeiro em destaque)
+// e índice em JSON usado nos posts ("Leia também", em assets/js/posts.js).
+const abs = (p) => p ? ("/" + String(p).replace(/^\.?\//, "").replace(/\.qmd$/, ".html").replace(/index\.html$/, "")) : "";
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const autores = (a) => Array.isArray(a) ? a.join(", ") : (a || "");
+const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+// a listagem usa date-format YYYY-MM-DD; aqui a data é escrita por extenso
+const dataBR = (iso) => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+  return m ? `${parseInt(m[3], 10)} de ${MESES[parseInt(m[2], 10) - 1]} de ${m[1]}` : (iso || "");
+};
+const minutos = (it) => {
+  const n = parseInt(it["reading-time"], 10);
+  return Number.isFinite(n) && n > 0 ? `${n} min de leitura` : "";
+};
+
+// Contagem de posts por tema (categorias)
+const contagem = new Map();
+for (const it of items) for (const c of (it.categories || [])) contagem.set(c, (contagem.get(c) || 0) + 1);
+const temas = [...contagem.entries()].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], "pt-BR"));
+
+const indice = items.map(it => ({
+  t: it.title || "",
+  u: abs(it.path),
+  d: it.date || "",
+  c: it.categories || [],
+  i: it.image ? abs(it.image) : ""
+}));
+%>
+```{=html}
+<nav class="nv-temas" aria-label="Filtrar por tema">
+  <div class="quarto-listing-category nv-temas-lista">
+    <button type="button" class="category active" data-category="">Todos <span class="nv-qtd"><%= items.length %></span></button>
+    <% for (const [tema, n] of temas) { %>
+    <button type="button" class="category" data-category="<%= utils.b64encode(tema) %>"><%= esc(tema) %> <span class="nv-qtd"><%= n %></span></button>
+    <% } %>
+  </div>
+</nav>
+
+<div class="list nv-grade">
+<% items.forEach((item, i) => { %>
+  <article <%= metadataAttrs(item) %>>
+    <a class="nv-cartao" href="<%- item.path %>">
+      <div class="nv-cartao-img">
+        <% if (item.image) { %>
+        <img src="<%- item.image %>" alt="<%= esc(item['image-alt'] || '') %>" loading="<%= i < 3 ? 'eager' : 'lazy' %>" class="listing-image">
+        <% } else { %>
+        <span class="nv-cartao-sem-img" aria-hidden="true">GECOMT</span>
+        <% } %>
+      </div>
+      <div class="nv-cartao-corpo">
+        <% if (i === 0) { %><span class="nv-selo">Mais recente</span><% } %>
+        <% if (item.categories && item.categories.length) { %>
+        <p class="nv-cartao-temas listing-categories"><%= item.categories.slice(0, 3).map(esc).join(" · ") %></p>
+        <% } %>
+        <h3 class="nv-cartao-titulo listing-title no-anchor"><%= esc(item.title) %></h3>
+        <% if (item.description) { %>
+        <div class="nv-cartao-resumo listing-description"><%= item.description %></div>
+        <% } %>
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <span class="listing-author"><%= esc(autores(item.author)) %></span>
+            <span class="nv-sep" aria-hidden="true">·</span>
+            <time class="listing-date" datetime="<%- item.date %>"><%= dataBR(item.date) %></time>
+            <% if (minutos(item)) { %><span class="nv-sep" aria-hidden="true">·</span><span><%= minutos(item) %></span><% } %>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
+<% }) %>
+</div>
+
+<script type="application/json" id="nv-indice-posts"><%= JSON.stringify(indice).replace(/</g, "\\u003c") %></script>
+```
