@@ -85,10 +85,17 @@ jobs:
             echo "sim=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: quarto-dev/quarto-actions/setup@v2
+      - name: Quarto já instalado?
+        id: quarto
         if: steps.mudou.outputs.sim == 'true'
+        run: |
+          if command -v quarto >/dev/null; then quarto --version; echo "tem=true" >> "$GITHUB_OUTPUT";
+          else echo "tem=false" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.mudou.outputs.sim == 'true' && steps.quarto.outputs.tem != 'true'
         with:
-          version: 1.9.36
+          version: release
 
       - name: Renderiza o site
         if: steps.mudou.outputs.sim == 'true'
