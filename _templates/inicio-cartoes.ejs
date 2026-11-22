@@ -1,0 +1,46 @@
+<%
+// Últimas publicações na página inicial: mesmos cartões do blog, sem destaque.
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const MESES = ["janeiro","fevereiro","março","abril","maio","junho","julho","agosto","setembro","outubro","novembro","dezembro"];
+const dataBR = (iso) => {
+  const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(iso || ""));
+  return m ? `${parseInt(m[3], 10)} de ${MESES[parseInt(m[2], 10) - 1]} de ${m[1]}` : (iso || "");
+};
+const minutos = (it) => {
+  const n = parseInt(it["reading-time"], 10);
+  return Number.isFinite(n) && n > 0 ? `${n} min de leitura` : "";
+};
+%>
+```{=html}
+<div class="list nv-grade nv-grade-simples">
+<% items.forEach((item, i) => { %>
+  <article <%= metadataAttrs(item) %>>
+    <a class="nv-cartao" href="<%- item.path %>">
+      <div class="nv-cartao-img">
+        <% if (item.image) { %>
+        <img src="<%- item.image %>" alt="<%= esc(item['image-alt'] || '') %>" loading="lazy" class="listing-image">
+        <% } else { %>
+        <span class="nv-cartao-sem-img" aria-hidden="true">GECOMT</span>
+        <% } %>
+      </div>
+      <div class="nv-cartao-corpo">
+        <% if (item.categories && item.categories.length) { %>
+        <p class="nv-cartao-temas listing-categories"><%= item.categories.slice(0, 3).map(esc).join(" · ") %></p>
+        <% } %>
+        <h3 class="nv-cartao-titulo listing-title no-anchor"><%= esc(item.title) %></h3>
+        <% if (item.description) { %>
+        <div class="nv-cartao-resumo listing-description"><%= item.description %></div>
+        <% } %>
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="<%- item.date %>"><%= dataBR(item.date) %></time>
+            <% if (minutos(item)) { %><span class="nv-sep" aria-hidden="true">·</span><span><%= minutos(item) %></span><% } %>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
+<% }) %>
+</div>
+```

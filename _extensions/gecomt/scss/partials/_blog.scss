@@ -326,10 +326,20 @@ h3.nv-cartao-titulo {
   gap: .1rem .4rem;
 }
 
+.nv-grade-simples { grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); }
+
 .nv-cartao .listing-author,
 .nv-cartao .listing-author + .nv-sep { display: none; }
 
+.nv-cartao-rodape { position: relative; }
+.nv-cartao-meta { white-space: nowrap; }
+
 .nv-cartao-ler {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding-left: .6rem;
+  background: $nv-cartao-bg;
   flex: 0 0 auto;
   font-weight: 600;
   color: $nv-tema;
@@ -340,7 +350,7 @@ h3.nv-cartao-titulo {
 
 // ---------- Destaque: primeiro cartão visível ----------
 @media (min-width: 900px) {
-  .nv-grade > article:first-child {
+  .nv-grade:not(.nv-grade-simples) > article:first-child {
     grid-column: 1 / -1;
 
     .nv-cartao { flex-direction: row; }
@@ -355,7 +365,8 @@ h3.nv-cartao-titulo {
     h3.nv-cartao-titulo { font-size: clamp(1.45rem, 2.2vw, 1.9rem); line-height: 1.2; margin-bottom: .9rem; }
     .nv-cartao-resumo { font-size: 1rem; -webkit-line-clamp: 3; }
     .nv-cartao-rodape { margin-top: 1.2rem; font-size: .84rem; }
-    .nv-cartao-ler { opacity: 1; transform: none; }
+    .nv-cartao-ler { opacity: 1; transform: none; position: static; }
+    .nv-cartao-meta { white-space: normal; }
     .nv-selo { display: inline-block; }
     .listing-author { display: block; flex-basis: 100%; font-weight: 600; color: $nv-texto; }
   }

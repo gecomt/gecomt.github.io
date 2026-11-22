@@ -1,0 +1,20 @@
+<%
+// Números do grupo calculados a partir dos posts do blog (atualizam a cada renderização).
+const temas = new Set();
+const anos = new Set();
+for (const it of items) {
+  for (const c of (it.categories || [])) temas.add(c);
+  const m = /^(\d{4})/.exec(String(it.date || ""));
+  if (m) anos.add(m[1]);
+}
+const p = templateParams || {};
+const desde = anos.size ? Math.min(...[...anos].map(Number)) : "";
+%>
+```{=html}
+<ul class="nv-numeros">
+  <li><strong><%= items.length %></strong><span>publicações no blog</span></li>
+  <li><strong><%= temas.size %></strong><span>temas abordados</span></li>
+  <li><strong><%= p.pacotes || 2 %></strong><span>pacotes R abertos</span></li>
+  <li><strong><%= p["anos-rais"] || 41 %></strong><span>anos de RAIS acessíveis</span></li>
+</ul>
+```

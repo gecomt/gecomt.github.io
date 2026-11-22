@@ -115,3 +115,65 @@ body.gecomt-home .cta {
   h2 { color: #fff; border: none !important; margin-top: 0; }
   p { color: $gecomt-silver; }
 }
+
+// ---------- Números do grupo (no cabeçalho) ----------
+body.gecomt-home .nv-numeros {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 2.2rem;
+  padding: 1.4rem 0 0;
+  margin: 1.8rem 0 0;
+  border-top: 1px solid rgba(255,255,255,.14);
+  li { display: flex; flex-direction: column; }
+  strong { font: 700 1.7rem/1.1 $headings-font-family; color: $gecomt-gold; }
+  span { color: $gecomt-silver; font-size: .85rem; }
+}
+
+// ---------- O mercado de trabalho agora ----------
+body.gecomt-home .nv-agora { padding-bottom: 1rem; }
+
+.nv-indicadores {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  @media (max-width: 991.98px) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+}
+
+.nv-ind {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  padding: 1.15rem 1.2rem 1.1rem;
+  border-radius: 1rem;
+  text-decoration: none !important;
+  color: inherit !important;
+  background: if($is-dark, #10253F, #fff);
+  border: 1px solid if($is-dark, #22395A, #E3E8EF);
+  border-top: 4px solid $gecomt-gold;
+  box-shadow: if($is-dark, none, 0 4px 18px rgba($gecomt-navy, .06));
+  transition: transform .18s ease, box-shadow .18s ease;
+  &:hover { transform: translateY(-3px); box-shadow: 0 12px 28px rgba($gecomt-navy, .14); }
+
+  .nv-ind-rot { font-size: .85rem; font-weight: 600; color: if($is-dark, #C9D2DC, $gecomt-slate); .bi { color: if($is-dark, $gecomt-gold, $gecomt-navy-light); margin-right: .2rem; } }
+  .nv-ind-val { font: 700 2rem/1.1 $headings-font-family; color: if($is-dark, #fff, $gecomt-navy); font-variant-numeric: tabular-nums; }
+  .nv-ind-var { font-size: .84rem; font-weight: 600; min-height: 1.2em; color: if($is-dark, #C9D2DC, $gecomt-slate);
+    &.nv-bom { color: if($is-dark, #3ec28f, #137a52); }
+    &.nv-ruim { color: if($is-dark, #ef7b7b, #b4232a); }
+  }
+  .nv-ind-ref { margin-top: auto; padding-top: .4rem; font-size: .76rem; color: if($is-dark, #A9B3BE, $gecomt-slate); }
+}
+
+.nv-indicadores:not(.nv-carregado) .nv-ind-val { color: transparent; background: if($is-dark, #163152, $gecomt-mist); border-radius: .4rem; width: 60%; }
+
+.nv-agora-rodape {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem;
+  margin-top: 1rem;
+  font-size: .85rem;
+  color: $text-muted;
+  a { font-weight: 600; text-decoration: none; }
+}

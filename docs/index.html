@@ -48,9 +48,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-975e726794ce811e14261b5ab5acfd7c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-ff3406ded2b15dd093a7c031b520d7fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b13bb6d91b39138f6ec345ba4236b008.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-ff3406ded2b15dd093a7c031b520d7fd.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b72ac5247e4677c583b029e19644f158.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-373f9bc8586a1c3c9ddb157357fbbc0f.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-b72ac5247e4677c583b029e19644f158.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,13 +88,41 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-syntax-highlighting","listing-respect-user-color-scheme","listing-format","listing-lang","listing-execute","listing-engines","listing-language","listing-title-block-banner","listing-toc-location","listing-author","listing-date-format","listing-citation","listing-google-scholar","listing-appendix-cite-as","listing-comments","listing-title","listing-date","listing-categories","listing-image","listing-aliases","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image-alt"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
     window['quarto-listings']['listing-ultimos-posts'] = new List('listing-ultimos-posts', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-numeros-grupo .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-project','listing-website','listing-syntax-highlighting','listing-respect-user-color-scheme','listing-format','listing-lang','listing-execute','listing-engines','listing-language','listing-title-block-banner','listing-toc-location','listing-author','listing-date-format','listing-citation','listing-google-scholar','listing-appendix-cite-as','listing-comments','listing-title','listing-date','listing-categories','listing-image','listing-aliases','listing-path','listing-outputHref','listing-date-modified','listing-description','listing-filename','listing-file-modified','listing-reading-time','listing-word-count','listing-image-alt',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
+      
+      searchColumns: ["listing-project","listing-website","listing-syntax-highlighting","listing-respect-user-color-scheme","listing-format","listing-lang","listing-execute","listing-engines","listing-language","listing-title-block-banner","listing-toc-location","listing-author","listing-date-format","listing-citation","listing-google-scholar","listing-appendix-cite-as","listing-comments","listing-title","listing-date","listing-categories","listing-image","listing-aliases","listing-path","listing-outputHref","listing-date-modified","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count","listing-image-alt"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-numeros-grupo'] = new List('listing-numeros-grupo', options);
 
     if (window['quarto-listing-loaded']) {
       window['quarto-listing-loaded']();
@@ -455,11 +483,54 @@ window.Quarto = {
 <div class="hero-actions">
 <p><a href="./blog/index.html" class="btn btn-gecomt btn-gecomt-gold" role="button">Leia o blog</a> <a href="./sobre.html" class="btn btn-gecomt btn-gecomt-outline" role="button">Conheça o grupo</a></p>
 </div>
+<div id="listing-numeros-grupo" class="quarto-listing quarto-listing-container-custom">
+<ul class="nv-numeros">
+  <li><strong>8</strong><span>publicações no blog</span></li>
+  <li><strong>9</strong><span>temas abordados</span></li>
+  <li><strong>2</strong><span>pacotes R abertos</span></li>
+  <li><strong>41</strong><span>anos de RAIS acessíveis</span></li>
+</ul>
+<div class="listing-no-matching d-none">Sem itens correspondentes</div>
+</div>
 </div>
 <div class="hero-logo">
 <p><img src="assets/images/logos/gecomt_sigla_transparente_fundo_escuro.svg" class="img-fluid" alt="Logo do GECOMT"></p>
 </div>
 </div>
+</div>
+<div class="content-block nv-agora">
+<div class="section-title">
+<p><span class="gecomt-kicker">Painel do mercado de trabalho</span></p>
+<h2 id="o-mercado-de-trabalho-agora">O mercado de trabalho agora</h2>
+<p>Últimos dados da PNAD Contínua, do Novo CAGED e da RAIS, atualizados automaticamente.</p>
+</div>
+<div class="nv-indicadores" id="nv-indicadores" aria-live="polite">
+  <a class="nv-ind" href="dashboard/#pnad-contínua">
+    <span class="nv-ind-rot"><i class="bi bi-person-x"></i> Taxa de desocupação</span>
+    <strong class="nv-ind-val" data-ind="desoc">…</strong>
+    <span class="nv-ind-var" data-ind="desoc-var"></span>
+    <span class="nv-ind-ref" data-ind="desoc-ref">PNAD Contínua</span>
+  </a>
+  <a class="nv-ind" href="dashboard/#pnad-contínua">
+    <span class="nv-ind-rot"><i class="bi bi-cash-stack"></i> Rendimento médio real</span>
+    <strong class="nv-ind-val" data-ind="rend">…</strong>
+    <span class="nv-ind-var" data-ind="rend-var"></span>
+    <span class="nv-ind-ref" data-ind="rend-ref">PNAD Contínua</span>
+  </a>
+  <a class="nv-ind" href="dashboard/#novo-caged">
+    <span class="nv-ind-rot"><i class="bi bi-arrow-left-right"></i> Saldo de empregos formais</span>
+    <strong class="nv-ind-val" data-ind="caged">…</strong>
+    <span class="nv-ind-var" data-ind="caged-var"></span>
+    <span class="nv-ind-ref" data-ind="caged-ref">Novo CAGED</span>
+  </a>
+  <a class="nv-ind nv-ind-contabil" href="dashboard/#profissionais-contábeis">
+    <span class="nv-ind-rot"><i class="bi bi-calculator"></i> Profissionais contábeis</span>
+    <strong class="nv-ind-val" data-ind="cont">…</strong>
+    <span class="nv-ind-var" data-ind="cont-var"></span>
+    <span class="nv-ind-ref" data-ind="cont-ref">RAIS e Novo CAGED</span>
+  </a>
+</div>
+<p class="nv-agora-rodape"><span data-ind="atualizado"></span> <a href="dashboard/">Abrir o Painel <i class="bi bi-arrow-right"></i></a></p>
 </div>
 <div class="content-block">
 <div class="section-title">
@@ -523,102 +594,93 @@ window.Quarto = {
 <h2 id="publicações-recentes">Publicações recentes</h2>
 <p>Notas de pesquisa, tutoriais com dados abertos e comentários sobre temas contábeis e trabalhistas.</p>
 </div>
-<div id="listing-ultimos-posts" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="QW4lQzMlQkFuY2lvJTJDR0VDT01U" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794604895022" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="224">
-<a href="./blog/posts/2026-11-13-boas-vindas/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./blog/posts/2026-11-13-boas-vindas/thumbnail.png" class="thumbnail-image card-img" style="height: 190px;" alt="Cartão com o título Boas-vindas ao blog do GECOMT sobre fundo azul institucional.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Boas-vindas ao blog do GECOMT
-</h5>
-<div class="listing-categories">
+<div id="listing-ultimos-posts" class="quarto-listing quarto-listing-container-custom">
+<div class="list nv-grade nv-grade-simples">
 
-<div class="listing-category" onclick="window.quartoListingCategory('QW4lQzMlQkFuY2lv'); return false;">Anúncio</div>
+  <article data-index="0" data-categories="QW4lQzMlQkFuY2lvJTJDR0VDT01U" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794604895022" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="224">
+    <a class="nv-cartao" href="./blog/posts/2026-11-13-boas-vindas/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="./blog/posts/2026-11-13-boas-vindas/thumbnail.png" alt="Cartão com o título Boas-vindas ao blog do GECOMT sobre fundo azul institucional." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        <p class="nv-cartao-temas listing-categories">Anúncio · GECOMT</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Boas-vindas ao blog do GECOMT</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O Grupo de Estudos sobre Contabilidade e Mercado de Trabalho inaugura um espaço para divulgar
+pesquisas, tutoriais com dados abertos e reflexões sobre temas contábeis e trabalhistas.
+</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('R0VDT01U'); return false;">GECOMT</div>
+  <article data-index="1" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
+    <a class="nv-cartao" href="./blog/posts/2026-11-13-conheca-o-datacaged/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="./blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        <p class="nv-cartao-temas listing-categories">dataCAGED · Pacotes · R</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Conheça o dataCAGED: microdados do CAGED direto no DuckDB</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o
+trabalho de baixar, ler e organizar os microdados do CAGED.
+</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
+  <article data-index="2" data-categories="ZGF0YVJBSVMlMkNQYWNvdGVzJTJDUiUyQ0RhZG9zJTIwYWJlcnRvcyUyQ01lcmNhZG8lMjBkZSUyMHRyYWJhbGhv" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
+    <a class="nv-cartao" href="./blog/posts/2026-11-13-conheca-o-datarais/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="./blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png" alt="Cartão com o título Conheça o dataRAIS e o logo hexagonal do pacote." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        <p class="nv-cartao-temas listing-categories">dataRAIS · Pacotes · R</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Conheça o dataRAIS: quatro décadas de RAIS em R</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas
+entre leiautes e consultas rápidas em DuckDB.
 </div>
-<div class="card-text listing-description delink">
-<p>O Grupo de Estudos sobre Contabilidade e Mercado de Trabalho inaugura um espaço para divulgar pesquisas, tutoriais com dados abertos e reflexões sobre temas contábeis e…</p>
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
-<a href="./blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" class="thumbnail-image card-img" style="height: 190px;" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Conheça o dataCAGED: microdados do CAGED direto no DuckDB
-</h5>
-<div class="listing-categories">
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
 
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YUNBR0VE'); return false;">dataCAGED</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGFjb3Rlcw=='); return false;">Pacotes</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGFkb3MlMjBhYmVydG9z'); return false;">Dados abertos</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o trabalho de baixar, ler e organizar os microdados do CAGED.</p>
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="2" data-categories="ZGF0YVJBSVMlMkNQYWNvdGVzJTJDUiUyQ0RhZG9zJTIwYWJlcnRvcyUyQ01lcmNhZG8lMjBkZSUyMHRyYWJhbGhv" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="359">
-<a href="./blog/posts/2026-11-13-conheca-o-datarais/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="./blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png" class="thumbnail-image card-img" style="height: 190px;" alt="Cartão com o título Conheça o dataRAIS e o logo hexagonal do pacote.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Conheça o dataRAIS: quatro décadas de RAIS em R
-</h5>
-<div class="listing-categories">
-
-<div class="listing-category" onclick="window.quartoListingCategory('ZGF0YVJBSVM='); return false;">dataRAIS</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('UGFjb3Rlcw=='); return false;">Pacotes</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('Ug=='); return false;">R</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('RGFkb3MlMjBhYmVydG9z'); return false;">Dados abertos</div>
-
-<div class="listing-category" onclick="window.quartoListingCategory('TWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8='); return false;">Mercado de trabalho</div>
-
-</div>
-<div class="card-text listing-description delink">
-<p>O novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas entre leiautes e consultas rápidas em DuckDB.</p>
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
 </div>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
 </div>
@@ -643,6 +705,7 @@ Conheça o dataRAIS: quatro décadas de RAIS em R
 <script src="./assets/js/leitura.js" defer=""></script>
 <script src="./assets/js/posts.js" defer=""></script>
 <script src="./assets/js/menu.js" defer=""></script>
+<script src="./assets/js/inicio.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

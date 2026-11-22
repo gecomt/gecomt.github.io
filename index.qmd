@@ -8,15 +8,20 @@ description: |
   Grupo de pesquisa da UFERSA dedicado à contabilidade e ao mercado de trabalho,
   com ênfase em dados abertos e ciência reprodutível.
 listing:
-  id: ultimos-posts
-  contents: "blog/posts/*/index.qmd"
-  sort: "date desc"
-  type: grid
-  max-items: 3
-  grid-columns: 3
-  fields: [image, date, title, description, categories]
-  image-height: 190px
-  date-format: "D [de] MMMM [de] YYYY"
+  - id: ultimos-posts
+    contents: "blog/posts/*/index.qmd"
+    sort: "date desc"
+    template: _templates/inicio-cartoes.ejs
+    max-items: 3
+    date-format: "YYYY-MM-DD"
+    fields: [image, date, title, description, categories, reading-time]
+  - id: numeros-grupo
+    contents: "blog/posts/*/index.qmd"
+    template: _templates/inicio-numeros.ejs
+    date-format: "YYYY-MM-DD"
+    template-params:
+      pacotes: 2
+      anos-rais: 41
 ---
 
 ```{=html}
@@ -39,12 +44,55 @@ com microdados públicos e ferramentas abertas para análise reprodutível.
 [Leia o blog](blog/index.qmd){.btn .btn-gecomt .btn-gecomt-gold role="button"}
 [Conheça o grupo](sobre.qmd){.btn .btn-gecomt .btn-gecomt-outline role="button"}
 :::
+
+::: {#numeros-grupo}
+:::
 :::
 
 ::: {.hero-logo}
 ![](assets/images/logos/gecomt_sigla_transparente_fundo_escuro.svg){fig-alt="Logo do GECOMT"}
 :::
 :::
+:::
+
+::: {.content-block .nv-agora}
+::: {.section-title}
+[Painel do mercado de trabalho]{.gecomt-kicker}
+
+## O mercado de trabalho agora
+
+Últimos dados da PNAD Contínua, do Novo CAGED e da RAIS, atualizados automaticamente.
+:::
+
+```{=html}
+<div class="nv-indicadores" id="nv-indicadores" aria-live="polite">
+  <a class="nv-ind" href="dashboard/#pnad-contínua">
+    <span class="nv-ind-rot"><i class="bi bi-person-x"></i> Taxa de desocupação</span>
+    <strong class="nv-ind-val" data-ind="desoc">…</strong>
+    <span class="nv-ind-var" data-ind="desoc-var"></span>
+    <span class="nv-ind-ref" data-ind="desoc-ref">PNAD Contínua</span>
+  </a>
+  <a class="nv-ind" href="dashboard/#pnad-contínua">
+    <span class="nv-ind-rot"><i class="bi bi-cash-stack"></i> Rendimento médio real</span>
+    <strong class="nv-ind-val" data-ind="rend">…</strong>
+    <span class="nv-ind-var" data-ind="rend-var"></span>
+    <span class="nv-ind-ref" data-ind="rend-ref">PNAD Contínua</span>
+  </a>
+  <a class="nv-ind" href="dashboard/#novo-caged">
+    <span class="nv-ind-rot"><i class="bi bi-arrow-left-right"></i> Saldo de empregos formais</span>
+    <strong class="nv-ind-val" data-ind="caged">…</strong>
+    <span class="nv-ind-var" data-ind="caged-var"></span>
+    <span class="nv-ind-ref" data-ind="caged-ref">Novo CAGED</span>
+  </a>
+  <a class="nv-ind nv-ind-contabil" href="dashboard/#profissionais-contábeis">
+    <span class="nv-ind-rot"><i class="bi bi-calculator"></i> Profissionais contábeis</span>
+    <strong class="nv-ind-val" data-ind="cont">…</strong>
+    <span class="nv-ind-var" data-ind="cont-var"></span>
+    <span class="nv-ind-ref" data-ind="cont-ref">RAIS e Novo CAGED</span>
+  </a>
+</div>
+<p class="nv-agora-rodape"><span data-ind="atualizado"></span> <a href="dashboard/">Abrir o Painel <i class="bi bi-arrow-right"></i></a></p>
+```
 :::
 
 ::: {.content-block}
