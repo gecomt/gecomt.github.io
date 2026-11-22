@@ -1,9 +1,84 @@
+// Rodapé em colunas (conteúdo em _quarto.yml, website.page-footer.center)
 .nav-footer {
   border-top: 3px solid $gecomt-gold;
   font-size: .9rem;
   min-height: 4rem;
+  padding: 0;
 
-  a { color: $gecomt-silver; }
+  a { color: $gecomt-silver; text-decoration: none; }
   a:hover { color: $gecomt-gold; }
-  .footer-marca img { height: 34px; margin-right: .5rem; vertical-align: middle; }
+
+  .nav-footer-left, .nav-footer-right { display: none; }
+  .nav-footer-center {
+    flex: 1 1 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    text-align: left;
+    padding: 2.6rem 1.5rem 0;
+  }
+}
+
+.nv-rodape {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1fr;
+  gap: 2rem 2.5rem;
+  text-align: left;
+
+  @media (max-width: 991.98px) { grid-template-columns: 1fr 1fr; }
+  @media (max-width: 575.98px) { grid-template-columns: 1fr; }
+
+  h4 {
+    font-family: $headings-font-family;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: $gecomt-gold;
+    margin: .3rem 0 .9rem;
+    border: 0;
+  }
+
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: .5rem; }
+  p { color: $gecomt-silver; line-height: 1.6; margin-bottom: .9rem; }
+}
+
+.nv-rodape-marca {
+  .nv-rodape-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    font: 700 1.25rem $headings-font-family;
+    letter-spacing: .06em;
+    color: #fff !important;
+    margin-bottom: .6rem;
+    img { height: 42px; margin: 0; }
+  }
+  p { max-width: 24rem; font-size: .88rem; }
+}
+
+.nv-redes {
+  display: flex;
+  gap: .5rem;
+  a {
+    display: grid;
+    place-items: center;
+    width: 2.2rem;
+    height: 2.2rem;
+    border-radius: 50%;
+    background: rgba(255,255,255,.07);
+    color: #fff;
+    font-size: 1rem;
+    transition: background .15s ease, color .15s ease;
+  }
+  a:hover { background: $gecomt-gold; color: $gecomt-navy; }
+}
+
+.nv-rodape-base {
+  border-top: 1px solid rgba(255,255,255,.1);
+  margin-top: 2.2rem;
+  padding: 1.1rem 0 1.4rem;
+  font-size: .8rem;
+  color: rgba(189, 195, 200, .8);
+  p { margin: 0; }
 }

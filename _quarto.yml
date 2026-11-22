@@ -20,76 +20,91 @@ website:
   image: assets/images/gecomt-og.png
   navbar:
     left:
-      - text: "Início"
-        href: index.qmd
-      - text: "O grupo"
-        href: sobre.qmd
-      - text: "Equipe"
-        href: equipe.qmd
+      - text: "Sobre"
+        menu:
+          - text: "O grupo"
+            icon: info-circle
+            href: sobre.qmd
+          - text: "Linhas de pesquisa"
+            icon: diagram-3
+            href: sobre.qmd#linhas-de-pesquisa
+          - text: "Equipe"
+            icon: people
+            href: equipe.qmd
+          - text: "Contato"
+            icon: envelope
+            href: sobre.qmd#contato
       - text: "Produção"
         menu:
-          - text: "Pacotes R"
           - text: "dataCAGED"
             href: pacotes/datacaged.qmd
           - text: "dataRAIS"
             href: pacotes/datarais.qmd
-          - text: "---"
+          - text: "Painel do mercado de trabalho"
+            href: dashboard/index.qmd
           - text: "Dados abertos (CAGED e RAIS)"
             href: producao.qmd#dados-abertos
-          - text: "---"
           - text: "Ver toda a produção"
             href: producao.qmd
-      - text: "Painel"
-        href: dashboard/index.qmd
       - text: "Blog"
         href: blog/index.qmd
-    tools:
-      - icon: github
-        href: https://github.com/gecomt
-        aria-label: "GECOMT no GitHub"
-      - icon: instagram
-        href: https://instagram.com/gecomt.ufersa
-        aria-label: "GECOMT no Instagram"
-      - icon: twitter-x
-        href: https://x.com/gecomt_ufersa
-        aria-label: "GECOMT no X"
-      - icon: youtube
-        href: https://www.youtube.com/@gecomt
-        aria-label: "GECOMT no YouTube"
-      - icon: rss
-        href: blog/index.xml
-        aria-label: "Feed RSS do blog"
-  page-footer:
-    left: |
-      [![](/assets/images/gecomt_emblema_transparente_fundo_escuro.svg){fig-alt="Emblema do GECOMT"}]{.footer-marca}
-      © 2026 GECOMT · UFERSA, Mossoró/RN
-    center:
-      - text: "O grupo"
-        href: sobre.qmd
-      - text: "Blog"
-        href: blog/index.qmd
-      - text: "UFERSA"
-        href: https://ufersa.edu.br
-      - text: "Ciências Contábeis"
-        href: https://contabeis.ufersa.edu.br
-      - text: "Contato"
-        href: sobre.qmd#contato
     right:
-      - icon: github
-        href: https://github.com/gecomt
-        aria-label: "GECOMT no GitHub"
-      - icon: instagram
-        href: https://instagram.com/gecomt.ufersa
-        aria-label: "GECOMT no Instagram"
-      - icon: youtube
-        href: https://www.youtube.com/@gecomt
-        aria-label: "GECOMT no YouTube"
-      - icon: envelope
-        href: mailto:gecomt@ufersa.edu.br
-        aria-label: "E-mail do GECOMT"
-      - icon: rss
-        href: blog/index.xml
-        aria-label: "Feed RSS do blog"
+      - text: "Painel"
+        icon: bar-chart-line-fill
+        href: dashboard/index.qmd
+        aria-label: "Painel do mercado de trabalho"
+  page-footer:
+    background: "#0F2A48"
+    center: |
+      ::: {.nv-rodape}
+      ::: {.nv-rodape-marca}
+      [![](/assets/images/gecomt_emblema_transparente_fundo_escuro.svg){fig-alt="Emblema do GECOMT"} GECOMT](/){.nv-rodape-logo}
+
+      Grupo de Estudos sobre Contabilidade e Mercado de Trabalho, vinculado ao curso de Ciências
+      Contábeis da UFERSA, em Mossoró/RN.
+
+      ```{=html}
+      <div class="nv-redes">
+        <a href="https://github.com/gecomt" aria-label="GECOMT no GitHub"><i class="bi bi-github"></i></a>
+        <a href="https://instagram.com/gecomt.ufersa" aria-label="GECOMT no Instagram"><i class="bi bi-instagram"></i></a>
+        <a href="https://x.com/gecomt_ufersa" aria-label="GECOMT no X"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.youtube.com/@gecomt" aria-label="GECOMT no YouTube"><i class="bi bi-youtube"></i></a>
+        <a href="mailto:gecomt@ufersa.edu.br" aria-label="E-mail do GECOMT"><i class="bi bi-envelope"></i></a>
+        <a href="/blog/index.xml" aria-label="Feed RSS do blog"><i class="bi bi-rss"></i></a>
+      </div>
+      ```
+      :::
+
+      ::: {.nv-rodape-col}
+      #### Navegação {.unlisted}
+
+      - [O grupo](/sobre.html)
+      - [Equipe](/equipe.html)
+      - [Blog](/blog/)
+      - [Contato](/sobre.html#contato)
+      :::
+
+      ::: {.nv-rodape-col}
+      #### Produção {.unlisted}
+
+      - [dataCAGED](/pacotes/datacaged.html)
+      - [dataRAIS](/pacotes/datarais.html)
+      - [Painel do mercado de trabalho](/dashboard/)
+      - [Dados abertos](/producao.html#dados-abertos)
+      :::
+
+      ::: {.nv-rodape-col}
+      #### Instituição {.unlisted}
+
+      - [UFERSA](https://ufersa.edu.br)
+      - [Ciências Contábeis](https://contabeis.ufersa.edu.br)
+      - [gecomt@ufersa.edu.br](mailto:gecomt@ufersa.edu.br)
+      :::
+      :::
+
+      ::: {.nv-rodape-base}
+      © 2026 GECOMT · UFERSA, Mossoró/RN
+      :::
 
 execute:
   freeze: auto

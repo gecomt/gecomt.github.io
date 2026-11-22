@@ -46,9 +46,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-975e726794ce811e14261b5ab5acfd7c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1ab76bd0bbc621972ca9a9e1865d1793.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-94fcd60c45e089a633d30d74c0033645.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-1ab76bd0bbc621972ca9a9e1865d1793.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-ef12863486608e6cdeec8668ffcadd18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d8e8f1b06b277eef6f02dac652bd6670.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-ef12863486608e6cdeec8668ffcadd18.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -298,24 +298,38 @@ gtag('config', 'GTM-T9KC9QL7', { 'anonymize_ip': true});
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
-  <li class="nav-item">
-    <a class="nav-link" href="./index.html"> 
-<span class="menu-text">Início</span></a>
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-sobre" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Sobre</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-sobre">    
+        <li>
+    <a class="dropdown-item" href="./sobre.html"><i class="bi bi-info-circle" role="img">
+</i> 
+ <span class="dropdown-text">O grupo</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link active" href="./sobre.html" aria-current="page"> 
-<span class="menu-text">O grupo</span></a>
+        <li>
+    <a class="dropdown-item" href="./sobre.html#linhas-de-pesquisa"><i class="bi bi-diagram-3" role="img">
+</i> 
+ <span class="dropdown-text">Linhas de pesquisa</span></a>
   </li>  
-  <li class="nav-item">
-    <a class="nav-link" href="./equipe.html"> 
-<span class="menu-text">Equipe</span></a>
+        <li>
+    <a class="dropdown-item" href="./equipe.html"><i class="bi bi-people" role="img">
+</i> 
+ <span class="dropdown-text">Equipe</span></a>
   </li>  
+        <li>
+    <a class="dropdown-item" href="./sobre.html#contato"><i class="bi bi-envelope" role="img">
+</i> 
+ <span class="dropdown-text">Contato</span></a>
+  </li>  
+    </ul>
+  </li>
   <li class="nav-item dropdown ">
     <a class="nav-link dropdown-toggle" href="#" id="nav-menu-produção" role="link" data-bs-toggle="dropdown" aria-expanded="false">
  <span class="menu-text">Produção</span>
     </a>
     <ul class="dropdown-menu" aria-labelledby="nav-menu-produção">    
-        <li class="dropdown-header">Pacotes R</li>
         <li>
     <a class="dropdown-item" href="./pacotes/datacaged.html">
  <span class="dropdown-text">dataCAGED</span></a>
@@ -324,12 +338,14 @@ gtag('config', 'GTM-T9KC9QL7', { 'anonymize_ip': true});
     <a class="dropdown-item" href="./pacotes/datarais.html">
  <span class="dropdown-text">dataRAIS</span></a>
   </li>  
-        <li><hr class="dropdown-divider"></li>
+        <li>
+    <a class="dropdown-item" href="./dashboard/index.html">
+ <span class="dropdown-text">Painel do mercado de trabalho</span></a>
+  </li>  
         <li>
     <a class="dropdown-item" href="./producao.html#dados-abertos">
  <span class="dropdown-text">Dados abertos (CAGED e RAIS)</span></a>
   </li>  
-        <li><hr class="dropdown-divider"></li>
         <li>
     <a class="dropdown-item" href="./producao.html">
  <span class="dropdown-text">Ver toda a produção</span></a>
@@ -337,21 +353,19 @@ gtag('config', 'GTM-T9KC9QL7', { 'anonymize_ip': true});
     </ul>
   </li>
   <li class="nav-item">
-    <a class="nav-link" href="./dashboard/index.html"> 
-<span class="menu-text">Painel</span></a>
-  </li>  
-  <li class="nav-item">
     <a class="nav-link" href="./blog/index.html"> 
 <span class="menu-text">Blog</span></a>
   </li>  
 </ul>
+            <ul class="navbar-nav navbar-nav-scroll ms-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="./dashboard/index.html"> <i class="bi bi-bar-chart-line-fill" role="img" aria-label="Painel do mercado de trabalho">
+</i> 
+<span class="menu-text">Painel</span></a>
+  </li>  
+</ul>
           </div> <!-- /navcollapse -->
-            <div class="quarto-navbar-tools tools-wide">
-    <a href="https://github.com/gecomt" title="" class="quarto-navigation-tool px-1" aria-label="GECOMT no GitHub"><i class="bi bi-github"></i></a>
-    <a href="https://instagram.com/gecomt.ufersa" title="" class="quarto-navigation-tool px-1" aria-label="GECOMT no Instagram"><i class="bi bi-instagram"></i></a>
-    <a href="https://x.com/gecomt_ufersa" title="" class="quarto-navigation-tool px-1" aria-label="GECOMT no X"><i class="bi bi-twitter-x"></i></a>
-    <a href="https://www.youtube.com/@gecomt" title="" class="quarto-navigation-tool px-1" aria-label="GECOMT no YouTube"><i class="bi bi-youtube"></i></a>
-    <a href="./blog/index.xml" title="" class="quarto-navigation-tool px-1" aria-label="Feed RSS do blog"><i class="bi bi-rss"></i></a>
+            <div class="quarto-navbar-tools">
   <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Alternar modo escuro"><i class="bi"></i></a>
 </div>
       </div> <!-- /container-fluid -->
@@ -469,6 +483,7 @@ Emprego formal, rotatividade e avaliação de programas como o seguro-desemprego
 <a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> De volta ao topo</a></main> <!-- /main -->
 <script src="./assets/js/leitura.js" defer=""></script>
 <script src="./assets/js/posts.js" defer=""></script>
+<script src="./assets/js/menu.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -886,70 +901,55 @@ Emprego formal, rotatividade e avaliação de programas como o seguro-desemprego
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p><span class="footer-marca"><img src="./assets/images/gecomt_emblema_transparente_fundo_escuro.svg" class="img-fluid" alt="Emblema do GECOMT"></span> © 2026 GECOMT · UFERSA, Mossoró/RN</p>
-</div>   
+      &nbsp;
+    </div>   
     <div class="nav-footer-center">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item">
-    <a class="nav-link" href="./sobre.html">
-<p>O grupo</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="./blog/index.html">
-<p>Blog</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="https://ufersa.edu.br">
-<p>UFERSA</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="https://contabeis.ufersa.edu.br">
-<p>Ciências Contábeis</p>
-</a>
-  </li>  
-    <li class="nav-item">
-    <a class="nav-link" href="./sobre.html#contato">
-<p>Contato</p>
-</a>
-  </li>  
+<div class="nv-rodape">
+<div class="nv-rodape-marca">
+<p><a href="." class="nv-rodape-logo"><img src="./assets/images/gecomt_emblema_transparente_fundo_escuro.svg" class="img-fluid" alt="Emblema do GECOMT"> GECOMT</a></p>
+<p>Grupo de Estudos sobre Contabilidade e Mercado de Trabalho, vinculado ao curso de Ciências Contábeis da UFERSA, em Mossoró/RN.</p>
+<div class="nv-redes">
+  <a href="https://github.com/gecomt" aria-label="GECOMT no GitHub"><i class="bi bi-github"></i></a>
+  <a href="https://instagram.com/gecomt.ufersa" aria-label="GECOMT no Instagram"><i class="bi bi-instagram"></i></a>
+  <a href="https://x.com/gecomt_ufersa" aria-label="GECOMT no X"><i class="bi bi-twitter-x"></i></a>
+  <a href="https://www.youtube.com/@gecomt" aria-label="GECOMT no YouTube"><i class="bi bi-youtube"></i></a>
+  <a href="mailto:gecomt@ufersa.edu.br" aria-label="E-mail do GECOMT"><i class="bi bi-envelope"></i></a>
+  <a href="./blog/index.xml" aria-label="Feed RSS do blog"><i class="bi bi-rss"></i></a>
+</div>
+</div>
+<section id="navegação" class="level4 unlisted nv-rodape-col">
+<h4 class="unlisted" data-anchor-id="navegação">Navegação</h4>
+<ul>
+<li><a href="./sobre.html">O grupo</a></li>
+<li><a href="./equipe.html">Equipe</a></li>
+<li><a href="./blog/">Blog</a></li>
+<li><a href="./sobre.html#contato">Contato</a></li>
 </ul>
-    </div>
+</section>
+<section id="produção" class="level4 unlisted nv-rodape-col">
+<h4 class="unlisted" data-anchor-id="produção">Produção</h4>
+<ul>
+<li><a href="./pacotes/datacaged.html">dataCAGED</a></li>
+<li><a href="./pacotes/datarais.html">dataRAIS</a></li>
+<li><a href="./dashboard/">Painel do mercado de trabalho</a></li>
+<li><a href="./producao.html#dados-abertos">Dados abertos</a></li>
+</ul>
+</section>
+<section id="instituição" class="level4 unlisted nv-rodape-col">
+<h4 class="unlisted" data-anchor-id="instituição">Instituição</h4>
+<ul>
+<li><a href="https://ufersa.edu.br">UFERSA</a></li>
+<li><a href="https://contabeis.ufersa.edu.br">Ciências Contábeis</a></li>
+<li><a href="mailto:gecomt@ufersa.edu.br">gecomt@ufersa.edu.br</a></li>
+</ul>
+</section>
+</div>
+<div class="nv-rodape-base">
+<p>© 2026 GECOMT · UFERSA, Mossoró/RN</p>
+</div>
+</div>
     <div class="nav-footer-right">
-      <ul class="footer-items list-unstyled">
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/gecomt">
-      <i class="bi bi-github" role="img" aria-label="GECOMT no GitHub">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://instagram.com/gecomt.ufersa">
-      <i class="bi bi-instagram" role="img" aria-label="GECOMT no Instagram">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="https://www.youtube.com/@gecomt">
-      <i class="bi bi-youtube" role="img" aria-label="GECOMT no YouTube">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="mailto:gecomt@ufersa.edu.br">
-      <i class="bi bi-envelope" role="img" aria-label="E-mail do GECOMT">
-</i> 
-    </a>
-  </li>  
-    <li class="nav-item compact">
-    <a class="nav-link" href="./blog/index.xml">
-      <i class="bi bi-rss" role="img" aria-label="Feed RSS do blog">
-</i> 
-    </a>
-  </li>  
-</ul>
+      &nbsp;
     </div>
   </div>
 </footer>

@@ -8,6 +8,7 @@ format:
       light: [cosmo, ../_extensions/gecomt/scss/gecomt.scss, painel.scss]
       dark: [cosmo, ../_extensions/gecomt/scss/gecomt-dark.scss, painel.scss]
     scrolling: true
+    include-after-body: ../_extensions/gecomt/assets/scripts-posts.html
 ---
 
 # Visão geral
