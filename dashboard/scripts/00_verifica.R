@@ -5,7 +5,7 @@
 # atualização automática (.github/workflows/painel.yml).
 #
 # Saída (também gravada em $GITHUB_OUTPUT, se existir):
-#   caged_novo=true|false   caged_ano=AAAA
+#   caged_novo=true|false   caged_ano=AAAA   caged_ano_ini=AAAA
 # ---------------------------------------------------------------------------
 suppressPackageStartupMessages(library(jsonlite))
 
@@ -16,8 +16,11 @@ hf     <- suppressMessages(datacaged::caged_hf_files())
 ultimo <- max(as.integer(hf$competencia))
 novo   <- ultimo > atual
 ano    <- ultimo %/% 100
+# nos primeiros meses do ano, as declarações fora do prazo ainda alteram o ano anterior
+ano_ini <- if (ultimo %% 100 <= 3) ano - 1L else ano
 
-saida <- c(sprintf("caged_novo=%s", tolower(novo)), sprintf("caged_ano=%d", ano))
+saida <- c(sprintf("caged_novo=%s", tolower(novo)), sprintf("caged_ano=%d", ano),
+           sprintf("caged_ano_ini=%d", ano_ini))
 message("Último exportado: ", atual, " · último disponível: ", ultimo)
 writeLines(saida)
 gh <- Sys.getenv("GITHUB_OUTPUT")

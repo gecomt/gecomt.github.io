@@ -130,7 +130,9 @@
     '<a class="nv-share" href="https://www.linkedin.com/sharing/share-offsite/?url=' + u + '" target="_blank" rel="noopener"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn</a>' +
     '<a class="nv-share" href="https://x.com/intent/post?text=' + txt + "&url=" + u + '&via=gecomt_ufersa" target="_blank" rel="noopener"><i class="bi bi-twitter-x" aria-hidden="true"></i> X</a>' +
     '<a class="nv-share" href="mailto:?subject=' + txt + "&body=" + u + '"><i class="bi bi-envelope" aria-hidden="true"></i> E-mail</a>' +
-    '<button type="button" class="nv-share" data-copiar-link><i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar link</button></div>';
+    '<button type="button" class="nv-share" data-copiar-link><i class="bi bi-link-45deg" aria-hidden="true"></i> Copiar link</button></div>' +
+    '<p class="nv-assinar"><i class="bi bi-envelope-paper" aria-hidden="true"></i> Receba os próximos posts ' +
+    '<a href="https://blogtrottr.com/?subscribe=https://gecomt.github.io/blog/index.xml" rel="noopener">por e-mail</a> ou pelo <a href="/blog/index.xml">RSS</a>.</p>';
   share.querySelector("[data-copiar-link]").addEventListener("click", function () { copiar(url, this); });
 
   /* ---------- Leia também ---------- */
@@ -218,7 +220,13 @@
     .then(function (membros) { if (membros && montaAutores(membros)) bloco.insertBefore(autorBox, bloco.firstChild); })
     .catch(function () { /* sem dados da equipe */ });
   indiceJSON("/blog/index.html", "nv-indice-posts")
-    .then(function (indice) { if (indice && montaRelacionados(indice)) bloco.insertBefore(leia, citar); })
+    .then(function (indice) {
+      if (!indice) return;
+      var atual = caminho.replace(/index\.html$/, "");
+      var este = indice.filter(function (p) { return p.u === atual; })[0];
+      if (este) poeCapa(este.i);
+      if (montaRelacionados(indice)) bloco.insertBefore(leia, citar);
+    })
     .catch(function () { /* sem índice, segue sem "Leia também" */ });
 
   /* ---------- Barra de progresso de leitura ---------- */
@@ -237,11 +245,11 @@
   window.addEventListener("resize", progresso);
   progresso();
 
-  /* ---------- Imagem de capa ao fundo do cabeçalho ---------- */
-  var og = document.querySelector('meta[property="og:image"]');
-  var banner = document.querySelector(".quarto-title-banner");
-  if (og && banner && !/gecomt-og\.png$/.test(og.content)) {
-    banner.style.setProperty("--nv-capa", 'url("' + og.content.replace(/"/g, "%22") + '")');
+  /* ---------- Imagem de capa ao fundo do cabeçalho (imagem do post, do índice do blog) ---------- */
+  function poeCapa(img) {
+    var banner = document.querySelector(".quarto-title-banner");
+    if (!img || !banner) return;
+    banner.style.setProperty("--nv-capa", 'url("' + String(img).replace(/"/g, "%22") + '")');
     banner.classList.add("nv-com-capa");
   }
 })();

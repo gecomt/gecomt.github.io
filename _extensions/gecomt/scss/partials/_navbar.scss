@@ -262,3 +262,37 @@ body.nv-rolado #quarto-header {
 @media (min-width: 992px) {
   .nv-menu-redes { display: none; }
 }
+
+// ---------- Acessibilidade ----------
+.nv-pular {
+  position: fixed;
+  top: .6rem;
+  left: .6rem;
+  z-index: 2000;
+  padding: .55rem 1rem;
+  border-radius: .5rem;
+  background: $gecomt-gold;
+  color: $gecomt-navy !important;
+  font-weight: 600;
+  text-decoration: none;
+  transform: translateY(-160%);
+  transition: transform .15s ease;
+  &:focus { transform: none; outline: 3px solid #fff; }
+}
+
+a:focus-visible, button:focus-visible, .btn:focus-visible, [tabindex]:focus-visible,
+input:focus-visible, select:focus-visible {
+  outline: 3px solid $gecomt-gold !important;
+  outline-offset: 2px;
+  box-shadow: none;
+}
+main[tabindex="-1"]:focus, #quarto-document-content:focus { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

@@ -57,7 +57,7 @@ jobs:
 
       - name: Novo CAGED (ano mais recente)
         if: steps.verifica.outputs.caged_novo == 'true' || inputs.forcar_caged
-        run: Rscript dashboard/scripts/01_caged.R ${{ steps.verifica.outputs.caged_ano }} ${{ steps.verifica.outputs.caged_ano }}
+        run: Rscript dashboard/scripts/01_caged.R ${{ steps.verifica.outputs.caged_ano_ini }} ${{ steps.verifica.outputs.caged_ano }}
 
       - name: PNAD Contínua (SIDRA)
         run: Rscript dashboard/scripts/02_pnadc.R
@@ -85,7 +85,9 @@ jobs:
 
       - name: Renderiza o site
         if: steps.mudou.outputs.sim == 'true'
-        run: quarto render
+        run: |
+          python3 -m pip install --quiet pillow   # imagens de compartilhamento (pre-render)
+          quarto render
 
       - name: Publica
         if: steps.mudou.outputs.sim == 'true'

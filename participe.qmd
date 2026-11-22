@@ -1,0 +1,75 @@
+---
+title: "Participe do GECOMT"
+description: "Como integrar o Grupo de Estudos sobre Contabilidade e Mercado de Trabalho da UFERSA."
+title-block-banner: true
+toc: true
+---
+
+O Grupo de Estudos sobre Contabilidade e Mercado de Trabalho (GECOMT) é aberto a discentes e
+pesquisadores interessados em pesquisa empírica com dados públicos. Esta página reúne as informações
+necessárias para quem deseja integrar o grupo, seja como participante das atividades regulares, seja
+como colaborador em projetos específicos.
+
+## Quem pode participar
+
+::: {.nv-perfis}
+::: {.nv-perfil-card}
+[`<i class="bi bi-mortarboard"></i>`{=html}]{.nv-perfil-ic}
+
+### Graduação
+
+Discentes de Ciências Contábeis e de cursos afins interessados em iniciação científica, monitoria em
+projetos ou no desenvolvimento do trabalho de conclusão de curso.
+:::
+
+::: {.nv-perfil-card}
+[`<i class="bi bi-journal-text"></i>`{=html}]{.nv-perfil-ic}
+
+### Pós-graduação
+
+Mestrandos e doutorandos cujas pesquisas envolvam contabilidade, mercado de trabalho, remuneração ou
+avaliação de políticas públicas com microdados.
+:::
+
+::: {.nv-perfil-card}
+[`<i class="bi bi-people"></i>`{=html}]{.nv-perfil-ic}
+
+### Egressos e pesquisadores
+
+Egressos da UFERSA e pesquisadores de outras instituições interessados em parcerias, coautorias ou no
+desenvolvimento conjunto de ferramentas abertas.
+:::
+:::
+
+## O que o grupo faz
+
+- Estudo e discussão de artigos sobre contabilidade e mercado de trabalho;
+- Projetos de pesquisa com microdados do Novo CAGED, da RAIS e da PNAD Contínua;
+- Orientação de trabalhos de conclusão de curso, dissertações e artigos para eventos e periódicos;
+- Desenvolvimento e manutenção de pacotes R e do [Painel do Mercado de Trabalho](dashboard/index.qmd);
+- Produção de textos de divulgação científica para o [blog](blog/index.qmd).
+
+## O que se espera dos participantes
+
+Espera-se, dos integrantes, interesse genuíno por pesquisa empírica, disponibilidade para participar
+das atividades combinadas com a coordenação e compromisso com a ética na pesquisa e com a ciência
+aberta. Conhecimentos prévios de R ou de estatística são desejáveis, mas não obrigatórios: o grupo
+oferece materiais introdutórios, como os tutoriais publicados no blog.
+
+## Como ingressar
+
+::: {.nv-passos}
+1. **Conheça o grupo.** Leia a [apresentação](sobre.qmd), as [linhas de pesquisa](sobre.qmd#linhas-de-pesquisa)
+   e algumas [publicações do blog](blog/index.qmd).
+2. **Envie uma mensagem.** Escreva para [gecomt@ufersa.edu.br](mailto:gecomt@ufersa.edu.br?subject=Interesse%20em%20participar%20do%20GECOMT)
+   informando curso, período ou vínculo, o link do currículo Lattes e os temas de interesse.
+3. **Converse com a coordenação.** A coordenação retorna o contato para combinar as atividades
+   iniciais e a forma de participação mais adequada.
+:::
+
+```{=html}
+<div class="nv-participe-cta">
+  <a class="btn btn-gecomt btn-gecomt-gold" href="mailto:gecomt@ufersa.edu.br?subject=Interesse%20em%20participar%20do%20GECOMT"><i class="bi bi-envelope"></i> Quero participar</a>
+  <a class="btn btn-gecomt btn-primary" href="equipe.html"><i class="bi bi-people"></i> Conheça a equipe</a>
+</div>
+```

@@ -35,7 +35,8 @@ trabalho, escritos pelos integrantes do grupo.
 
 ```{=html}
 <div class="nv-blog-acoes">
-  <a class="btn btn-gecomt btn-gecomt-gold" href="index.xml"><i class="bi bi-rss-fill"></i> Assinar o RSS</a>
+  <a class="btn btn-gecomt btn-gecomt-gold" href="https://blogtrottr.com/?subscribe=https://gecomt.github.io/blog/index.xml" rel="noopener"><i class="bi bi-envelope-paper"></i> Receber por e-mail</a>
+  <a class="btn btn-gecomt btn-gecomt-outline" href="index.xml"><i class="bi bi-rss-fill"></i> RSS</a>
   <a class="btn btn-gecomt btn-gecomt-outline" href="../dashboard/"><i class="bi bi-bar-chart-line"></i> Painel do mercado de trabalho</a>
 </div>
 ```

@@ -135,3 +135,94 @@ img.pacote-hex {
   @if $is-dark { color: $gecomt-gold !important; } @else { color: $gecomt-navy !important; }
   &:hover { @if $is-dark { background: rgba($gecomt-gold, .12); } @else { background: rgba($gecomt-navy, .07); } }
 }
+
+// ---------- Página "Participe" ----------
+.nv-perfis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin: 1rem 0 1.5rem;
+}
+.nv-perfil-card {
+  padding: 1.1rem 1.2rem;
+  border-radius: 1rem;
+  background: if($is-dark, #10253F, #fff);
+  border: 1px solid if($is-dark, #22395A, #E3E8EF);
+  border-top: 4px solid $gecomt-gold;
+  h3 { font-size: 1.05rem; margin: .6rem 0 .4rem; border: 0; }
+  p { font-size: .92rem; margin: 0; }
+}
+.nv-perfil-ic {
+  display: inline-grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 50%;
+  background: $gecomt-gold;
+  color: $gecomt-navy;
+  font-size: 1.2rem;
+}
+.nv-passos ol {
+  counter-reset: passo;
+  list-style: none;
+  padding-left: 0;
+  li {
+    counter-increment: passo;
+    position: relative;
+    padding: .2rem 0 1rem 3.2rem;
+    &::before {
+      content: counter(passo);
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 2.2rem;
+      height: 2.2rem;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      font: 700 1rem $headings-font-family;
+      background: if($is-dark, $gecomt-gold, $gecomt-navy);
+      color: if($is-dark, $gecomt-navy, #fff);
+    }
+  }
+}
+.nv-participe-cta { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1rem 0 2rem; .bi { margin-right: .3rem; } }
+
+// ---------- Página 404 ----------
+body.nv-pagina-404 #quarto-document-content { padding-top: 0; }
+body.nv-pagina-404 #title-block-header { display: none; }
+.nv-404 {
+  max-width: 760px;
+  margin: 3rem auto 4rem;
+  text-align: center;
+  .nv-404-num {
+    display: block;
+    font: 700 clamp(5rem, 14vw, 8rem)/1 $headings-font-family;
+    color: $gecomt-gold;
+    text-shadow: 0 6px 24px rgba($gecomt-gold, .25);
+  }
+  h1 { border: 0; margin: .4rem 0 .6rem; }
+  p { color: $text-muted; font-size: 1.05rem; }
+  .nv-404-busca { margin: .6rem 0 2rem; .bi { margin-right: .35rem; } }
+}
+.nv-404-links {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: .8rem;
+  a {
+    display: flex;
+    flex-direction: column;
+    gap: .2rem;
+    padding: 1rem;
+    border-radius: .9rem;
+    text-decoration: none;
+    color: inherit;
+    background: if($is-dark, #10253F, #fff);
+    border: 1px solid if($is-dark, #22395A, #E3E8EF);
+    transition: transform .15s ease, border-color .15s ease;
+    &:hover { transform: translateY(-3px); border-color: $gecomt-gold-dark; }
+    .bi { font-size: 1.4rem; color: if($is-dark, $gecomt-gold, $gecomt-navy-light); }
+    strong { font-family: $headings-font-family; }
+    span { font-size: .82rem; color: $text-muted; }
+  }
+}

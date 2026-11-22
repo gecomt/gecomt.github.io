@@ -80,7 +80,22 @@
     aplica();
   }
 
+  // Link "Pular para o conteúdo" (primeiro item da página para quem navega por teclado)
+  function pularConteudo() {
+    if (document.querySelector(".nv-pular")) return;
+    var alvo = document.getElementById("quarto-document-content") || document.querySelector("main") ||
+               document.querySelector(".page-layout-custom, #quarto-content");
+    if (!alvo) return;
+    if (!alvo.id) alvo.id = "conteudo";
+    if (!alvo.hasAttribute("tabindex")) alvo.setAttribute("tabindex", "-1");
+    var a = el("a", "nv-pular", "Pular para o conteúdo");
+    a.href = "#" + alvo.id;
+    a.addEventListener("click", function (ev) { ev.preventDefault(); alvo.focus(); alvo.scrollIntoView(); });
+    document.body.insertBefore(a, document.body.firstChild);
+  }
+
   function inicia() {
+    pularConteudo();
     montaProducao();
     redesNoCelular();
     rolagem();

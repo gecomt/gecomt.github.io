@@ -202,7 +202,7 @@ Notas de pesquisa, tutoriais com dados abertos e comentários sobre temas contá
 Discentes de graduação e pós-graduação interessados em pesquisa com dados contábeis e do mercado
 de trabalho podem entrar em contato com a coordenação do grupo.
 
-[Saiba como participar](sobre.qmd#contato){.btn .btn-gecomt .btn-gecomt-gold role="button"}
+[Saiba como participar](participe.qmd){.btn .btn-gecomt .btn-gecomt-gold role="button"}
 :::
 :::
 

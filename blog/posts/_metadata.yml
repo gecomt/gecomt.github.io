@@ -4,6 +4,12 @@ toc-location: right
 author: "Equipe GECOMT"
 date-format: "D [de] MMMM [de] YYYY"
 citation: true
+# imagem de compartilhamento gerada por _ferramentas/cartoes_og.py
+resources: [og.png]
+open-graph:
+  image: og.png
+twitter-card:
+  image: og.png
 google-scholar: true
 # a citação aparece no bloco "Como citar" (assets/js/posts.js), em ABNT e BibTeX
 appendix-cite-as: false

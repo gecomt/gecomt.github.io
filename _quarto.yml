@@ -2,6 +2,8 @@ project:
   type: gecomt
   # o GitHub Pages do repositório gecomt/gecomt.github.io publica a pasta docs/ da branch main
   output-dir: docs
+  # imagens de compartilhamento dos posts (og.png); requer Python com Pillow
+  pre-render: python3 _ferramentas/cartoes_og.py
   resources:
     - "assets/images/logos/*.svg"
     - "equipe/*.png"
@@ -45,6 +47,9 @@ website:
           - text: "Equipe"
             icon: people
             href: equipe.qmd
+          - text: "Participe"
+            icon: person-plus
+            href: participe.qmd
           - text: "Contato"
             icon: envelope
             href: sobre.qmd#contato
@@ -81,6 +86,8 @@ website:
       - [O grupo](/sobre.html)
       - [Equipe](/equipe.html)
       - [Blog](/blog/)
+      - [Receber por e-mail](https://blogtrottr.com/?subscribe=https://gecomt.github.io/blog/index.xml)
+      - [Participe](/participe.html)
       - [Contato](/sobre.html#contato)
       :::
 
