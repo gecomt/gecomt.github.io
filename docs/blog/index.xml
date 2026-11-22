@@ -10,12 +10,14 @@
 <atom:link href="https://gecomt.github.io/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description>Notas de pesquisa, tutoriais com dados abertos e comentários sobre contabilidade e mercado de trabalho.</description>
 <image>
-<url>https://gecomt.github.io/../assets/images/gecomt-og.png</url>
+<url>https://gecomt.github.io/assets/images/gecomt-og.png</url>
 <title>GECOMT</title>
 <link>https://gecomt.github.io/blog/</link>
+<height>76</height>
+<width>144</width>
 </image>
-<generator>quarto-1.9.36</generator>
-<lastBuildDate>Fri, 13 Nov 2026 03:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Fri, 13 Nov 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>Boas-vindas ao blog do GECOMT</title>
   <dc:creator>Equipe GECOMT</dc:creator>
@@ -52,7 +54,7 @@
   <category>Anúncio</category>
   <category>GECOMT</category>
   <guid>https://gecomt.github.io/blog/posts/2026-11-13-boas-vindas/</guid>
-  <pubDate>Fri, 13 Nov 2026 03:00:00 GMT</pubDate>
+  <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2026-11-13-boas-vindas/thumbnail.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
@@ -123,7 +125,7 @@ font-style: inherit;">"caged.duckdb"</span></span>
   <category>R</category>
   <category>Dados abertos</category>
   <guid>https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datacaged/</guid>
-  <pubDate>Fri, 13 Nov 2026 03:00:00 GMT</pubDate>
+  <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
@@ -285,7 +287,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
   <category>Dados abertos</category>
   <category>Mercado de trabalho</category>
   <guid>https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datarais/</guid>
-  <pubDate>Fri, 13 Nov 2026 03:00:00 GMT</pubDate>
+  <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datarais/thumbnail.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
@@ -441,7 +443,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
   <category>Dados abertos</category>
   <category>R</category>
   <guid>https://gecomt.github.io/blog/posts/2026-11-13-microdados-novo-caged/</guid>
-  <pubDate>Fri, 13 Nov 2026 03:00:00 GMT</pubDate>
+  <pubDate>Fri, 13 Nov 2026 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png" medium="image" type="image/png" height="81" width="144"/>
 </item>
 <item>
@@ -475,7 +477,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>Ciência de dados</category>
   <guid>https://gecomt.github.io/blog/posts/2024-08-14-treinamento-r-rstudio/</guid>
-  <pubDate>Wed, 14 Aug 2024 03:00:00 GMT</pubDate>
+  <pubDate>Wed, 14 Aug 2024 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2024-08-14-treinamento-r-rstudio/treinamento.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -531,7 +533,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>Ciência de dados</category>
   <guid>https://gecomt.github.io/blog/posts/2024-08-11-boas-praticas-r/</guid>
-  <pubDate>Sun, 11 Aug 2024 03:00:00 GMT</pubDate>
+  <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2024-08-11-boas-praticas-r/boaspraticasr.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -612,7 +614,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
 <a onclick="window.scrollTo(0, 0); return false;" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> De volta ao topo</a> ]]></description>
   <category>Mercado de trabalho</category>
   <guid>https://gecomt.github.io/blog/posts/2024-08-11-contador-mercado-trabalho/</guid>
-  <pubDate>Sun, 11 Aug 2024 03:00:00 GMT</pubDate>
+  <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2024-08-11-contador-mercado-trabalho/contadortrabalho.webp" medium="image" type="image/webp"/>
 </item>
 <item>
@@ -752,7 +754,7 @@ font-style: inherit;">TRUE</span>)</span></code></pre></div></div>
   <category>R</category>
   <category>Ciência de dados</category>
   <guid>https://gecomt.github.io/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/</guid>
-  <pubDate>Sun, 11 Aug 2024 03:00:00 GMT</pubDate>
+  <pubDate>Sun, 11 Aug 2024 00:00:00 GMT</pubDate>
   <media:content url="https://gecomt.github.io/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/rinstalacao.webp" medium="image" type="image/webp"/>
 </item>
 </channel>
