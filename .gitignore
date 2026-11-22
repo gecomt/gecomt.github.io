@@ -5,5 +5,5 @@
 .DS_Store
 
 **/*.quarto_ipynb
-dashboard/data-raw/
+# dashboard/data-raw/ é versionado: guarda os agregados usados pela atualização automática
 dados-tmp/

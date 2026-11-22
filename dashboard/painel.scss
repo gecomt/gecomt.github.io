@@ -98,3 +98,27 @@ html body.quarto-dashboard .bslib-value-box.valuebox .value-box-area {
   margin: .15rem 0 .25rem;
 }
 .quarto-dashboard .bslib-value-box .value-box-title { font-size: .92rem; }
+
+/* Botões de exportação e link da visão (barra lateral) */
+.painel-acoes {
+  display: flex;
+  flex-direction: column;
+  gap: .4rem;
+  margin-top: .8rem;
+}
+.painel-btn {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  width: 100%;
+  padding: .45rem .7rem;
+  border-radius: .5rem;
+  font-size: .82rem;
+  font-weight: 600;
+  text-align: left;
+  border: 1px solid rgba(128, 128, 128, .35);
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  &:hover { border-color: #E0A82E; background: rgba(243, 192, 67, .12); }
+}

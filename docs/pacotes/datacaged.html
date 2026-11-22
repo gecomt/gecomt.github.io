@@ -123,9 +123,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
     }
 
     const options = {
-      valueNames: ['listing-image','listing-date','listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-date','listing-title','listing-description','listing-categories','listing-reading-time',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-date-modified-sort'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-date","listing-image","listing-description"],
+      searchColumns: ["listing-project","listing-website","listing-syntax-highlighting","listing-respect-user-color-scheme","listing-format","listing-lang","listing-execute","listing-engines","listing-language","listing-title-block-banner","listing-toc-location","listing-author","listing-date-format","listing-citation","listing-google-scholar","listing-appendix-cite-as","listing-lightbox","listing-comments","listing-title","listing-description","listing-date","listing-categories","listing-image","listing-image-alt","listing-path","listing-outputHref","listing-date-modified","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -699,50 +699,65 @@ window.Quarto = {
 </section>
 <section id="posts-sobre-o-datacaged" class="level2">
 <h2 class="anchored" data-anchor-id="posts-sobre-o-datacaged">Posts sobre o dataCAGED</h2>
-<div id="listing-posts-datacaged" class="quarto-listing quarto-listing-container-grid">
-<div class="list grid quarto-listing-cols-2">
-<div class="g-col-1" data-index="0" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
-<a href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" class="thumbnail-image card-img" style="height: 232px;" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Conheça o dataCAGED: microdados do CAGED direto no DuckDB
-</h5>
-<div class="card-text listing-description delink">
-<p>O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o trabalho de baixar, ler e organizar os microdados do CAGED.</p>
+<div id="listing-posts-datacaged" class="quarto-listing quarto-listing-container-custom">
+<div class="list nv-grade nv-grade-simples">
+
+  <article data-index="0" data-categories="ZGF0YUNBR0VEJTJDUGFjb3RlcyUyQ1IlMkNEYWRvcyUyMGFiZXJ0b3M=" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597570000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="253">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-conheca-o-datacaged/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-conheca-o-datacaged/thumbnail.png" alt="Cartão com o título Conheça o dataCAGED e o logo hexagonal do pacote." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        <p class="nv-cartao-temas listing-categories">dataCAGED · Pacotes · R</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Conheça o dataCAGED: microdados do CAGED direto no DuckDB</h3>
+        
+        <div class="nv-cartao-resumo listing-description">O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o
+trabalho de baixar, ler e organizar os microdados do CAGED.
 </div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 de novembro de 2026
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
+
+  <article data-index="1" data-categories="ZGF0YUNBR0VEJTJDTWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8lMkNEYWRvcyUyMGFiZXJ0b3MlMkNS" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597514000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="336">
+    <a class="nv-cartao" href="../blog/posts/2026-11-13-microdados-novo-caged/index.html">
+      <div class="nv-cartao-img">
+        
+        <img src="../blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png" alt="Cartão com o título Microdados do Novo CAGED: primeiros passos em R." loading="lazy" class="listing-image">
+        
+      </div>
+      <div class="nv-cartao-corpo">
+        
+        <p class="nv-cartao-temas listing-categories">dataCAGED · Mercado de trabalho · Dados abertos</p>
+        
+        <h3 class="nv-cartao-titulo listing-title no-anchor">Microdados do Novo CAGED: primeiros passos em R</h3>
+        
+        <div class="nv-cartao-resumo listing-description">Roteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote
+dataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do Norte.
 </div>
-</div>
-</div>
-</div></a>
-</div>
-<div class="g-col-1" data-index="1" data-categories="ZGF0YUNBR0VEJTJDTWVyY2FkbyUyMGRlJTIwdHJhYmFsaG8lMkNEYWRvcyUyMGFiZXJ0b3MlMkNS" data-listing-date-sort="1794538800000" data-listing-file-modified-sort="1794597514000" data-listing-date-modified-sort="NaN" data-listing-reading-time-sort="2" data-listing-word-count-sort="336">
-<a href="../blog/posts/2026-11-13-microdados-novo-caged/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../blog/posts/2026-11-13-microdados-novo-caged/thumbnail.png" class="thumbnail-image card-img" style="height: 232px;" alt="Cartão com o título Microdados do Novo CAGED: primeiros passos em R.">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Microdados do Novo CAGED: primeiros passos em R
-</h5>
-<div class="card-text listing-description delink">
-<p>Roteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote dataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do…</p>
-</div>
-<div class="card-attribution card-text-small end">
-<div class="listing-date">
-13 de novembro de 2026
-</div>
-</div>
-</div>
-</div></a>
-</div>
+        
+        <div class="nv-cartao-rodape">
+          <span class="nv-cartao-meta">
+            <time class="listing-date" datetime="2026-11-13">13 de novembro de 2026</time>
+            <span class="nv-sep" aria-hidden="true">·</span><span>2 min de leitura</span>
+          </span>
+          <span class="nv-cartao-ler" aria-hidden="true">Ler <i class="bi bi-arrow-right"></i></span>
+        </div>
+      </div>
+    </a>
+  </article>
+
 </div>
 <div class="listing-no-matching d-none">Sem itens correspondentes</div>
 </div>

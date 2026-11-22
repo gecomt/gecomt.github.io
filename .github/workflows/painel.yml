@@ -1,0 +1,98 @@
+# Atualização automática do Painel do Mercado de Trabalho
+# - Toda segunda-feira verifica se há competência nova do Novo CAGED no espelho do
+#   Hugging Face; se houver, reprocessa o ano correspondente.
+# - Atualiza sempre a PNAD Contínua (API SIDRA/IBGE), que é leve.
+# - Exporta os arquivos do painel, os destaques da página inicial e renderiza o site.
+# A RAIS (anual) continua sendo processada manualmente (dashboard/scripts/03_rais.R).
+name: Atualiza o painel
+
+on:
+  schedule:
+    - cron: "17 9 * * 1"   # segundas-feiras, 6h17 em Brasília
+  workflow_dispatch:
+    inputs:
+      forcar_caged:
+        description: "Reprocessar o Novo CAGED do ano mais recente mesmo sem competência nova"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: painel
+  cancel-in-progress: false
+
+jobs:
+  atualiza:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env:
+      CAGED_TMP: ${{ runner.temp }}/caged
+      CAGED_MEM: 8GB
+      CAGED_WORKERS: 2
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          use-public-rspm: true
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          packages: |
+            any::datacaged
+            any::arrow
+            any::duckdb
+            any::DBI
+            any::dplyr
+            any::readr
+            any::jsonlite
+
+      - name: Verifica competência nova do Novo CAGED
+        id: verifica
+        run: Rscript dashboard/scripts/00_verifica.R
+
+      - name: Novo CAGED (ano mais recente)
+        if: steps.verifica.outputs.caged_novo == 'true' || inputs.forcar_caged
+        run: Rscript dashboard/scripts/01_caged.R ${{ steps.verifica.outputs.caged_ano }} ${{ steps.verifica.outputs.caged_ano }}
+
+      - name: PNAD Contínua (SIDRA)
+        run: Rscript dashboard/scripts/02_pnadc.R
+
+      - name: Exporta dados e destaques
+        run: |
+          Rscript dashboard/scripts/04_exportar.R
+          Rscript dashboard/scripts/05_destaques.R
+
+      - name: Há mudança nos dados?
+        id: mudou
+        run: |
+          # ignora a data de atualização: só publica se algum dado mudou
+          if git diff --quiet -- dashboard/data-raw && \
+             git diff --quiet -I '"atualizado_em"' -- dashboard/data; then
+            echo "sim=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "sim=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: quarto-dev/quarto-actions/setup@v2
+        if: steps.mudou.outputs.sim == 'true'
+        with:
+          version: 1.9.36
+
+      - name: Renderiza o site
+        if: steps.mudou.outputs.sim == 'true'
+        run: quarto render
+
+      - name: Publica
+        if: steps.mudou.outputs.sim == 'true'
+        run: |
+          git config user.name  "GECOMT (atualização automática)"
+          git config user.email "gecomt@ufersa.edu.br"
+          git add dashboard/data dashboard/data-raw docs
+          git commit -m "Painel: atualização automática dos dados ($(date +%Y-%m-%d))"
+          git pull --rebase origin main
+          git push origin HEAD:main

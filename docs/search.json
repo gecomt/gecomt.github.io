@@ -49,6 +49,13 @@
     "text": "Instalação\n\nGitHub (pak)GitHub (remotes)\n\n\n# install.packages(\"pak\")\npak::pak(\"gecomt/datarais\")\n\n\n# install.packages(\"remotes\")\nremotes::install_github(\"gecomt/datarais\")\n\n\n\n\n\n\n\n\n\nOs arquivos anteriores a 2020 utilizam compressão PPMd e exigem o 7-Zip instalado. Recomenda-se, ainda, ao menos 8 GB de RAM e cerca de 20 GB livres em disco por ano de dados de vínculos."
   },
   {
+    "objectID": "pacotes/datarais.html#comece-em-três-linhas",
+    "href": "pacotes/datarais.html#comece-em-três-linhas",
+    "title": "dataRAIS",
+    "section": "Comece em três linhas",
+    "text": "Comece em três linhas\nlibrary(datarais)\nrais_load(years = 2023, type = \"vinculos\", db_path = \"rais.duckdb\")   # baixa e grava\nrais_tbl(rais_connect(\"rais.duckdb\"), year = 2023) |&gt; dplyr::count(sigla_uf)  # consulta"
+  },
+  {
     "objectID": "pacotes/datarais.html#uso-rápido",
     "href": "pacotes/datarais.html#uso-rápido",
     "title": "dataRAIS",
@@ -70,6 +77,13 @@
     "text": "Funções principais\n\n\n\n\n\n\n\nFunção\nDescrição\n\n\n\n\nrais_load()\nPipeline completo (download, leitura e gravação no DuckDB)\n\n\nrais_update()\nBaixa apenas os anos ainda ausentes no banco\n\n\nrais_connect() / rais_tbl()\nConexão e referência às tabelas\n\n\nrais_available()\nAnos disponíveis no Hugging Face\n\n\nrais_col_info()\nMetadados das variáveis (tipo, descrição e disponibilidade)\n\n\nrais_layouts()\nResumo dos leiautes históricos\n\n\nrais_to_parquet()\nExporta tabelas para Parquet"
   },
   {
+    "objectID": "pacotes/datarais.html#novidades",
+    "href": "pacotes/datarais.html#novidades",
+    "title": "dataRAIS",
+    "section": "Novidades",
+    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
+  },
+  {
     "objectID": "pacotes/datarais.html#como-citar",
     "href": "pacotes/datarais.html#como-citar",
     "title": "dataRAIS",
@@ -81,7 +95,7 @@
     "href": "pacotes/datarais.html#posts-sobre-o-datarais",
     "title": "dataRAIS",
     "section": "Posts sobre o dataRAIS",
-    "text": "Posts sobre o dataRAIS\n\n\n\n\n\n\n\n\n\n\nConheça o dataRAIS: quatro décadas de RAIS em R\n\n\nO novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas entre leiautes e consultas rápidas em DuckDB.\n\n\n\n13 de novembro de 2026\n\n\n\n\n\n\nSem itens correspondentes"
+    "text": "Posts sobre o dataRAIS\n\n\n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        dataRAIS · Pacotes · R\n        \n        Conheça o dataRAIS: quatro décadas de RAIS em R\n        \n        O novo pacote do GECOMT dá acesso aos microdados da RAIS de 1985 a 2025, com variáveis padronizadas\nentre leiautes e consultas rápidas em DuckDB.\n\n        \n        \n          \n            13 de novembro de 2026\n            ·2 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n\nSem itens correspondentes"
   },
   {
     "objectID": "blog/index.html",
@@ -350,6 +364,13 @@
     "text": "Instalação\n\nCRAN (estável)GitHub (desenvolvimento)\n\n\ninstall.packages(\"datacaged\")\n\n\n# install.packages(\"pak\")\npak::pak(\"gecomt/datacaged\")\n\n\n\n\n\n\n\n\n\nOs arquivos do CAGED antigo (anteriores a 2020) utilizam compressão PPMd e exigem o 7-Zip instalado. O Novo CAGED funciona sem software adicional."
   },
   {
+    "objectID": "pacotes/datacaged.html#comece-em-três-linhas",
+    "href": "pacotes/datacaged.html#comece-em-três-linhas",
+    "title": "dataCAGED",
+    "section": "Comece em três linhas",
+    "text": "Comece em três linhas\nlibrary(datacaged)\ncaged_load(years = 2025, months = 1:3, db_path = \"caged.duckdb\")   # baixa e grava\ncaged_info(\"caged.duckdb\")                                          # confere o banco"
+  },
+  {
     "objectID": "pacotes/datacaged.html#uso-rápido",
     "href": "pacotes/datacaged.html#uso-rápido",
     "title": "dataCAGED",
@@ -371,6 +392,13 @@
     "text": "Funções principais\n\n\n\n\n\n\n\nFunção\nDescrição\n\n\n\n\ncaged_load()\nPipeline completo (download, leitura e gravação no DuckDB)\n\n\ncaged_adjustments_load()\nPipeline dos ajustes\n\n\ncaged_update()\nBaixa apenas as competências novas\n\n\ncaged_connect()\nAbre a conexão com o banco\n\n\ncaged_info()\nEstatísticas do banco\n\n\ncaged_hf_files()\nLista as competências disponíveis\n\n\ncaged_to_parquet()\nExporta tabelas para Parquet"
   },
   {
+    "objectID": "pacotes/datacaged.html#novidades",
+    "href": "pacotes/datacaged.html#novidades",
+    "title": "dataCAGED",
+    "section": "Novidades",
+    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
+  },
+  {
     "objectID": "pacotes/datacaged.html#como-citar",
     "href": "pacotes/datacaged.html#como-citar",
     "title": "dataCAGED",
@@ -382,7 +410,7 @@
     "href": "pacotes/datacaged.html#posts-sobre-o-datacaged",
     "title": "dataCAGED",
     "section": "Posts sobre o dataCAGED",
-    "text": "Posts sobre o dataCAGED\n\n\n\n\n\n\n\n\n\n\nConheça o dataCAGED: microdados do CAGED direto no DuckDB\n\n\nO GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o trabalho de baixar, ler e organizar os microdados do CAGED.\n\n\n\n13 de novembro de 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nMicrodados do Novo CAGED: primeiros passos em R\n\n\nRoteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote dataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do…\n\n\n\n13 de novembro de 2026\n\n\n\n\n\n\nSem itens correspondentes"
+    "text": "Posts sobre o dataCAGED\n\n\n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        dataCAGED · Pacotes · R\n        \n        Conheça o dataCAGED: microdados do CAGED direto no DuckDB\n        \n        O GECOMT apresenta o dataCAGED, pacote R disponível no CRAN que reduz a uma única função o\ntrabalho de baixar, ler e organizar os microdados do CAGED.\n\n        \n        \n          \n            13 de novembro de 2026\n            ·2 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        dataCAGED · Mercado de trabalho · Dados abertos\n        \n        Microdados do Novo CAGED: primeiros passos em R\n        \n        Roteiro introdutório para baixar, armazenar e consultar os microdados do Novo CAGED com o pacote\ndataCAGED, calculando o saldo mensal de empregos formais no Rio Grande do Norte.\n\n        \n        \n          \n            13 de novembro de 2026\n            ·2 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n\nSem itens correspondentes"
   },
   {
     "objectID": "equipe/alexsandro-prado.html#publicações-no-blog",
@@ -390,33 +418,5 @@
     "title": "Prof. Dr. Alexsandro Prado",
     "section": "Publicações no blog",
     "text": "Publicações no blog\n\n\n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Treinamento: R e Rstudio\n        \n        \n        \n        \n          \n            14 de agosto de 2024\n            ·1 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Boas práticas no Uso do R - parte I\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·3 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        Mercado de trabalho\n        \n        O Contador e o Mercado de Trabalho\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·4 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Instalação do R, RStudio e Rtools no Windows\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·5 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n\nSem itens correspondentes"
-  },
-  {
-    "objectID": "pacotes/datacaged.html#comece-em-três-linhas",
-    "href": "pacotes/datacaged.html#comece-em-três-linhas",
-    "title": "dataCAGED",
-    "section": "Comece em três linhas",
-    "text": "Comece em três linhas\nlibrary(datacaged)\ncaged_load(years = 2025, months = 1:3, db_path = \"caged.duckdb\")   # baixa e grava\ncaged_info(\"caged.duckdb\")                                          # confere o banco"
-  },
-  {
-    "objectID": "pacotes/datacaged.html#novidades",
-    "href": "pacotes/datacaged.html#novidades",
-    "title": "dataCAGED",
-    "section": "Novidades",
-    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
-  },
-  {
-    "objectID": "pacotes/datarais.html#comece-em-três-linhas",
-    "href": "pacotes/datarais.html#comece-em-três-linhas",
-    "title": "dataRAIS",
-    "section": "Comece em três linhas",
-    "text": "Comece em três linhas\nlibrary(datarais)\nrais_load(years = 2023, type = \"vinculos\", db_path = \"rais.duckdb\")   # baixa e grava\nrais_tbl(rais_connect(\"rais.duckdb\"), year = 2023) |&gt; dplyr::count(sigla_uf)  # consulta"
-  },
-  {
-    "objectID": "pacotes/datarais.html#novidades",
-    "href": "pacotes/datarais.html#novidades",
-    "title": "dataRAIS",
-    "section": "Novidades",
-    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
   }
 ]

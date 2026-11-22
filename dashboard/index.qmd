@@ -92,6 +92,39 @@ caged     = FileAttachment("data/caged_uf_secao.csv").csv({typed: true})
 cagedCont = FileAttachment("data/caged_contabil.csv").csv({typed: true})
 raisCont  = FileAttachment("data/rais_contabil.csv").csv({typed: true})
 raisGeral = FileAttachment("data/rais_geral.csv").csv({typed: true})
+anoMax    = Number(String(meta.caged_ultimo || meta.pnadc_ultimo).slice(0, 4))
+```
+
+```{ojs}
+//| output: false
+// ---------------------------------------------------------------------------
+// Filtros no endereço da página (?uf=24&setor=...) e botões de exportação
+// ---------------------------------------------------------------------------
+urlIni = new URLSearchParams(window.location.search)
+pInt = (k, d, ok = () => true) => { const v = parseInt(urlIni.get(k), 10); return Number.isFinite(v) && ok(v) ? v : d }
+pTxt = (k, d, ok = () => true) => { const v = urlIni.get(k); return v != null && ok(v) ? v : d }
+ufValida = v => v === 0 || ufs.some(d => d.uf === v)
+baixar = (dados, nome, rotulo = "Baixar dados (CSV)") => {
+  const b = htl.html`<button type="button" class="painel-btn"><i class="bi bi-download"></i> ${rotulo}</button>`;
+  b.onclick = () => {
+    const linhas = dados.map(d => Object.fromEntries(Object.entries(d).map(([k, v]) =>
+      [k, v instanceof Date ? v.toISOString().slice(0, 10) : v])));
+    const blob = new Blob(["\ufeff" + d3.csvFormat(linhas)], {type: "text/csv;charset=utf-8"});
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(blob); a.download = nome + ".csv";
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  };
+  return b;
+}
+copiarLink = () => {
+  const b = htl.html`<button type="button" class="painel-btn"><i class="bi bi-link-45deg"></i> Copiar link desta visão</button>`;
+  b.onclick = () => navigator.clipboard.writeText(window.location.href).then(() => {
+    b.innerHTML = '<i class="bi bi-check2"></i> Link copiado';
+    setTimeout(() => { b.innerHTML = '<i class="bi bi-link-45deg"></i> Copiar link desta visão'; }, 1800);
+  });
+  return b;
+}
 ```
 
 ```{ojs}
@@ -222,13 +255,22 @@ Atualizado em ${new Date(meta.atualizado_em + "T12:00").toLocaleDateString("pt-B
 ## {.sidebar}
 
 ```{ojs}
-viewof inicioPnad = Inputs.range([2012, 2026], {label: "A partir de", step: 1, value: 2019})
+viewof inicioPnad = Inputs.range([2012, anoMax], {label: "A partir de", step: 1,
+  value: pInt("pnad", 2019, v => v >= 2012 && v <= anoMax)})
 ```
 
 ::: {.painel-nota}
 Trimestres móveis da Pesquisa Nacional por Amostra de Domicílios Contínua (PNAD Contínua), IBGE.
 Pessoas de 14 anos ou mais. Rendimentos em valores reais do último trimestre.
 :::
+
+```{ojs}
+htl.html`<div class="painel-acoes">
+  ${baixar(pnadInd.filter(d => d.data.getUTCFullYear() >= inicioPnad), "pnadc_indicadores", "Indicadores (CSV)")}
+  ${baixar(pnadPos.filter(d => d.data.getUTCFullYear() >= inicioPnad), "pnadc_posicao", "Posição na ocupação (CSV)")}
+  ${baixar(pnadAtiv.filter(d => d.data.getUTCFullYear() >= inicioPnad), "pnadc_atividade", "Grupamentos de atividade (CSV)")}
+  ${copiarLink()}</div>`
+```
 
 ## Row
 
@@ -317,17 +359,25 @@ ${mini(pnadInd.filter(d => d.indicador === "massa_rend" && pnadFiltro(d)).map(d 
 ## {.sidebar}
 
 ```{ojs}
-viewof ufSel = Inputs.select(new Map([["Brasil", 0], ...ufs.map(d => [d.nome_uf, d.uf])]), {label: "Unidade da Federação", value: 0})
+viewof ufSel = Inputs.select(new Map([["Brasil", 0], ...ufs.map(d => [d.nome_uf, d.uf])]), {label: "Unidade da Federação", value: pInt("uf", 0, ufValida)})
 viewof setorSel = Inputs.select(new Map([["Todos os setores", "*"],
   ...["Agropecuária", "Indústria", "Construção", "Comércio", "Serviços"].map(g => [`${g} (grupamento)`, "g:" + g]),
-  ...[...secoes].map(([k, v]) => [`${k} · ${v}`, k])]), {label: "Setor de atividade", value: "*"})
-viewof inicioCaged = Inputs.range([2020, 2026], {label: "A partir de", step: 1, value: 2020})
+  ...[...secoes].map(([k, v]) => [`${k} · ${v}`, k])]), {label: "Setor de atividade",
+  value: pTxt("setor", "*", v => v === "*" || secoes.has(v) || /^g:(Agropecuária|Indústria|Construção|Comércio|Serviços)$/.test(v))})
+viewof inicioCaged = Inputs.range([2020, anoMax], {label: "A partir de", step: 1,
+  value: pInt("caged", 2020, v => v >= 2020 && v <= anoMax)})
 ```
 
 ::: {.painel-nota}
 Novo CAGED (MTE), a partir de janeiro de 2020. Saldo = admissões − desligamentos, com declarações fora
 do prazo e exclusões. Salário médio de admissão: média nominal, contratos com jornada e salário válidos.
 :::
+
+```{ojs}
+htl.html`<div class="painel-acoes">
+  ${baixar(selPeriodo.map(d => ({recorte: rotuloSel, ...d})), "novo_caged_serie", "Série mensal (CSV)")}
+  ${copiarLink()}</div>`
+```
 
 ## Column
 
@@ -468,9 +518,11 @@ Inputs.table(selPeriodo.slice().reverse().map(d => ({
 
 ```{ojs}
 viewof ocupSel = Inputs.checkbox([...ocupacoes.keys()], {label: "Ocupação (CBO 2002)",
-  value: [...ocupacoes.keys()], format: c => `${cboFmt(c)} · ${ocupacoes.get(c)}`})
-viewof setorCont = Inputs.radio(["Todos", "Público", "Privado"], {label: "Setor", value: "Todos"})
-viewof ufCont = Inputs.select(new Map([["Brasil", 0], ...ufs.map(d => [d.nome_uf, d.uf])]), {label: "Unidade da Federação", value: 0})
+  value: (() => { const v = (urlIni.get("cbo") || "").split(",").filter(c => ocupacoes.has(c)); return v.length ? v : [...ocupacoes.keys()] })(),
+  format: c => `${cboFmt(c)} · ${ocupacoes.get(c)}`})
+viewof setorCont = Inputs.radio(["Todos", "Público", "Privado"], {label: "Setor",
+  value: pTxt("vinculo", "Todos", v => ["Todos", "Público", "Privado"].includes(v))})
+viewof ufCont = Inputs.select(new Map([["Brasil", 0], ...ufs.map(d => [d.nome_uf, d.uf])]), {label: "Unidade da Federação", value: pInt("ufc", 0, ufValida)})
 ```
 
 ::: {.painel-nota}
@@ -478,6 +530,31 @@ Estoque e remuneração: RAIS ${meta.rais_ano}, vínculos ativos em 31/12; setor
 natureza jurídica da administração pública (grupo 1). Fluxos: Novo CAGED, empregos celetistas; setor
 público aproximado pela seção O da CNAE (administração pública).
 :::
+
+```{ojs}
+htl.html`<div class="painel-acoes">
+  ${baixar(contMes.map(d => ({recorte: rotuloCont, ...d})), "contabeis_caged_serie", "Série do Novo CAGED (CSV)")}
+  ${baixar(raisSel, "contabeis_rais_" + meta.rais_ano, `Microdados agregados da RAIS ${meta.rais_ano} (CSV)`)}
+  ${copiarLink()}</div>`
+```
+
+```{ojs}
+//| output: false
+// Mantém os filtros no endereço da página, para compartilhar a visão escolhida
+sincronizaURL = {
+  const q = new URLSearchParams();
+  if (inicioPnad !== 2019) q.set("pnad", inicioPnad);
+  if (ufSel !== 0) q.set("uf", ufSel);
+  if (setorSel !== "*") q.set("setor", setorSel);
+  if (inicioCaged !== 2020) q.set("caged", inicioCaged);
+  if (ocupSel.length && ocupSel.length < ocupacoes.size) q.set("cbo", ocupSel.join(","));
+  if (setorCont !== "Todos") q.set("vinculo", setorCont);
+  if (ufCont !== 0) q.set("ufc", ufCont);
+  const s = q.toString();
+  history.replaceState(history.state, "", window.location.pathname + (s ? "?" + s : "") + window.location.hash);
+  return s;
+}
+```
 
 ```{ojs}
 //| output: false
