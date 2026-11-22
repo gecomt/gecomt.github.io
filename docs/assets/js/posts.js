@@ -158,15 +158,90 @@
     return true;
   }
 
+  /* ---------- Sobre o autor (dados de equipe/membros.yml, via /equipe.html) ---------- */
+  var autorBox = el("section", "nv-extra nv-autor");
+  var ICONES = { Lattes: "mortarboard-fill", ORCID: "person-badge", GitHub: "github", Site: "globe2", "E-mail": "envelope" };
+  function norm(t) { return String(t || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().trim(); }
+  function cartaoAutor(m) {
+    var perfil = m.s ? "/equipe/" + m.s + ".html" : "";
+    var links = (m.l || []).map(function (l) {
+      return '<a href="' + esc(l[1]) + '" title="' + esc(l[0]) + '" aria-label="' + esc(l[0]) + '"><i class="bi bi-' + (ICONES[l[0]] || "link-45deg") + '"></i></a>';
+    }).join("");
+    return '<div class="nv-autor-item">' +
+      (m.i ? '<img class="nv-autor-foto" src="' + esc(m.i) + '" alt="Foto de ' + esc(m.n) + '" loading="lazy">' : "") +
+      '<div class="nv-autor-txt"><p class="nv-autor-nome">' + (perfil ? '<a href="' + perfil + '">' + esc(m.n) + "</a>" : esc(m.n)) + "</p>" +
+      (m.f ? '<p class="nv-autor-funcao">' + esc(m.f) + "</p>" : "") +
+      (m.d ? '<p class="nv-autor-desc">' + esc(m.d) + "</p>" : "") +
+      '<div class="nv-autor-links">' + links + (perfil ? '<a class="nv-autor-perfil" href="' + perfil + '">Perfil e publicações <i class="bi bi-arrow-right"></i></a>' : "") + "</div>" +
+      "</div></div>";
+  }
+  function montaAutores(membros) {
+    var achados = [], entidade = false;
+    autores.forEach(function (a) {
+      if (ehEntidade(a)) { entidade = true; return; }
+      var m = membros.filter(function (x) { return norm(x.a) === norm(a) || norm(x.n).indexOf(norm(a)) >= 0; })[0];
+      if (m) achados.push(m);
+    });
+    // nomes do autor no cabeçalho viram links para o perfil
+    document.querySelectorAll(".quarto-title-meta-contents p.author, .quarto-title-meta-contents p:not(.date)").forEach(function (p) {
+      var m = membros.filter(function (x) { return x.s && norm(x.a) === norm(p.textContent); })[0];
+      if (m && !p.querySelector("a")) p.innerHTML = '<a href="/equipe/' + m.s + '.html">' + esc(p.textContent.trim()) + "</a>";
+    });
+    var html = achados.map(cartaoAutor).join("");
+    if (entidade) {
+      html += '<div class="nv-autor-item"><img class="nv-autor-foto nv-autor-logo" src="/assets/images/gecomt_emblema_transparente_fundo_escuro.svg" alt="Emblema do GECOMT">' +
+        '<div class="nv-autor-txt"><p class="nv-autor-nome"><a href="/sobre.html">Equipe GECOMT</a></p>' +
+        '<p class="nv-autor-funcao">Grupo de Estudos sobre Contabilidade e Mercado de Trabalho (UFERSA)</p>' +
+        '<p class="nv-autor-desc">Texto produzido coletivamente pelos integrantes do grupo de pesquisa.</p>' +
+        '<div class="nv-autor-links"><a class="nv-autor-perfil" href="/equipe.html">Conheça a equipe <i class="bi bi-arrow-right"></i></a></div></div></div>';
+    }
+    if (!html) return false;
+    var n = achados.length + (entidade ? 1 : 0);
+    autorBox.innerHTML = '<h2 class="nv-extra-tit">' + (n > 1 ? "Sobre os autores" : "Sobre o autor") + "</h2>" + html;
+    return true;
+  }
+
   var bloco = el("div", "nv-pos-post");
   bloco.appendChild(citar);
   bloco.appendChild(share);
   antesDoTopo(bloco);
-  fetch("/blog/index.html", { credentials: "same-origin" })
-    .then(function (r) { return r.text(); })
-    .then(function (html) {
-      var m = html.match(/<script type="application\/json" id="nv-indice-posts">([\s\S]*?)<\/script>/);
-      if (m && montaRelacionados(JSON.parse(m[1]))) bloco.insertBefore(leia, bloco.firstChild);
-    })
+  function indiceJSON(pagina, id) {
+    return fetch(pagina, { credentials: "same-origin" })
+      .then(function (r) { return r.text(); })
+      .then(function (html) {
+        var re = new RegExp('<script type="application/json" id="' + id + '">([\\s\\S]*?)</script>');
+        var m = html.match(re);
+        return m ? JSON.parse(m[1]) : null;
+      });
+  }
+  indiceJSON("/equipe.html", "nv-membros")
+    .then(function (membros) { if (membros && montaAutores(membros)) bloco.insertBefore(autorBox, bloco.firstChild); })
+    .catch(function () { /* sem dados da equipe */ });
+  indiceJSON("/blog/index.html", "nv-indice-posts")
+    .then(function (indice) { if (indice && montaRelacionados(indice)) bloco.insertBefore(leia, citar); })
     .catch(function () { /* sem índice, segue sem "Leia também" */ });
+
+  /* ---------- Barra de progresso de leitura ---------- */
+  var barra = el("div", "nv-progresso");
+  barra.setAttribute("aria-hidden", "true");
+  document.body.appendChild(barra);
+  var agendado = false;
+  function progresso() {
+    agendado = false;
+    var r = main.getBoundingClientRect();
+    var total = r.height - window.innerHeight * 0.6;
+    var feito = Math.min(1, Math.max(0, -r.top / (total > 0 ? total : 1)));
+    barra.style.transform = "scaleX(" + feito.toFixed(4) + ")";
+  }
+  window.addEventListener("scroll", function () { if (!agendado) { agendado = true; requestAnimationFrame(progresso); } }, { passive: true });
+  window.addEventListener("resize", progresso);
+  progresso();
+
+  /* ---------- Imagem de capa ao fundo do cabeçalho ---------- */
+  var og = document.querySelector('meta[property="og:image"]');
+  var banner = document.querySelector(".quarto-title-banner");
+  if (og && banner && !/gecomt-og\.png$/.test(og.content)) {
+    banner.style.setProperty("--nv-capa", 'url("' + og.content.replace(/"/g, "%22") + '")');
+    banner.classList.add("nv-com-capa");
+  }
 })();

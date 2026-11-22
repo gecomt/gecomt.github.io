@@ -1,20 +1,35 @@
-# Cada item vira um cartão na página "Equipe".
-# Para incluir um membro, copie um bloco, ajuste os campos e
-# coloque a foto (quadrada, 600 x 600 px) nesta pasta, informando o caminho
-# a partir da raiz do projeto (ex.: equipe/nome-sobrenome.png).
+# Cada item vira um cartão na página "Equipe" e alimenta a caixa de autor dos posts.
+# Para incluir um membro:
+#   1. copie um bloco e ajuste os campos (deixe vazios os links que não tiver);
+#   2. coloque a foto quadrada (600 x 600 px) nesta pasta;
+#   3. em "autor", use exatamente o nome que aparecerá no campo author dos posts;
+#   4. crie a página individual equipe/<slug>.qmd copiando equipe/alexsandro-prado.qmd.
+# categoria: Coordenação, Docentes, Pesquisadores, Pós-graduação, Graduação ou Egressos
 - title: "Prof. Dr. Alexsandro Prado"
+  autor: "Alexsandro Prado"
+  slug: alexsandro-prado
   subtitle: "Coordenador"
+  categoria: "Coordenação"
   description: >
     Professor Adjunto do Departamento de Ciências Sociais Aplicadas e Humanas
     da UFERSA. Doutor em Economia (UFPB) e mestre em Ciências Contábeis (UnB).
     Pesquisa mercado de trabalho com microdados públicos.
   image: equipe/alexsandro-prado.png
-  path: https://alexsandroprado.github.io
-  categoria: "Coordenação"
+  site: "https://alexsandroprado.github.io"
+  lattes: ""
+  orcid: ""
+  github: "alexsandroprado"
+  email: "alexsandro.prado@ufersa.edu.br"
 
 # - title: "Nome do(a) pesquisador(a)"
+#   autor: "Nome Sobrenome"
+#   slug: nome-sobrenome
 #   subtitle: "Pesquisador(a)"
+#   categoria: "Pesquisadores"
 #   description: "Breve descrição da formação e dos temas de pesquisa."
 #   image: equipe/nome-sobrenome.png
-#   path: "http://lattes.cnpq.br/0000000000000000"
-#   categoria: "Pesquisadores"
+#   site: ""
+#   lattes: "http://lattes.cnpq.br/0000000000000000"
+#   orcid: "0000-0000-0000-0000"
+#   github: ""
+#   email: ""

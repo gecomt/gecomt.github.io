@@ -7,6 +7,17 @@ citation: true
 google-scholar: true
 # a citação aparece no bloco "Como citar" (assets/js/posts.js), em ABNT e BibTeX
 appendix-cite-as: false
+lightbox: auto
+# Comentários (giscus): habilite as Discussions do repositório e instale o app
+# https://github.com/apps/giscus; depois troque "comments: false" pelo bloco abaixo.
+# comments:
+#   giscus:
+#     repo: gecomt/gecomt.github.io
+#     category: "Comentários"
+#     mapping: pathname
+#     reactions-enabled: true
+#     loading: lazy
+#     language: pt
 comments: false
 execute:
   freeze: true

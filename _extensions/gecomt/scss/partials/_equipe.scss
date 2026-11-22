@@ -1,0 +1,70 @@
+// Página "Equipe" (template _templates/equipe-cartoes.ejs)
+body.nv-pagina-equipe #listing-membros { display: flex; flex-direction: column; gap: 1.2rem; margin-top: 1.5rem; }
+
+.nv-equipe {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.2rem;
+  > article { display: flex; min-width: 0; }
+}
+
+.nv-membro {
+  display: flex;
+  gap: 1.1rem;
+  width: 100%;
+  padding: 1.3rem;
+  border-radius: 1rem;
+  background: if($is-dark, #10253F, #fff);
+  border: 1px solid if($is-dark, #22395A, #E3E8EF);
+  border-top: 4px solid $gecomt-gold;
+  box-shadow: if($is-dark, none, 0 4px 18px rgba($gecomt-navy, .06));
+}
+
+.nv-membro-foto {
+  flex: 0 0 92px;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 3px solid $gecomt-gold;
+  background: $gecomt-navy;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  img { width: 100%; height: 100%; object-fit: cover; }
+  span { font: 700 2rem $headings-font-family; color: #fff; }
+}
+
+.nv-membro-corpo {
+  min-width: 0;
+  p { margin: 0; }
+  .nv-membro-cat {
+    font: 600 .7rem/1.3 $headings-font-family;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: if($is-dark, $gecomt-gold, $gecomt-gold-deep);
+  }
+  h3.nv-membro-nome {
+    font-size: 1.1rem;
+    margin: .3rem 0 .1rem;
+    border: 0;
+    a { text-decoration: none; color: if($is-dark, #fff, $gecomt-navy); }
+  }
+  .nv-membro-funcao { font-size: .85rem; color: $text-muted; }
+  .nv-membro-desc { font-size: .9rem; margin-top: .55rem; line-height: 1.55; }
+}
+
+.nv-membro-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .35rem .75rem;
+  margin-top: .75rem;
+  a { font-size: 1.05rem; text-decoration: none; color: if($is-dark, $gecomt-gold, $gecomt-navy-light); }
+  a:hover { color: $gecomt-gold-dark; }
+  .nv-membro-mais { font-size: .84rem; font-weight: 600; }
+}
+
+@media (max-width: 575.98px) {
+  .nv-membro { flex-direction: column; }
+}

@@ -1,0 +1,26 @@
+---
+title: "Prof. Dr. Alexsandro Prado"
+subtitle: "Coordenador do GECOMT"
+description: "Perfil e publicações de Alexsandro Prado no blog do GECOMT."
+title-block-banner: true
+toc: false
+membro: "Alexsandro Prado"
+listing:
+  id: posts-membro
+  contents: "../blog/posts/*/index.qmd"
+  include:
+    author: "Alexsandro Prado"
+  template: ../_templates/inicio-cartoes.ejs
+  sort: "date desc"
+  date-format: "YYYY-MM-DD"
+  fields: [image, date, title, description, categories, reading-time, author]
+body-classes: nv-pagina-membro
+---
+
+::: {.nv-perfil data-membro="alexsandro-prado"}
+:::
+
+## Publicações no blog {.nv-perfil-titulo}
+
+::: {#posts-membro}
+:::

@@ -4,16 +4,15 @@ description: "Docentes, pesquisadores e discentes que integram o GECOMT."
 title-block-banner: true
 toc: false
 listing:
+  id: membros
   contents: equipe/membros.yml
-  type: grid
-  grid-columns: 3
-  image-height: 240px
-  max-description-length: 400
-  image-placeholder: assets/images/gecomt-og.png
-  fields: [image, title, subtitle, description]
+  template: _templates/equipe-cartoes.ejs
   sort: false
+  categories: false
   filter-ui: false
   sort-ui: false
+  fields: [image, title, subtitle, description, categoria]
+body-classes: nv-pagina-equipe
 ---
 
 O GECOMT reúne docentes, pesquisadores e discentes de graduação e de pós-graduação da

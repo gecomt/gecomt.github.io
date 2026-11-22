@@ -1,0 +1,63 @@
+<%
+// Página "Equipe": filtro por categoria, cartões com links acadêmicos e índice em JSON
+// (usado na caixa de autor dos posts, em assets/js/posts.js).
+const esc = (s) => String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+for (const it of items) if (!it.categories) it.categories = [it.categoria || "Membros"];
+const ORDEM = ["Coordenação", "Docentes", "Pesquisadores", "Pós-graduação", "Graduação", "Egressos"];
+const abs = (p) => p ? (/^https?:/.test(p) ? p : "/" + String(p).replace(/^\.?\//, "")) : "";
+const cats = [...new Set(items.map(it => it.categoria || "Membros"))]
+  .sort((a, b) => (ORDEM.indexOf(a) + 1 || 99) - (ORDEM.indexOf(b) + 1 || 99));
+const conta = (c) => items.filter(it => (it.categoria || "Membros") === c).length;
+const links = (it) => {
+  const l = [];
+  if (it.lattes) l.push(["Currículo Lattes", it.lattes, "mortarboard-fill", "Lattes"]);
+  if (it.orcid) l.push(["ORCID", /^https?:/.test(it.orcid) ? it.orcid : "https://orcid.org/" + it.orcid, "person-badge", "ORCID"]);
+  if (it.github) l.push(["GitHub", "https://github.com/" + it.github, "github", "GitHub"]);
+  if (it.site) l.push(["Página pessoal", it.site, "globe2", "Site"]);
+  if (it.email) l.push(["E-mail", "mailto:" + it.email, "envelope", "E-mail"]);
+  return l;
+};
+const json = items.map(it => ({
+  n: it.title || "", a: it.autor || "", s: it.slug || "", f: it.subtitle || "",
+  d: String(it.description || "").trim(), i: abs(it.image),
+  l: links(it).map(x => [x[3], x[1]])
+}));
+%>
+```{=html}
+<% if (cats.length > 1) { %>
+<nav class="nv-temas" aria-label="Filtrar por categoria">
+  <div class="quarto-listing-category nv-temas-lista">
+    <button type="button" class="category active" data-category="">Todos <span class="nv-qtd"><%= items.length %></span></button>
+    <% for (const c of cats) { %>
+    <button type="button" class="category" data-category="<%= utils.b64encode(c) %>"><%= esc(c) %> <span class="nv-qtd"><%= conta(c) %></span></button>
+    <% } %>
+  </div>
+</nav>
+<% } %>
+
+<div class="list nv-equipe">
+<% items.forEach((it) => { %>
+  <article <%= metadataAttrs(it) %>>
+    <div class="nv-membro">
+      <a class="nv-membro-foto" href="<%- it.slug ? '/equipe/' + it.slug + '.html' : (it.site || '#') %>">
+        <% if (it.image) { %><img src="<%- abs(it.image) %>" alt="Foto de <%= esc(it.title) %>" loading="lazy"><% } else { %><span><%= esc(String(it.title || '?').replace(/^Prof[a]?\.?\s*(Dr[a]?\.?\s*)?/i, '').charAt(0)) %></span><% } %>
+      </a>
+      <div class="nv-membro-corpo">
+        <p class="nv-membro-cat"><%= esc(it.categoria || "Membros") %></p>
+        <h3 class="nv-membro-nome listing-title no-anchor"><a href="<%- it.slug ? '/equipe/' + it.slug + '.html' : (it.site || '#') %>"><%= esc(it.title) %></a></h3>
+        <% if (it.subtitle) { %><p class="nv-membro-funcao listing-subtitle"><%= esc(it.subtitle) %></p><% } %>
+        <% if (it.description) { %><p class="nv-membro-desc listing-description"><%= esc(String(it.description).trim()) %></p><% } %>
+        <% const ls = links(it); if (ls.length) { %>
+        <div class="nv-membro-links">
+          <% for (const [rot, href, ic] of ls) { %><a href="<%- href %>" title="<%= rot %>" aria-label="<%= rot %> de <%= esc(it.title) %>"><i class="bi bi-<%= ic %>"></i></a><% } %>
+          <% if (it.slug) { %><a class="nv-membro-mais" href="/equipe/<%- it.slug %>.html">Perfil e publicações <i class="bi bi-arrow-right"></i></a><% } %>
+        </div>
+        <% } %>
+      </div>
+    </div>
+  </article>
+<% }) %>
+</div>
+
+<script type="application/json" id="nv-membros"><%= JSON.stringify(json).replace(/</g, "\\u003c") %></script>
+```
