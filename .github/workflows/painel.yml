@@ -28,7 +28,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 120
     env:
-      CAGED_TMP: ${{ runner.temp }}/caged
+      CAGED_TMP: /tmp/caged
       CAGED_MEM: 8GB
       CAGED_WORKERS: 2
       LANG: C.UTF-8
