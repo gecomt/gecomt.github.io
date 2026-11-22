@@ -20,6 +20,20 @@ website:
   image: assets/images/gecomt-og.png
   navbar:
     left:
+      - text: "Blog"
+        href: blog/index.qmd
+      - text: "Produção"
+        menu:
+          - text: "dataCAGED"
+            href: pacotes/datacaged.qmd
+          - text: "dataRAIS"
+            href: pacotes/datarais.qmd
+          - text: "Painel do mercado de trabalho"
+            href: dashboard/index.qmd
+          - text: "Dados abertos (CAGED e RAIS)"
+            href: producao.qmd#dados-abertos
+          - text: "Ver toda a produção"
+            href: producao.qmd
       - text: "Sobre"
         menu:
           - text: "O grupo"
@@ -34,20 +48,6 @@ website:
           - text: "Contato"
             icon: envelope
             href: sobre.qmd#contato
-      - text: "Produção"
-        menu:
-          - text: "dataCAGED"
-            href: pacotes/datacaged.qmd
-          - text: "dataRAIS"
-            href: pacotes/datarais.qmd
-          - text: "Painel do mercado de trabalho"
-            href: dashboard/index.qmd
-          - text: "Dados abertos (CAGED e RAIS)"
-            href: producao.qmd#dados-abertos
-          - text: "Ver toda a produção"
-            href: producao.qmd
-      - text: "Blog"
-        href: blog/index.qmd
     right:
       - text: "Painel"
         icon: bar-chart-line-fill
