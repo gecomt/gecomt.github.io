@@ -8,11 +8,9 @@ listing:
   include:
     categories: "dataRAIS"
   sort: "date desc"
-  type: grid
-  grid-columns: 2
-  fields: [image, date, title, description]
-  image-height: 232px
-  date-format: "D [de] MMMM [de] YYYY"
+  template: ../_templates/inicio-cartoes.ejs
+  fields: [image, date, title, description, categories, reading-time]
+  date-format: "YYYY-MM-DD"
 ---
 
 ::: {.pacote-header}
@@ -26,6 +24,15 @@ O **dataRAIS** (pacote R `datarais`) dá acesso aos microdados da Relação Anua
 Sociais (RAIS), o censo anual do emprego formal no Brasil, cobrindo vínculos e estabelecimentos de
 1985 a 2025, armazenados em banco DuckDB local.
 :::
+
+```{=html}
+<div class="nv-selos">
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/github/r-package/v/gecomt/datarais?label=vers%C3%A3o&color=1B4472" alt="Versão no GitHub" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/badge/ciclo-experimental-E0A82E" alt="Ciclo de vida: experimental" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/github/stars/gecomt/datarais?style=flat&label=estrelas" alt="Estrelas no GitHub" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais/blob/main/LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-133355" alt="Licença MIT" loading="lazy"></a>
+</div>
+```
 
 ::: {.pacote-links}
 [`<i class="bi bi-github"></i>`{=html} GitHub](https://github.com/gecomt/datarais){.btn .btn-gecomt .btn-sm .btn-primary role="button"}
@@ -49,16 +56,35 @@ Sociais (RAIS), o censo anual do emprego formal no Brasil, cobrindo vínculos e 
 
 ## Instalação
 
+::: {.panel-tabset .nv-abas-instalacao}
+## GitHub (pak)
+
 ```r
-# Versão de desenvolvimento (GitHub)
+# install.packages("pak")
 pak::pak("gecomt/datarais")
 ```
+
+## GitHub (remotes)
+
+```r
+# install.packages("remotes")
+remotes::install_github("gecomt/datarais")
+```
+:::
 
 ::: {.callout-note appearance="simple"}
 Os arquivos anteriores a 2020 utilizam compressão PPMd e exigem o
 [7-Zip](https://www.7-zip.org/download.html) instalado. Recomenda-se, ainda, ao menos 8 GB de RAM e
 cerca de 20 GB livres em disco por ano de dados de vínculos.
 :::
+
+## Comece em três linhas
+
+```r
+library(datarais)
+rais_load(years = 2023, type = "vinculos", db_path = "rais.duckdb")   # baixa e grava
+rais_tbl(rais_connect("rais.duckdb"), year = 2023) |> dplyr::count(sigla_uf)  # consulta
+```
 
 ## Uso rápido
 
@@ -110,6 +136,14 @@ DBI::dbDisconnect(con, shutdown = TRUE)
 | `rais_col_info()` | Metadados das variáveis (tipo, descrição e disponibilidade) |
 | `rais_layouts()` | Resumo dos leiautes históricos |
 | `rais_to_parquet()` | Exporta tabelas para Parquet |
+
+## Novidades
+
+```{=html}
+<div class="nv-novidades" data-repo="gecomt/datarais" data-pacote="datarais">
+  <p class="nv-novidades-carregando">Carregando as novidades da versão mais recente…</p>
+</div>
+```
 
 ## Como citar
 

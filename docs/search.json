@@ -32,7 +32,7 @@
     "href": "pacotes/datarais.html",
     "title": "dataRAIS",
     "section": "",
-    "text": "O dataRAIS (pacote R datarais) dá acesso aos microdados da Relação Anual de Informações Sociais (RAIS), o censo anual do emprego formal no Brasil, cobrindo vínculos e estabelecimentos de 1985 a 2025, armazenados em banco DuckDB local.\n\n\n GitHub  Dados no Hugging Face  Reportar problema"
+    "text": "O dataRAIS (pacote R datarais) dá acesso aos microdados da Relação Anual de Informações Sociais (RAIS), o censo anual do emprego formal no Brasil, cobrindo vínculos e estabelecimentos de 1985 a 2025, armazenados em banco DuckDB local.\n\n\n  \n  \n  \n  \n\n\n GitHub  Dados no Hugging Face  Reportar problema"
   },
   {
     "objectID": "pacotes/datarais.html#principais-recursos",
@@ -46,7 +46,7 @@
     "href": "pacotes/datarais.html#instalação",
     "title": "dataRAIS",
     "section": "Instalação",
-    "text": "Instalação\n# Versão de desenvolvimento (GitHub)\npak::pak(\"gecomt/datarais\")\n\n\n\n\n\n\nOs arquivos anteriores a 2020 utilizam compressão PPMd e exigem o 7-Zip instalado. Recomenda-se, ainda, ao menos 8 GB de RAM e cerca de 20 GB livres em disco por ano de dados de vínculos."
+    "text": "Instalação\n\nGitHub (pak)GitHub (remotes)\n\n\n# install.packages(\"pak\")\npak::pak(\"gecomt/datarais\")\n\n\n# install.packages(\"remotes\")\nremotes::install_github(\"gecomt/datarais\")\n\n\n\n\n\n\n\n\n\nOs arquivos anteriores a 2020 utilizam compressão PPMd e exigem o 7-Zip instalado. Recomenda-se, ainda, ao menos 8 GB de RAM e cerca de 20 GB livres em disco por ano de dados de vínculos."
   },
   {
     "objectID": "pacotes/datarais.html#uso-rápido",
@@ -333,7 +333,7 @@
     "href": "pacotes/datacaged.html",
     "title": "dataCAGED",
     "section": "",
-    "text": "O dataCAGED (pacote R datacaged) automatiza todo o fluxo de trabalho com os microdados do Cadastro Geral de Empregados e Desempregados (CAGED): download, leitura e armazenamento em banco analítico local, pronto para consultas com dplyr ou SQL.\n\n\n GitHub  CRAN  Dados no Hugging Face  DOI"
+    "text": "O dataCAGED (pacote R datacaged) automatiza todo o fluxo de trabalho com os microdados do Cadastro Geral de Empregados e Desempregados (CAGED): download, leitura e armazenamento em banco analítico local, pronto para consultas com dplyr ou SQL.\n\n\n  \n  \n  \n  \n  \n\n\n GitHub  CRAN  Dados no Hugging Face  DOI"
   },
   {
     "objectID": "pacotes/datacaged.html#principais-recursos",
@@ -347,7 +347,7 @@
     "href": "pacotes/datacaged.html#instalação",
     "title": "dataCAGED",
     "section": "Instalação",
-    "text": "Instalação\n# Versão estável (CRAN)\ninstall.packages(\"datacaged\")\n\n# Versão de desenvolvimento (GitHub)\npak::pak(\"gecomt/datacaged\")\n\n\n\n\n\n\nOs arquivos do CAGED antigo (anteriores a 2020) utilizam compressão PPMd e exigem o 7-Zip instalado. O Novo CAGED funciona sem software adicional."
+    "text": "Instalação\n\nCRAN (estável)GitHub (desenvolvimento)\n\n\ninstall.packages(\"datacaged\")\n\n\n# install.packages(\"pak\")\npak::pak(\"gecomt/datacaged\")\n\n\n\n\n\n\n\n\n\nOs arquivos do CAGED antigo (anteriores a 2020) utilizam compressão PPMd e exigem o 7-Zip instalado. O Novo CAGED funciona sem software adicional."
   },
   {
     "objectID": "pacotes/datacaged.html#uso-rápido",
@@ -390,5 +390,33 @@
     "title": "Prof. Dr. Alexsandro Prado",
     "section": "Publicações no blog",
     "text": "Publicações no blog\n\n\n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Treinamento: R e Rstudio\n        \n        \n        \n        \n          \n            14 de agosto de 2024\n            ·1 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Boas práticas no Uso do R - parte I\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·3 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        Mercado de trabalho\n        \n        O Contador e o Mercado de Trabalho\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·4 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n  \n    \n      \n        \n        \n        \n      \n      \n        \n        R · Ciência de dados\n        \n        Instalação do R, RStudio e Rtools no Windows\n        \n        \n        \n        \n          \n            11 de agosto de 2024\n            ·5 min de leitura\n          \n          Ler \n        \n      \n    \n  \n\n\nSem itens correspondentes"
+  },
+  {
+    "objectID": "pacotes/datacaged.html#comece-em-três-linhas",
+    "href": "pacotes/datacaged.html#comece-em-três-linhas",
+    "title": "dataCAGED",
+    "section": "Comece em três linhas",
+    "text": "Comece em três linhas\nlibrary(datacaged)\ncaged_load(years = 2025, months = 1:3, db_path = \"caged.duckdb\")   # baixa e grava\ncaged_info(\"caged.duckdb\")                                          # confere o banco"
+  },
+  {
+    "objectID": "pacotes/datacaged.html#novidades",
+    "href": "pacotes/datacaged.html#novidades",
+    "title": "dataCAGED",
+    "section": "Novidades",
+    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
+  },
+  {
+    "objectID": "pacotes/datarais.html#comece-em-três-linhas",
+    "href": "pacotes/datarais.html#comece-em-três-linhas",
+    "title": "dataRAIS",
+    "section": "Comece em três linhas",
+    "text": "Comece em três linhas\nlibrary(datarais)\nrais_load(years = 2023, type = \"vinculos\", db_path = \"rais.duckdb\")   # baixa e grava\nrais_tbl(rais_connect(\"rais.duckdb\"), year = 2023) |&gt; dplyr::count(sigla_uf)  # consulta"
+  },
+  {
+    "objectID": "pacotes/datarais.html#novidades",
+    "href": "pacotes/datarais.html#novidades",
+    "title": "dataRAIS",
+    "section": "Novidades",
+    "text": "Novidades\n\n  Carregando as novidades da versão mais recente…"
   }
 ]

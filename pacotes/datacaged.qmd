@@ -8,11 +8,9 @@ listing:
   include:
     categories: "dataCAGED"
   sort: "date desc"
-  type: grid
-  grid-columns: 2
-  fields: [image, date, title, description]
-  image-height: 232px
-  date-format: "D [de] MMMM [de] YYYY"
+  template: ../_templates/inicio-cartoes.ejs
+  fields: [image, date, title, description, categories, reading-time]
+  date-format: "YYYY-MM-DD"
 ---
 
 ::: {.pacote-header}
@@ -26,6 +24,16 @@ O **dataCAGED** (pacote R `datacaged`) automatiza todo o fluxo de trabalho com o
 Cadastro Geral de Empregados e Desempregados (CAGED): download, leitura e armazenamento em banco
 analítico local, pronto para consultas com `dplyr` ou SQL.
 :::
+
+```{=html}
+<div class="nv-selos">
+  <a href="https://CRAN.R-project.org/package=datacaged"><img src="https://www.r-pkg.org/badges/version/datacaged" alt="Versão no CRAN" loading="lazy"></a>
+  <a href="https://CRAN.R-project.org/package=datacaged"><img src="https://cranlogs.r-pkg.org/badges/grand-total/datacaged" alt="Downloads no CRAN" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datacaged"><img src="https://img.shields.io/github/stars/gecomt/datacaged?style=flat&label=estrelas" alt="Estrelas no GitHub" loading="lazy"></a>
+  <a href="https://doi.org/10.5281/zenodo.20058818"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20058818-1B4472" alt="DOI" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datacaged/blob/main/LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-133355" alt="Licença MIT" loading="lazy"></a>
+</div>
+```
 
 ::: {.pacote-links}
 [`<i class="bi bi-github"></i>`{=html} GitHub](https://github.com/gecomt/datacaged){.btn .btn-gecomt .btn-sm .btn-primary role="button"}
@@ -48,18 +56,33 @@ analítico local, pronto para consultas com `dplyr` ou SQL.
 
 ## Instalação
 
-```r
-# Versão estável (CRAN)
-install.packages("datacaged")
+::: {.panel-tabset .nv-abas-instalacao}
+## CRAN (estável)
 
-# Versão de desenvolvimento (GitHub)
+```r
+install.packages("datacaged")
+```
+
+## GitHub (desenvolvimento)
+
+```r
+# install.packages("pak")
 pak::pak("gecomt/datacaged")
 ```
+:::
 
 ::: {.callout-note appearance="simple"}
 Os arquivos do CAGED antigo (anteriores a 2020) utilizam compressão PPMd e exigem o
 [7-Zip](https://www.7-zip.org/download.html) instalado. O Novo CAGED funciona sem software adicional.
 :::
+
+## Comece em três linhas
+
+```r
+library(datacaged)
+caged_load(years = 2025, months = 1:3, db_path = "caged.duckdb")   # baixa e grava
+caged_info("caged.duckdb")                                          # confere o banco
+```
 
 ## Uso rápido
 
@@ -107,6 +130,14 @@ DBI::dbDisconnect(con, shutdown = TRUE)
 | `caged_info()` | Estatísticas do banco |
 | `caged_hf_files()` | Lista as competências disponíveis |
 | `caged_to_parquet()` | Exporta tabelas para Parquet |
+
+## Novidades
+
+```{=html}
+<div class="nv-novidades" data-repo="gecomt/datacaged" data-pacote="datacaged">
+  <p class="nv-novidades-carregando">Carregando as novidades da versão mais recente…</p>
+</div>
+```
 
 ## Como citar
 

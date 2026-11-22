@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-975e726794ce811e14261b5ab5acfd7c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2768e729fb71ed3e8d1a6f29fed98142.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ab2e45397d3efe29d8d3543008bfdaf1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-2768e729fb71ed3e8d1a6f29fed98142.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-879f0a1a88a55c4ce560f3e6471f51e4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2afac87d23263ffffd1b11e31016414a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-879f0a1a88a55c4ce560f3e6471f51e4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -500,9 +500,11 @@ window.Quarto = {
   <ul>
   <li><a href="#principais-recursos" id="toc-principais-recursos" class="nav-link active" data-scroll-target="#principais-recursos">Principais recursos</a></li>
   <li><a href="#instalação" id="toc-instalação" class="nav-link" data-scroll-target="#instalação">Instalação</a></li>
+  <li><a href="#comece-em-três-linhas" id="toc-comece-em-três-linhas" class="nav-link" data-scroll-target="#comece-em-três-linhas">Comece em três linhas</a></li>
   <li><a href="#uso-rápido" id="toc-uso-rápido" class="nav-link" data-scroll-target="#uso-rápido">Uso rápido</a></li>
   <li><a href="#estrutura-do-banco" id="toc-estrutura-do-banco" class="nav-link" data-scroll-target="#estrutura-do-banco">Estrutura do banco</a></li>
   <li><a href="#funções-principais" id="toc-funções-principais" class="nav-link" data-scroll-target="#funções-principais">Funções principais</a></li>
+  <li><a href="#novidades" id="toc-novidades" class="nav-link" data-scroll-target="#novidades">Novidades</a></li>
   <li><a href="#como-citar" id="toc-como-citar" class="nav-link" data-scroll-target="#como-citar">Como citar</a></li>
   <li><a href="#posts-sobre-o-datacaged" id="toc-posts-sobre-o-datacaged" class="nav-link" data-scroll-target="#posts-sobre-o-datacaged">Posts sobre o dataCAGED</a></li>
   </ul>
@@ -524,6 +526,13 @@ window.Quarto = {
 <div class="lead">
 <p>O <strong>dataCAGED</strong> (pacote R <code>datacaged</code>) automatiza todo o fluxo de trabalho com os microdados do Cadastro Geral de Empregados e Desempregados (CAGED): download, leitura e armazenamento em banco analítico local, pronto para consultas com <code>dplyr</code> ou SQL.</p>
 </div>
+<div class="nv-selos">
+  <a href="https://CRAN.R-project.org/package=datacaged"><img src="https://www.r-pkg.org/badges/version/datacaged" alt="Versão no CRAN" loading="lazy"></a>
+  <a href="https://CRAN.R-project.org/package=datacaged"><img src="https://cranlogs.r-pkg.org/badges/grand-total/datacaged" alt="Downloads no CRAN" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datacaged"><img src="https://img.shields.io/github/stars/gecomt/datacaged?style=flat&amp;label=estrelas" alt="Estrelas no GitHub" loading="lazy"></a>
+  <a href="https://doi.org/10.5281/zenodo.20058818"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20058818-1B4472" alt="DOI" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datacaged/blob/main/LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-133355" alt="Licença MIT" loading="lazy"></a>
+</div>
 <div class="pacote-links">
 <p><a href="https://github.com/gecomt/datacaged" class="btn btn-gecomt btn-sm btn-primary" role="button"><i class="bi bi-github"></i> GitHub</a> <a href="https://CRAN.R-project.org/package=datacaged" class="btn btn-gecomt btn-sm btn-gecomt-line" role="button"><i class="bi bi-box-seam"></i> CRAN</a> <a href="https://huggingface.co/datasets/alexsandroprado/caged" class="btn btn-gecomt btn-sm btn-gecomt-line" role="button"><i class="bi bi-database"></i> Dados no Hugging Face</a> <a href="https://doi.org/10.5281/zenodo.20058818" class="btn btn-gecomt btn-sm btn-gecomt-line" role="button"><i class="bi bi-bookmark"></i> DOI</a></p>
 </div>
@@ -542,11 +551,18 @@ window.Quarto = {
 </section>
 <section id="instalação" class="level2">
 <h2 class="anchored" data-anchor-id="instalação">Instalação</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Versão estável (CRAN)</span></span>
-<span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"datacaged"</span>)</span>
-<span id="cb1-3"><a href="#cb1-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb1-4"><a href="#cb1-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Versão de desenvolvimento (GitHub)</span></span>
-<span id="cb1-5"><a href="#cb1-5" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">"gecomt/datacaged"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="tabset-margin-container"></div><div class="panel-tabset nv-abas-instalacao">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">CRAN (estável)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">GitHub (desenvolvimento)</a></li></ul>
+<div class="tab-content nv-abas-instalacao">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">"datacaged"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages("pak")</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">"gecomt/datacaged"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
 <div class="callout callout-style-simple callout-note">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -558,28 +574,34 @@ window.Quarto = {
 </div>
 </div>
 </section>
+<section id="comece-em-três-linhas" class="level2">
+<h2 class="anchored" data-anchor-id="comece-em-três-linhas">Comece em três linhas</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datacaged)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">caged_load</span>(<span class="at">years =</span> <span class="dv">2025</span>, <span class="at">months =</span> <span class="dv">1</span><span class="sc">:</span><span class="dv">3</span>, <span class="at">db_path =</span> <span class="st">"caged.duckdb"</span>)   <span class="co"># baixa e grava</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">caged_info</span>(<span class="st">"caged.duckdb"</span>)                                          <span class="co"># confere o banco</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
 <section id="uso-rápido" class="level2">
 <h2 class="anchored" data-anchor-id="uso-rápido">Uso rápido</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datacaged)</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Pipeline completo: baixa, lê e grava no DuckDB</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">caged_load</span>(</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">years   =</span> <span class="dv">2022</span><span class="sc">:</span><span class="dv">2023</span>,</span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">months  =</span> <span class="fu">seq_len</span>(<span class="dv">12</span>L),</span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">db_path =</span> <span class="st">"caged.duckdb"</span></span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Conexão e consulta</span></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>con <span class="ot">&lt;-</span> <span class="fu">caged_connect</span>(<span class="st">"caged.duckdb"</span>)</span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a><span class="fu">tbl</span>(con, <span class="st">"caged_mov"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(uf <span class="sc">==</span> <span class="dv">24</span>, competenciamov <span class="sc">&gt;=</span> <span class="dv">202201</span>L) <span class="sc">|&gt;</span></span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(competenciamov) <span class="sc">|&gt;</span></span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">saldo =</span> <span class="fu">sum</span>(saldomovimentacao, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span>
-<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>DBI<span class="sc">::</span><span class="fu">dbDisconnect</span>(con, <span class="at">shutdown =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datacaged)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Pipeline completo: baixa, lê e grava no DuckDB</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="fu">caged_load</span>(</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="at">years   =</span> <span class="dv">2022</span><span class="sc">:</span><span class="dv">2023</span>,</span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>  <span class="at">months  =</span> <span class="fu">seq_len</span>(<span class="dv">12</span>L),</span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a>  <span class="at">db_path =</span> <span class="st">"caged.duckdb"</span></span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a><span class="co"># Conexão e consulta</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>con <span class="ot">&lt;-</span> <span class="fu">caged_connect</span>(<span class="st">"caged.duckdb"</span>)</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a><span class="fu">tbl</span>(con, <span class="st">"caged_mov"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(uf <span class="sc">==</span> <span class="dv">24</span>, competenciamov <span class="sc">&gt;=</span> <span class="dv">202201</span>L) <span class="sc">|&gt;</span></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(competenciamov) <span class="sc">|&gt;</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">saldo =</span> <span class="fu">sum</span>(saldomovimentacao, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>DBI<span class="sc">::</span><span class="fu">dbDisconnect</span>(con, <span class="at">shutdown =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="estrutura-do-banco" class="level2">
 <h2 class="anchored" data-anchor-id="estrutura-do-banco">Estrutura do banco</h2>
@@ -665,9 +687,15 @@ window.Quarto = {
 </tbody>
 </table>
 </section>
+<section id="novidades" class="level2">
+<h2 class="anchored" data-anchor-id="novidades">Novidades</h2>
+<div class="nv-novidades" data-repo="gecomt/datacaged" data-pacote="datacaged">
+  <p class="nv-novidades-carregando">Carregando as novidades da versão mais recente…</p>
+</div>
+</section>
 <section id="como-citar" class="level2">
 <h2 class="anchored" data-anchor-id="como-citar">Como citar</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">citation</span>(<span class="st">"datacaged"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">citation</span>(<span class="st">"datacaged"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="posts-sobre-o-datacaged" class="level2">
 <h2 class="anchored" data-anchor-id="posts-sobre-o-datacaged">Posts sobre o dataCAGED</h2>
@@ -729,6 +757,7 @@ Microdados do Novo CAGED: primeiros passos em R
 <script src="../assets/js/menu.js" defer=""></script>
 <script src="../assets/js/inicio.js" defer=""></script>
 <script src="../assets/js/perfil.js" defer=""></script>
+<script src="../assets/js/pacotes.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right

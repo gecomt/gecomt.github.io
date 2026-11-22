@@ -1,0 +1,51 @@
+// Páginas dos pacotes R
+.nv-selos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+  margin: .2rem 0 1rem;
+  a { line-height: 0; }
+  img { height: 20px; }
+}
+
+.nv-abas-instalacao {
+  .nav-tabs { border-bottom-color: if($is-dark, #22395A, #E3E8EF); }
+  .nav-tabs .nav-link {
+    font-weight: 600;
+    font-size: .9rem;
+    border-radius: .6rem .6rem 0 0;
+    &.active { border-top: 3px solid $gecomt-gold; }
+  }
+  .tab-content { border: 0; padding: .6rem 0 0; }
+}
+
+.nv-novidades {
+  border-radius: 1rem;
+  border: 1px solid if($is-dark, #22395A, #E3E8EF);
+  background: if($is-dark, #10253F, $gecomt-mist);
+  padding: 1.1rem 1.3rem;
+  font-size: .93rem;
+
+  .nv-novidades-cab {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: .5rem;
+    margin-bottom: .6rem;
+    a { font-size: .84rem; font-weight: 600; text-decoration: none; }
+  }
+  .nv-novidades-versao {
+    font: 600 .85rem $headings-font-family;
+    padding: .3rem .75rem;
+    border-radius: 30px;
+    background: $gecomt-gold;
+    color: $gecomt-navy;
+  }
+  h4 { font-size: .95rem; margin: .9rem 0 .35rem; border: 0; }
+  ul { margin-bottom: .4rem; padding-left: 1.2rem; }
+  li { margin-bottom: .3rem; }
+  .nv-novidades-mais { margin: .5rem 0 0; font-weight: 600; a { text-decoration: none; } }
+  .nv-novidades-nota { margin: .7rem 0 0; font-size: .78rem; color: $text-muted; }
+  .nv-novidades-carregando { margin: 0; color: $text-muted; }
+}

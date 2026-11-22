@@ -83,9 +83,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-975e726794ce811e14261b5ab5acfd7c.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-2768e729fb71ed3e8d1a6f29fed98142.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ab2e45397d3efe29d8d3543008bfdaf1.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-2768e729fb71ed3e8d1a6f29fed98142.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-879f0a1a88a55c4ce560f3e6471f51e4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-2afac87d23263ffffd1b11e31016414a.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-879f0a1a88a55c4ce560f3e6471f51e4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -500,9 +500,11 @@ window.Quarto = {
   <ul>
   <li><a href="#principais-recursos" id="toc-principais-recursos" class="nav-link active" data-scroll-target="#principais-recursos">Principais recursos</a></li>
   <li><a href="#instalação" id="toc-instalação" class="nav-link" data-scroll-target="#instalação">Instalação</a></li>
+  <li><a href="#comece-em-três-linhas" id="toc-comece-em-três-linhas" class="nav-link" data-scroll-target="#comece-em-três-linhas">Comece em três linhas</a></li>
   <li><a href="#uso-rápido" id="toc-uso-rápido" class="nav-link" data-scroll-target="#uso-rápido">Uso rápido</a></li>
   <li><a href="#tabelas-no-duckdb" id="toc-tabelas-no-duckdb" class="nav-link" data-scroll-target="#tabelas-no-duckdb">Tabelas no DuckDB</a></li>
   <li><a href="#funções-principais" id="toc-funções-principais" class="nav-link" data-scroll-target="#funções-principais">Funções principais</a></li>
+  <li><a href="#novidades" id="toc-novidades" class="nav-link" data-scroll-target="#novidades">Novidades</a></li>
   <li><a href="#como-citar" id="toc-como-citar" class="nav-link" data-scroll-target="#como-citar">Como citar</a></li>
   <li><a href="#posts-sobre-o-datarais" id="toc-posts-sobre-o-datarais" class="nav-link" data-scroll-target="#posts-sobre-o-datarais">Posts sobre o dataRAIS</a></li>
   </ul>
@@ -524,6 +526,12 @@ window.Quarto = {
 <div class="lead">
 <p>O <strong>dataRAIS</strong> (pacote R <code>datarais</code>) dá acesso aos microdados da Relação Anual de Informações Sociais (RAIS), o censo anual do emprego formal no Brasil, cobrindo vínculos e estabelecimentos de 1985 a 2025, armazenados em banco DuckDB local.</p>
 </div>
+<div class="nv-selos">
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/github/r-package/v/gecomt/datarais?label=vers%C3%A3o&amp;color=1B4472" alt="Versão no GitHub" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/badge/ciclo-experimental-E0A82E" alt="Ciclo de vida: experimental" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais"><img src="https://img.shields.io/github/stars/gecomt/datarais?style=flat&amp;label=estrelas" alt="Estrelas no GitHub" loading="lazy"></a>
+  <a href="https://github.com/gecomt/datarais/blob/main/LICENSE"><img src="https://img.shields.io/badge/licen%C3%A7a-MIT-133355" alt="Licença MIT" loading="lazy"></a>
+</div>
 <div class="pacote-links">
 <p><a href="https://github.com/gecomt/datarais" class="btn btn-gecomt btn-sm btn-primary" role="button"><i class="bi bi-github"></i> GitHub</a> <a href="https://huggingface.co/datasets/alexsandroprado/rais" class="btn btn-gecomt btn-sm btn-gecomt-line" role="button"><i class="bi bi-database"></i> Dados no Hugging Face</a> <a href="https://github.com/gecomt/datarais/issues" class="btn btn-gecomt btn-sm btn-gecomt-line" role="button"><i class="bi bi-bug"></i> Reportar problema</a></p>
 </div>
@@ -542,8 +550,19 @@ window.Quarto = {
 </section>
 <section id="instalação" class="level2">
 <h2 class="anchored" data-anchor-id="instalação">Instalação</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Versão de desenvolvimento (GitHub)</span></span>
+<div class="tabset-margin-container"></div><div class="panel-tabset nv-abas-instalacao">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">GitHub (pak)</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">GitHub (remotes)</a></li></ul>
+<div class="tab-content nv-abas-instalacao">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb1"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb1-1"><a href="#cb1-1" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages("pak")</span></span>
 <span id="cb1-2"><a href="#cb1-2" aria-hidden="true" tabindex="-1"></a>pak<span class="sc">::</span><span class="fu">pak</span>(<span class="st">"gecomt/datarais"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="co"># install.packages("remotes")</span></span>
+<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a>remotes<span class="sc">::</span><span class="fu">install_github</span>(<span class="st">"gecomt/datarais"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</div>
+</div>
+</div>
 <div class="callout callout-style-simple callout-note">
 <div class="callout-body d-flex">
 <div class="callout-icon-container">
@@ -555,34 +574,40 @@ window.Quarto = {
 </div>
 </div>
 </section>
+<section id="comece-em-três-linhas" class="level2">
+<h2 class="anchored" data-anchor-id="comece-em-três-linhas">Comece em três linhas</h2>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datarais)</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_load</span>(<span class="at">years =</span> <span class="dv">2023</span>, <span class="at">type =</span> <span class="st">"vinculos"</span>, <span class="at">db_path =</span> <span class="st">"rais.duckdb"</span>)   <span class="co"># baixa e grava</span></span>
+<span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_tbl</span>(<span class="fu">rais_connect</span>(<span class="st">"rais.duckdb"</span>), <span class="at">year =</span> <span class="dv">2023</span>) <span class="sc">|&gt;</span> dplyr<span class="sc">::</span><span class="fu">count</span>(sigla_uf)  <span class="co"># consulta</span></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+</section>
 <section id="uso-rápido" class="level2">
 <h2 class="anchored" data-anchor-id="uso-rápido">Uso rápido</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb2"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb2-1"><a href="#cb2-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datarais)</span>
-<span id="cb2-2"><a href="#cb2-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb2-3"><a href="#cb2-3" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-4"><a href="#cb2-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Verifica a disponibilidade do repositório</span></span>
-<span id="cb2-5"><a href="#cb2-5" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_status</span>()</span>
-<span id="cb2-6"><a href="#cb2-6" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-7"><a href="#cb2-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Download, leitura e gravação no DuckDB em uma etapa</span></span>
-<span id="cb2-8"><a href="#cb2-8" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_load</span>(</span>
-<span id="cb2-9"><a href="#cb2-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">years   =</span> <span class="dv">2022</span><span class="sc">:</span><span class="dv">2023</span>,</span>
-<span id="cb2-10"><a href="#cb2-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">type    =</span> <span class="st">"vinculos"</span>,</span>
-<span id="cb2-11"><a href="#cb2-11" aria-hidden="true" tabindex="-1"></a>  <span class="at">db_path =</span> <span class="st">"rais.duckdb"</span></span>
-<span id="cb2-12"><a href="#cb2-12" aria-hidden="true" tabindex="-1"></a>)</span>
-<span id="cb2-13"><a href="#cb2-13" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-14"><a href="#cb2-14" aria-hidden="true" tabindex="-1"></a>con <span class="ot">&lt;-</span> <span class="fu">rais_connect</span>(<span class="st">"rais.duckdb"</span>)</span>
-<span id="cb2-15"><a href="#cb2-15" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-16"><a href="#cb2-16" aria-hidden="true" tabindex="-1"></a><span class="fu">tbl</span>(con, <span class="st">"rais_novo"</span>) <span class="sc">|&gt;</span></span>
-<span id="cb2-17"><a href="#cb2-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(ano <span class="sc">==</span> <span class="dv">2023</span>) <span class="sc">|&gt;</span></span>
-<span id="cb2-18"><a href="#cb2-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(sigla_uf) <span class="sc">|&gt;</span></span>
-<span id="cb2-19"><a href="#cb2-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
-<span id="cb2-20"><a href="#cb2-20" aria-hidden="true" tabindex="-1"></a>    <span class="at">vinculos           =</span> <span class="fu">n</span>(),</span>
-<span id="cb2-21"><a href="#cb2-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">remuneracao_media  =</span> <span class="fu">mean</span>(vl_remun_media_nom, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
-<span id="cb2-22"><a href="#cb2-22" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
-<span id="cb2-23"><a href="#cb2-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(remuneracao_media)) <span class="sc">|&gt;</span></span>
-<span id="cb2-24"><a href="#cb2-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span>
-<span id="cb2-25"><a href="#cb2-25" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-26"><a href="#cb2-26" aria-hidden="true" tabindex="-1"></a>DBI<span class="sc">::</span><span class="fu">dbDisconnect</span>(con, <span class="at">shutdown =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(datarais)</span>
+<span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="co"># Verifica a disponibilidade do repositório</span></span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_status</span>()</span>
+<span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a><span class="co"># Download, leitura e gravação no DuckDB em uma etapa</span></span>
+<span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a><span class="fu">rais_load</span>(</span>
+<span id="cb4-9"><a href="#cb4-9" aria-hidden="true" tabindex="-1"></a>  <span class="at">years   =</span> <span class="dv">2022</span><span class="sc">:</span><span class="dv">2023</span>,</span>
+<span id="cb4-10"><a href="#cb4-10" aria-hidden="true" tabindex="-1"></a>  <span class="at">type    =</span> <span class="st">"vinculos"</span>,</span>
+<span id="cb4-11"><a href="#cb4-11" aria-hidden="true" tabindex="-1"></a>  <span class="at">db_path =</span> <span class="st">"rais.duckdb"</span></span>
+<span id="cb4-12"><a href="#cb4-12" aria-hidden="true" tabindex="-1"></a>)</span>
+<span id="cb4-13"><a href="#cb4-13" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-14"><a href="#cb4-14" aria-hidden="true" tabindex="-1"></a>con <span class="ot">&lt;-</span> <span class="fu">rais_connect</span>(<span class="st">"rais.duckdb"</span>)</span>
+<span id="cb4-15"><a href="#cb4-15" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-16"><a href="#cb4-16" aria-hidden="true" tabindex="-1"></a><span class="fu">tbl</span>(con, <span class="st">"rais_novo"</span>) <span class="sc">|&gt;</span></span>
+<span id="cb4-17"><a href="#cb4-17" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(ano <span class="sc">==</span> <span class="dv">2023</span>) <span class="sc">|&gt;</span></span>
+<span id="cb4-18"><a href="#cb4-18" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(sigla_uf) <span class="sc">|&gt;</span></span>
+<span id="cb4-19"><a href="#cb4-19" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarise</span>(</span>
+<span id="cb4-20"><a href="#cb4-20" aria-hidden="true" tabindex="-1"></a>    <span class="at">vinculos           =</span> <span class="fu">n</span>(),</span>
+<span id="cb4-21"><a href="#cb4-21" aria-hidden="true" tabindex="-1"></a>    <span class="at">remuneracao_media  =</span> <span class="fu">mean</span>(vl_remun_media_nom, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)</span>
+<span id="cb4-22"><a href="#cb4-22" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">|&gt;</span></span>
+<span id="cb4-23"><a href="#cb4-23" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>(<span class="fu">desc</span>(remuneracao_media)) <span class="sc">|&gt;</span></span>
+<span id="cb4-24"><a href="#cb4-24" aria-hidden="true" tabindex="-1"></a>  <span class="fu">collect</span>()</span>
+<span id="cb4-25"><a href="#cb4-25" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb4-26"><a href="#cb4-26" aria-hidden="true" tabindex="-1"></a>DBI<span class="sc">::</span><span class="fu">dbDisconnect</span>(con, <span class="at">shutdown =</span> <span class="cn">TRUE</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="tabelas-no-duckdb" class="level2">
 <h2 class="anchored" data-anchor-id="tabelas-no-duckdb">Tabelas no DuckDB</h2>
@@ -658,9 +683,15 @@ window.Quarto = {
 </tbody>
 </table>
 </section>
+<section id="novidades" class="level2">
+<h2 class="anchored" data-anchor-id="novidades">Novidades</h2>
+<div class="nv-novidades" data-repo="gecomt/datarais" data-pacote="datarais">
+  <p class="nv-novidades-carregando">Carregando as novidades da versão mais recente…</p>
+</div>
+</section>
 <section id="como-citar" class="level2">
 <h2 class="anchored" data-anchor-id="como-citar">Como citar</h2>
-<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb3"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">citation</span>(<span class="st">"datarais"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb5-1"><a href="#cb5-1" aria-hidden="true" tabindex="-1"></a><span class="fu">citation</span>(<span class="st">"datarais"</span>)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="posts-sobre-o-datarais" class="level2">
 <h2 class="anchored" data-anchor-id="posts-sobre-o-datarais">Posts sobre o dataRAIS</h2>
@@ -701,6 +732,7 @@ Conheça o dataRAIS: quatro décadas de RAIS em R
 <script src="../assets/js/menu.js" defer=""></script>
 <script src="../assets/js/inicio.js" defer=""></script>
 <script src="../assets/js/perfil.js" defer=""></script>
+<script src="../assets/js/pacotes.js" defer=""></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
