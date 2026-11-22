@@ -15,6 +15,7 @@ listing:
   date-format: "YYYY-MM-DD"
   fields: [image, date, title, description, categories, reading-time, author]
 body-classes: nv-pagina-membro
+image: ../assets/images/gecomt-og.png
 ---
 
 ::: {.nv-perfil data-membro="alexsandro-prado"}

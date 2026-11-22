@@ -2,6 +2,7 @@
 title: "Produção"
 description: "Ferramentas, softwares e trabalhos científicos do GECOMT."
 title-block-banner: true
+image: assets/images/gecomt-og.png
 ---
 
 ## Pacotes R

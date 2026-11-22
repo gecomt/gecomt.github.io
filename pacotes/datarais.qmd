@@ -11,6 +11,7 @@ listing:
   template: ../_templates/inicio-cartoes.ejs
   fields: [image, date, title, description, categories, reading-time]
   date-format: "YYYY-MM-DD"
+image: ../assets/images/gecomt-og.png
 ---
 
 ::: {.pacote-header}

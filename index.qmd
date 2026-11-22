@@ -22,6 +22,7 @@ listing:
     template-params:
       pacotes: 2
       anos-rais: 41
+image: assets/images/gecomt-og.png
 ---
 
 ```{=html}

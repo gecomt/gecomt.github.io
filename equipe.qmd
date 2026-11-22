@@ -13,6 +13,7 @@ listing:
   sort-ui: false
   fields: [image, title, subtitle, description, categoria]
 body-classes: nv-pagina-equipe
+image: assets/images/gecomt-og.png
 ---
 
 O GECOMT reúne docentes, pesquisadores e discentes de graduação e de pós-graduação da
