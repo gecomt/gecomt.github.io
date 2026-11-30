@@ -1,7 +1,11 @@
 [
   {
-    "listing": "/equipe/alexsandro-prado.html",
+    "listing": "/blog/index.html",
     "items": [
+      "/blog/posts/2026-11-13-boas-vindas/index.html",
+      "/blog/posts/2026-11-13-conheca-o-datacaged/index.html",
+      "/blog/posts/2026-11-13-conheca-o-datarais/index.html",
+      "/blog/posts/2026-11-13-microdados-novo-caged/index.html",
       "/blog/posts/2024-08-14-treinamento-r-rstudio/index.html",
       "/blog/posts/2024-08-11-boas-praticas-r/index.html",
       "/blog/posts/2024-08-11-contador-mercado-trabalho/index.html",
@@ -22,12 +26,6 @@
     ]
   },
   {
-    "listing": "/pacotes/datarais.html",
-    "items": [
-      "/blog/posts/2026-11-13-conheca-o-datarais/index.html"
-    ]
-  },
-  {
     "listing": "/pacotes/datacaged.html",
     "items": [
       "/blog/posts/2026-11-13-conheca-o-datacaged/index.html",
@@ -35,12 +33,8 @@
     ]
   },
   {
-    "listing": "/blog/index.html",
+    "listing": "/equipe/alexsandro-prado.html",
     "items": [
-      "/blog/posts/2026-11-13-boas-vindas/index.html",
-      "/blog/posts/2026-11-13-conheca-o-datacaged/index.html",
-      "/blog/posts/2026-11-13-conheca-o-datarais/index.html",
-      "/blog/posts/2026-11-13-microdados-novo-caged/index.html",
       "/blog/posts/2024-08-14-treinamento-r-rstudio/index.html",
       "/blog/posts/2024-08-11-boas-praticas-r/index.html",
       "/blog/posts/2024-08-11-contador-mercado-trabalho/index.html",
@@ -50,5 +44,11 @@
   {
     "listing": "/equipe.html",
     "items": []
+  },
+  {
+    "listing": "/pacotes/datarais.html",
+    "items": [
+      "/blog/posts/2026-11-13-conheca-o-datarais/index.html"
+    ]
   }
 ]

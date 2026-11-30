@@ -1,24 +1,24 @@
 {
   "desocupacao": {
-    "data": "2026-09-01",
-    "valor": 5.2,
-    "ano_anterior": 5.6
+    "data": "2026-10-01",
+    "valor": 5.1,
+    "ano_anterior": 5.4
   },
   "rendimento": {
-    "data": "2026-09-01",
-    "valor": 3790,
-    "ano_anterior": 3660
+    "data": "2026-10-01",
+    "valor": 3812,
+    "ano_anterior": 3684
   },
   "caged": {
-    "data": "2026-09-01",
-    "saldo_mes": 121142,
-    "saldo_12m": 784199
+    "data": "2026-10-01",
+    "saldo_mes": 3136,
+    "saldo_12m": 704609
   },
   "contabeis": {
     "rais_ano": 2025,
     "vinculos": 442458,
-    "caged_data": "2026-09-01",
-    "saldo_12m": 1091
+    "caged_data": "2026-10-01",
+    "saldo_12m": 1424
   },
-  "atualizado_em": "2026-11-22"
+  "atualizado_em": "2026-11-30"
 }

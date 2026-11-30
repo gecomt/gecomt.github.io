@@ -174,6 +174,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,pia,População em idade de trabalhar (14+),mil pessoas,175510
 2026-08-01,pia,População em idade de trabalhar (14+),mil pessoas,175618
 2026-09-01,pia,População em idade de trabalhar (14+),mil pessoas,175729
+2026-10-01,pia,População em idade de trabalhar (14+),mil pessoas,175841
 2012-03-01,forca,Força de trabalho,mil pessoas,95327
 2012-04-01,forca,Força de trabalho,mil pessoas,96029
 2012-05-01,forca,Força de trabalho,mil pessoas,96461
@@ -349,6 +350,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,forca,Força de trabalho,mil pessoas,109154
 2026-08-01,forca,Força de trabalho,mil pessoas,109262
 2026-09-01,forca,Força de trabalho,mil pessoas,109266
+2026-10-01,forca,Força de trabalho,mil pessoas,109244
 2012-03-01,ocupados,Ocupados,mil pessoas,87713
 2012-04-01,ocupados,Ocupados,mil pessoas,88535
 2012-05-01,ocupados,Ocupados,mil pessoas,89059
@@ -524,6 +526,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,ocupados,Ocupados,mil pessoas,103335
 2026-08-01,ocupados,Ocupados,mil pessoas,103477
 2026-09-01,ocupados,Ocupados,mil pessoas,103638
+2026-10-01,ocupados,Ocupados,mil pessoas,103677
 2012-03-01,desocupados,Desocupados,mil pessoas,7613
 2012-04-01,desocupados,Desocupados,mil pessoas,7493
 2012-05-01,desocupados,Desocupados,mil pessoas,7403
@@ -699,6 +702,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,desocupados,Desocupados,mil pessoas,5819
 2026-08-01,desocupados,Desocupados,mil pessoas,5784
 2026-09-01,desocupados,Desocupados,mil pessoas,5628
+2026-10-01,desocupados,Desocupados,mil pessoas,5567
 2012-03-01,fora,Fora da força de trabalho,mil pessoas,57704
 2012-04-01,fora,Fora da força de trabalho,mil pessoas,57174
 2012-05-01,fora,Fora da força de trabalho,mil pessoas,56925
@@ -874,6 +878,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,fora,Fora da força de trabalho,mil pessoas,66356
 2026-08-01,fora,Fora da força de trabalho,mil pessoas,66356
 2026-09-01,fora,Fora da força de trabalho,mil pessoas,66463
+2026-10-01,fora,Fora da força de trabalho,mil pessoas,66597
 2012-03-01,tx_desocup,Taxa de desocupação,%,8
 2012-04-01,tx_desocup,Taxa de desocupação,%,7.8
 2012-05-01,tx_desocup,Taxa de desocupação,%,7.7
@@ -1049,6 +1054,7 @@ data,indicador,nome,unidade,valor
 2026-07-01,tx_desocup,Taxa de desocupação,%,5.3
 2026-08-01,tx_desocup,Taxa de desocupação,%,5.3
 2026-09-01,tx_desocup,Taxa de desocupação,%,5.2
+2026-10-01,tx_desocup,Taxa de desocupação,%,5.1
 2012-03-01,nivel_ocup,Nível da ocupação,%,57.3
 2012-04-01,nivel_ocup,Nível da ocupação,%,57.8
 2012-05-01,nivel_ocup,Nível da ocupação,%,58.1
@@ -1224,356 +1230,359 @@ data,indicador,nome,unidade,valor
 2026-07-01,nivel_ocup,Nível da ocupação,%,58.9
 2026-08-01,nivel_ocup,Nível da ocupação,%,58.9
 2026-09-01,nivel_ocup,Nível da ocupação,%,59
-2012-03-01,rend_medio,Rendimento médio real habitual,R$,3179
-2012-04-01,rend_medio,Rendimento médio real habitual,R$,3190
-2012-05-01,rend_medio,Rendimento médio real habitual,R$,3182
-2012-06-01,rend_medio,Rendimento médio real habitual,R$,3189
-2012-07-01,rend_medio,Rendimento médio real habitual,R$,3205
-2012-08-01,rend_medio,Rendimento médio real habitual,R$,3215
-2012-09-01,rend_medio,Rendimento médio real habitual,R$,3209
-2012-10-01,rend_medio,Rendimento médio real habitual,R$,3205
-2012-11-01,rend_medio,Rendimento médio real habitual,R$,3203
-2012-12-01,rend_medio,Rendimento médio real habitual,R$,3195
-2013-01-01,rend_medio,Rendimento médio real habitual,R$,3208
-2013-02-01,rend_medio,Rendimento médio real habitual,R$,3227
-2013-03-01,rend_medio,Rendimento médio real habitual,R$,3245
-2013-04-01,rend_medio,Rendimento médio real habitual,R$,3253
-2013-05-01,rend_medio,Rendimento médio real habitual,R$,3255
-2013-06-01,rend_medio,Rendimento médio real habitual,R$,3282
-2013-07-01,rend_medio,Rendimento médio real habitual,R$,3303
-2013-08-01,rend_medio,Rendimento médio real habitual,R$,3325
-2013-09-01,rend_medio,Rendimento médio real habitual,R$,3325
-2013-10-01,rend_medio,Rendimento médio real habitual,R$,3334
-2013-11-01,rend_medio,Rendimento médio real habitual,R$,3321
-2013-12-01,rend_medio,Rendimento médio real habitual,R$,3295
-2014-01-01,rend_medio,Rendimento médio real habitual,R$,3291
-2014-02-01,rend_medio,Rendimento médio real habitual,R$,3323
-2014-03-01,rend_medio,Rendimento médio real habitual,R$,3361
-2014-04-01,rend_medio,Rendimento médio real habitual,R$,3358
-2014-05-01,rend_medio,Rendimento médio real habitual,R$,3352
-2014-06-01,rend_medio,Rendimento médio real habitual,R$,3334
-2014-07-01,rend_medio,Rendimento médio real habitual,R$,3328
-2014-08-01,rend_medio,Rendimento médio real habitual,R$,3351
-2014-09-01,rend_medio,Rendimento médio real habitual,R$,3363
-2014-10-01,rend_medio,Rendimento médio real habitual,R$,3376
-2014-11-01,rend_medio,Rendimento médio real habitual,R$,3353
-2014-12-01,rend_medio,Rendimento médio real habitual,R$,3354
-2015-01-01,rend_medio,Rendimento médio real habitual,R$,3359
-2015-02-01,rend_medio,Rendimento médio real habitual,R$,3353
-2015-03-01,rend_medio,Rendimento médio real habitual,R$,3354
-2015-04-01,rend_medio,Rendimento médio real habitual,R$,3346
-2015-05-01,rend_medio,Rendimento médio real habitual,R$,3331
-2015-06-01,rend_medio,Rendimento médio real habitual,R$,3340
-2015-07-01,rend_medio,Rendimento médio real habitual,R$,3317
-2015-08-01,rend_medio,Rendimento médio real habitual,R$,3301
-2015-09-01,rend_medio,Rendimento médio real habitual,R$,3299
-2015-10-01,rend_medio,Rendimento médio real habitual,R$,3286
-2015-11-01,rend_medio,Rendimento médio real habitual,R$,3262
-2015-12-01,rend_medio,Rendimento médio real habitual,R$,3245
-2016-01-01,rend_medio,Rendimento médio real habitual,R$,3256
-2016-02-01,rend_medio,Rendimento médio real habitual,R$,3236
-2016-03-01,rend_medio,Rendimento médio real habitual,R$,3251
-2016-04-01,rend_medio,Rendimento médio real habitual,R$,3235
-2016-05-01,rend_medio,Rendimento médio real habitual,R$,3246
-2016-06-01,rend_medio,Rendimento médio real habitual,R$,3212
-2016-07-01,rend_medio,Rendimento médio real habitual,R$,3213
-2016-08-01,rend_medio,Rendimento médio real habitual,R$,3241
-2016-09-01,rend_medio,Rendimento médio real habitual,R$,3238
-2016-10-01,rend_medio,Rendimento médio real habitual,R$,3243
-2016-11-01,rend_medio,Rendimento médio real habitual,R$,3249
-2016-12-01,rend_medio,Rendimento médio real habitual,R$,3266
-2017-01-01,rend_medio,Rendimento médio real habitual,R$,3277
-2017-02-01,rend_medio,Rendimento médio real habitual,R$,3288
-2017-03-01,rend_medio,Rendimento médio real habitual,R$,3306
-2017-04-01,rend_medio,Rendimento médio real habitual,R$,3291
-2017-05-01,rend_medio,Rendimento médio real habitual,R$,3286
-2017-06-01,rend_medio,Rendimento médio real habitual,R$,3273
-2017-07-01,rend_medio,Rendimento médio real habitual,R$,3275
-2017-08-01,rend_medio,Rendimento médio real habitual,R$,3270
-2017-09-01,rend_medio,Rendimento médio real habitual,R$,3286
-2017-10-01,rend_medio,Rendimento médio real habitual,R$,3297
-2017-11-01,rend_medio,Rendimento médio real habitual,R$,3311
-2017-12-01,rend_medio,Rendimento médio real habitual,R$,3312
-2018-01-01,rend_medio,Rendimento médio real habitual,R$,3324
-2018-02-01,rend_medio,Rendimento médio real habitual,R$,3337
-2018-03-01,rend_medio,Rendimento médio real habitual,R$,3336
-2018-04-01,rend_medio,Rendimento médio real habitual,R$,3347
-2018-05-01,rend_medio,Rendimento médio real habitual,R$,3348
-2018-06-01,rend_medio,Rendimento médio real habitual,R$,3343
-2018-07-01,rend_medio,Rendimento médio real habitual,R$,3332
-2018-08-01,rend_medio,Rendimento médio real habitual,R$,3346
-2018-09-01,rend_medio,Rendimento médio real habitual,R$,3332
-2018-10-01,rend_medio,Rendimento médio real habitual,R$,3335
-2018-11-01,rend_medio,Rendimento médio real habitual,R$,3338
-2018-12-01,rend_medio,Rendimento médio real habitual,R$,3357
-2019-01-01,rend_medio,Rendimento médio real habitual,R$,3377
-2019-02-01,rend_medio,Rendimento médio real habitual,R$,3389
-2019-03-01,rend_medio,Rendimento médio real habitual,R$,3375
-2019-04-01,rend_medio,Rendimento médio real habitual,R$,3358
-2019-05-01,rend_medio,Rendimento médio real habitual,R$,3334
-2019-06-01,rend_medio,Rendimento médio real habitual,R$,3334
-2019-07-01,rend_medio,Rendimento médio real habitual,R$,3326
-2019-08-01,rend_medio,Rendimento médio real habitual,R$,3339
-2019-09-01,rend_medio,Rendimento médio real habitual,R$,3339
-2019-10-01,rend_medio,Rendimento médio real habitual,R$,3363
-2019-11-01,rend_medio,Rendimento médio real habitual,R$,3378
-2019-12-01,rend_medio,Rendimento médio real habitual,R$,3367
-2020-01-01,rend_medio,Rendimento médio real habitual,R$,3375
-2020-02-01,rend_medio,Rendimento médio real habitual,R$,3378
-2020-03-01,rend_medio,Rendimento médio real habitual,R$,3406
-2020-04-01,rend_medio,Rendimento médio real habitual,R$,3443
-2020-05-01,rend_medio,Rendimento médio real habitual,R$,3499
-2020-06-01,rend_medio,Rendimento médio real habitual,R$,3553
-2020-07-01,rend_medio,Rendimento médio real habitual,R$,3595
-2020-08-01,rend_medio,Rendimento médio real habitual,R$,3590
-2020-09-01,rend_medio,Rendimento médio real habitual,R$,3592
-2020-10-01,rend_medio,Rendimento médio real habitual,R$,3539
-2020-11-01,rend_medio,Rendimento médio real habitual,R$,3501
-2020-12-01,rend_medio,Rendimento médio real habitual,R$,3448
-2021-01-01,rend_medio,Rendimento médio real habitual,R$,3440
-2021-02-01,rend_medio,Rendimento médio real habitual,R$,3409
-2021-03-01,rend_medio,Rendimento médio real habitual,R$,3418
-2021-04-01,rend_medio,Rendimento médio real habitual,R$,3377
-2021-05-01,rend_medio,Rendimento médio real habitual,R$,3374
-2021-06-01,rend_medio,Rendimento médio real habitual,R$,3322
-2021-07-01,rend_medio,Rendimento médio real habitual,R$,3291
-2021-08-01,rend_medio,Rendimento médio real habitual,R$,3244
-2021-09-01,rend_medio,Rendimento médio real habitual,R$,3187
-2021-10-01,rend_medio,Rendimento médio real habitual,R$,3140
-2021-11-01,rend_medio,Rendimento médio real habitual,R$,3099
-2021-12-01,rend_medio,Rendimento médio real habitual,R$,3074
-2022-01-01,rend_medio,Rendimento médio real habitual,R$,3102
-2022-02-01,rend_medio,Rendimento médio real habitual,R$,3106
-2022-03-01,rend_medio,Rendimento médio real habitual,R$,3119
-2022-04-01,rend_medio,Rendimento médio real habitual,R$,3107
-2022-05-01,rend_medio,Rendimento médio real habitual,R$,3126
-2022-06-01,rend_medio,Rendimento médio real habitual,R$,3149
-2022-07-01,rend_medio,Rendimento médio real habitual,R$,3194
-2022-08-01,rend_medio,Rendimento médio real habitual,R$,3221
-2022-09-01,rend_medio,Rendimento médio real habitual,R$,3265
-2022-10-01,rend_medio,Rendimento médio real habitual,R$,3285
-2022-11-01,rend_medio,Rendimento médio real habitual,R$,3316
-2022-12-01,rend_medio,Rendimento médio real habitual,R$,3324
-2023-01-01,rend_medio,Rendimento médio real habitual,R$,3338
-2023-02-01,rend_medio,Rendimento médio real habitual,R$,3336
-2023-03-01,rend_medio,Rendimento médio real habitual,R$,3344
-2023-04-01,rend_medio,Rendimento médio real habitual,R$,3334
-2023-05-01,rend_medio,Rendimento médio real habitual,R$,3328
-2023-06-01,rend_medio,Rendimento médio real habitual,R$,3343
-2023-07-01,rend_medio,Rendimento médio real habitual,R$,3355
-2023-08-01,rend_medio,Rendimento médio real habitual,R$,3365
-2023-09-01,rend_medio,Rendimento médio real habitual,R$,3398
-2023-10-01,rend_medio,Rendimento médio real habitual,R$,3409
-2023-11-01,rend_medio,Rendimento médio real habitual,R$,3439
-2023-12-01,rend_medio,Rendimento médio real habitual,R$,3424
-2024-01-01,rend_medio,Rendimento médio real habitual,R$,3462
-2024-02-01,rend_medio,Rendimento médio real habitual,R$,3478
-2024-03-01,rend_medio,Rendimento médio real habitual,R$,3475
-2024-04-01,rend_medio,Rendimento médio real habitual,R$,3490
-2024-05-01,rend_medio,Rendimento médio real habitual,R$,3511
-2024-06-01,rend_medio,Rendimento médio real habitual,R$,3534
-2024-07-01,rend_medio,Rendimento médio real habitual,R$,3514
-2024-08-01,rend_medio,Rendimento médio real habitual,R$,3532
-2024-09-01,rend_medio,Rendimento médio real habitual,R$,3521
-2024-10-01,rend_medio,Rendimento médio real habitual,R$,3540
-2024-11-01,rend_medio,Rendimento médio real habitual,R$,3555
-2024-12-01,rend_medio,Rendimento médio real habitual,R$,3570
-2025-01-01,rend_medio,Rendimento médio real habitual,R$,3587
-2025-02-01,rend_medio,Rendimento médio real habitual,R$,3601
-2025-03-01,rend_medio,Rendimento médio real habitual,R$,3611
-2025-04-01,rend_medio,Rendimento médio real habitual,R$,3599
-2025-05-01,rend_medio,Rendimento médio real habitual,R$,3615
-2025-06-01,rend_medio,Rendimento médio real habitual,R$,3650
-2025-07-01,rend_medio,Rendimento médio real habitual,R$,3648
-2025-08-01,rend_medio,Rendimento médio real habitual,R$,3648
-2025-09-01,rend_medio,Rendimento médio real habitual,R$,3660
-2025-10-01,rend_medio,Rendimento médio real habitual,R$,3676
-2025-11-01,rend_medio,Rendimento médio real habitual,R$,3715
-2025-12-01,rend_medio,Rendimento médio real habitual,R$,3749
-2026-01-01,rend_medio,Rendimento médio real habitual,R$,3779
-2026-02-01,rend_medio,Rendimento médio real habitual,R$,3790
-2026-03-01,rend_medio,Rendimento médio real habitual,R$,3811
-2026-04-01,rend_medio,Rendimento médio real habitual,R$,3792
-2026-05-01,rend_medio,Rendimento médio real habitual,R$,3759
-2026-06-01,rend_medio,Rendimento médio real habitual,R$,3753
-2026-07-01,rend_medio,Rendimento médio real habitual,R$,3767
-2026-08-01,rend_medio,Rendimento médio real habitual,R$,3784
-2026-09-01,rend_medio,Rendimento médio real habitual,R$,3790
-2012-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,270341
-2012-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,273217
-2012-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,273487
-2012-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,274485
-2012-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,276257
-2012-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278051
-2012-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278474
-2012-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278854
-2012-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279004
-2012-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278397
-2013-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278581
-2013-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279050
-2013-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279957
-2013-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281792
-2013-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283271
-2013-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286503
-2013-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289267
-2013-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291769
-2013-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292489
-2013-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293907
-2013-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293799
-2013-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291883
-2014-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,290534
-2014-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292913
-2014-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295849
-2014-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296493
-2014-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296670
-2014-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295659
-2014-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294955
-2014-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297009
-2014-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,299269
-2014-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301498
-2014-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300119
-2014-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300384
-2015-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,299828
-2015-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297713
-2015-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296615
-2015-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296604
-2015-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295214
-2015-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296168
-2015-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294053
-2015-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292466
-2015-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292677
-2015-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292284
-2015-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,290081
-2015-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289012
-2016-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288275
-2016-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285035
-2016-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284819
-2016-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283074
-2016-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284695
-2016-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281568
-2016-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,280770
-2016-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282464
-2016-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281367
-2016-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281939
-2016-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283161
-2016-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284591
-2017-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284008
-2017-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283183
-2017-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283426
-2017-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283107
-2017-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284109
-2017-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284766
-2017-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285968
-2017-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286695
-2017-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288916
-2017-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291016
-2017-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293456
-2017-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294206
-2018-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293989
-2018-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293385
-2018-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291831
-2018-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293387
-2018-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293970
-2018-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294391
-2018-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294812
-2018-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297416
-2018-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297808
-2018-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,299237
-2018-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300501
-2018-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302064
-2019-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302240
-2019-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301914
-2019-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300464
-2019-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300840
-2019-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300307
-2019-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301436
-2019-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301343
-2019-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,303037
-2019-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,303908
-2019-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,307142
-2019-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,309827
-2019-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,309261
-2020-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,308829
-2020-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,307637
-2020-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,305020
-2020-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298332
-2020-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291578
-2020-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286847
-2020-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285376
-2020-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284218
-2020-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287198
-2020-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289300
-2020-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,290537
-2020-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288381
-2021-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287564
-2021-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285325
-2021-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285373
-2021-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283379
-2021-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285208
-2021-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284718
-2021-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286152
-2021-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285411
-2021-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284243
-2021-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283172
-2021-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282476
-2021-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282722
-2022-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284455
-2022-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284195
-2022-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285465
-2022-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288298
-2022-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293274
-2022-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297945
-2022-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,303324
-2022-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,307118
-2022-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,312301
-2022-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,315435
-2022-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,318757
-2022-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,318534
-2023-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,317792
-2023-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316020
-2023-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,315765
-2023-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,315344
-2023-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316047
-2023-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,318947
-2023-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,321660
-2023-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,323596
-2023-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,327394
-2023-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,329702
-2023-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,333690
-2023-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,334141
-2024-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,336623
-2024-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,336891
-2024-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,336470
-2024-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,340182
-2024-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,344111
-2024-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,348000
-2024-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,346590
-2024-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,350042
-2024-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,350733
-2024-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,354704
-2024-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,357423
-2024-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,358495
-2025-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,357225
-2025-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,357480
-2025-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,358277
-2025-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,359845
-2025-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,363609
-2025-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,368649
-2025-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,368884
-2025-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,368740
-2025-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,370034
-2025-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,372286
-2025-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,378064
-2025-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,381331
-2026-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383182
-2026-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,382279
-2026-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383701
-2026-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383113
-2026-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,381080
-2026-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,381850
-2026-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,384006
-2026-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,386252
-2026-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,387496
+2026-10-01,nivel_ocup,Nível da ocupação,%,59
+2012-03-01,rend_medio,Rendimento médio real habitual,R$,3186
+2012-04-01,rend_medio,Rendimento médio real habitual,R$,3197
+2012-05-01,rend_medio,Rendimento médio real habitual,R$,3189
+2012-06-01,rend_medio,Rendimento médio real habitual,R$,3196
+2012-07-01,rend_medio,Rendimento médio real habitual,R$,3212
+2012-08-01,rend_medio,Rendimento médio real habitual,R$,3222
+2012-09-01,rend_medio,Rendimento médio real habitual,R$,3216
+2012-10-01,rend_medio,Rendimento médio real habitual,R$,3212
+2012-11-01,rend_medio,Rendimento médio real habitual,R$,3209
+2012-12-01,rend_medio,Rendimento médio real habitual,R$,3202
+2013-01-01,rend_medio,Rendimento médio real habitual,R$,3215
+2013-02-01,rend_medio,Rendimento médio real habitual,R$,3234
+2013-03-01,rend_medio,Rendimento médio real habitual,R$,3252
+2013-04-01,rend_medio,Rendimento médio real habitual,R$,3260
+2013-05-01,rend_medio,Rendimento médio real habitual,R$,3262
+2013-06-01,rend_medio,Rendimento médio real habitual,R$,3289
+2013-07-01,rend_medio,Rendimento médio real habitual,R$,3310
+2013-08-01,rend_medio,Rendimento médio real habitual,R$,3332
+2013-09-01,rend_medio,Rendimento médio real habitual,R$,3332
+2013-10-01,rend_medio,Rendimento médio real habitual,R$,3342
+2013-11-01,rend_medio,Rendimento médio real habitual,R$,3328
+2013-12-01,rend_medio,Rendimento médio real habitual,R$,3302
+2014-01-01,rend_medio,Rendimento médio real habitual,R$,3298
+2014-02-01,rend_medio,Rendimento médio real habitual,R$,3330
+2014-03-01,rend_medio,Rendimento médio real habitual,R$,3368
+2014-04-01,rend_medio,Rendimento médio real habitual,R$,3366
+2014-05-01,rend_medio,Rendimento médio real habitual,R$,3359
+2014-06-01,rend_medio,Rendimento médio real habitual,R$,3341
+2014-07-01,rend_medio,Rendimento médio real habitual,R$,3335
+2014-08-01,rend_medio,Rendimento médio real habitual,R$,3358
+2014-09-01,rend_medio,Rendimento médio real habitual,R$,3370
+2014-10-01,rend_medio,Rendimento médio real habitual,R$,3383
+2014-11-01,rend_medio,Rendimento médio real habitual,R$,3360
+2014-12-01,rend_medio,Rendimento médio real habitual,R$,3362
+2015-01-01,rend_medio,Rendimento médio real habitual,R$,3366
+2015-02-01,rend_medio,Rendimento médio real habitual,R$,3360
+2015-03-01,rend_medio,Rendimento médio real habitual,R$,3361
+2015-04-01,rend_medio,Rendimento médio real habitual,R$,3353
+2015-05-01,rend_medio,Rendimento médio real habitual,R$,3338
+2015-06-01,rend_medio,Rendimento médio real habitual,R$,3347
+2015-07-01,rend_medio,Rendimento médio real habitual,R$,3324
+2015-08-01,rend_medio,Rendimento médio real habitual,R$,3308
+2015-09-01,rend_medio,Rendimento médio real habitual,R$,3307
+2015-10-01,rend_medio,Rendimento médio real habitual,R$,3293
+2015-11-01,rend_medio,Rendimento médio real habitual,R$,3269
+2015-12-01,rend_medio,Rendimento médio real habitual,R$,3252
+2016-01-01,rend_medio,Rendimento médio real habitual,R$,3262
+2016-02-01,rend_medio,Rendimento médio real habitual,R$,3243
+2016-03-01,rend_medio,Rendimento médio real habitual,R$,3258
+2016-04-01,rend_medio,Rendimento médio real habitual,R$,3242
+2016-05-01,rend_medio,Rendimento médio real habitual,R$,3253
+2016-06-01,rend_medio,Rendimento médio real habitual,R$,3218
+2016-07-01,rend_medio,Rendimento médio real habitual,R$,3220
+2016-08-01,rend_medio,Rendimento médio real habitual,R$,3248
+2016-09-01,rend_medio,Rendimento médio real habitual,R$,3245
+2016-10-01,rend_medio,Rendimento médio real habitual,R$,3250
+2016-11-01,rend_medio,Rendimento médio real habitual,R$,3256
+2016-12-01,rend_medio,Rendimento médio real habitual,R$,3273
+2017-01-01,rend_medio,Rendimento médio real habitual,R$,3284
+2017-02-01,rend_medio,Rendimento médio real habitual,R$,3295
+2017-03-01,rend_medio,Rendimento médio real habitual,R$,3313
+2017-04-01,rend_medio,Rendimento médio real habitual,R$,3298
+2017-05-01,rend_medio,Rendimento médio real habitual,R$,3293
+2017-06-01,rend_medio,Rendimento médio real habitual,R$,3280
+2017-07-01,rend_medio,Rendimento médio real habitual,R$,3282
+2017-08-01,rend_medio,Rendimento médio real habitual,R$,3277
+2017-09-01,rend_medio,Rendimento médio real habitual,R$,3293
+2017-10-01,rend_medio,Rendimento médio real habitual,R$,3304
+2017-11-01,rend_medio,Rendimento médio real habitual,R$,3318
+2017-12-01,rend_medio,Rendimento médio real habitual,R$,3319
+2018-01-01,rend_medio,Rendimento médio real habitual,R$,3331
+2018-02-01,rend_medio,Rendimento médio real habitual,R$,3344
+2018-03-01,rend_medio,Rendimento médio real habitual,R$,3343
+2018-04-01,rend_medio,Rendimento médio real habitual,R$,3354
+2018-05-01,rend_medio,Rendimento médio real habitual,R$,3355
+2018-06-01,rend_medio,Rendimento médio real habitual,R$,3351
+2018-07-01,rend_medio,Rendimento médio real habitual,R$,3339
+2018-08-01,rend_medio,Rendimento médio real habitual,R$,3353
+2018-09-01,rend_medio,Rendimento médio real habitual,R$,3339
+2018-10-01,rend_medio,Rendimento médio real habitual,R$,3342
+2018-11-01,rend_medio,Rendimento médio real habitual,R$,3345
+2018-12-01,rend_medio,Rendimento médio real habitual,R$,3364
+2019-01-01,rend_medio,Rendimento médio real habitual,R$,3384
+2019-02-01,rend_medio,Rendimento médio real habitual,R$,3396
+2019-03-01,rend_medio,Rendimento médio real habitual,R$,3382
+2019-04-01,rend_medio,Rendimento médio real habitual,R$,3365
+2019-05-01,rend_medio,Rendimento médio real habitual,R$,3341
+2019-06-01,rend_medio,Rendimento médio real habitual,R$,3341
+2019-07-01,rend_medio,Rendimento médio real habitual,R$,3333
+2019-08-01,rend_medio,Rendimento médio real habitual,R$,3347
+2019-09-01,rend_medio,Rendimento médio real habitual,R$,3346
+2019-10-01,rend_medio,Rendimento médio real habitual,R$,3370
+2019-11-01,rend_medio,Rendimento médio real habitual,R$,3385
+2019-12-01,rend_medio,Rendimento médio real habitual,R$,3374
+2020-01-01,rend_medio,Rendimento médio real habitual,R$,3382
+2020-02-01,rend_medio,Rendimento médio real habitual,R$,3385
+2020-03-01,rend_medio,Rendimento médio real habitual,R$,3413
+2020-04-01,rend_medio,Rendimento médio real habitual,R$,3450
+2020-05-01,rend_medio,Rendimento médio real habitual,R$,3506
+2020-06-01,rend_medio,Rendimento médio real habitual,R$,3560
+2020-07-01,rend_medio,Rendimento médio real habitual,R$,3602
+2020-08-01,rend_medio,Rendimento médio real habitual,R$,3597
+2020-09-01,rend_medio,Rendimento médio real habitual,R$,3600
+2020-10-01,rend_medio,Rendimento médio real habitual,R$,3547
+2020-11-01,rend_medio,Rendimento médio real habitual,R$,3509
+2020-12-01,rend_medio,Rendimento médio real habitual,R$,3455
+2021-01-01,rend_medio,Rendimento médio real habitual,R$,3447
+2021-02-01,rend_medio,Rendimento médio real habitual,R$,3416
+2021-03-01,rend_medio,Rendimento médio real habitual,R$,3425
+2021-04-01,rend_medio,Rendimento médio real habitual,R$,3385
+2021-05-01,rend_medio,Rendimento médio real habitual,R$,3381
+2021-06-01,rend_medio,Rendimento médio real habitual,R$,3329
+2021-07-01,rend_medio,Rendimento médio real habitual,R$,3298
+2021-08-01,rend_medio,Rendimento médio real habitual,R$,3251
+2021-09-01,rend_medio,Rendimento médio real habitual,R$,3194
+2021-10-01,rend_medio,Rendimento médio real habitual,R$,3147
+2021-11-01,rend_medio,Rendimento médio real habitual,R$,3105
+2021-12-01,rend_medio,Rendimento médio real habitual,R$,3080
+2022-01-01,rend_medio,Rendimento médio real habitual,R$,3109
+2022-02-01,rend_medio,Rendimento médio real habitual,R$,3113
+2022-03-01,rend_medio,Rendimento médio real habitual,R$,3125
+2022-04-01,rend_medio,Rendimento médio real habitual,R$,3113
+2022-05-01,rend_medio,Rendimento médio real habitual,R$,3133
+2022-06-01,rend_medio,Rendimento médio real habitual,R$,3156
+2022-07-01,rend_medio,Rendimento médio real habitual,R$,3201
+2022-08-01,rend_medio,Rendimento médio real habitual,R$,3228
+2022-09-01,rend_medio,Rendimento médio real habitual,R$,3272
+2022-10-01,rend_medio,Rendimento médio real habitual,R$,3292
+2022-11-01,rend_medio,Rendimento médio real habitual,R$,3323
+2022-12-01,rend_medio,Rendimento médio real habitual,R$,3331
+2023-01-01,rend_medio,Rendimento médio real habitual,R$,3345
+2023-02-01,rend_medio,Rendimento médio real habitual,R$,3343
+2023-03-01,rend_medio,Rendimento médio real habitual,R$,3351
+2023-04-01,rend_medio,Rendimento médio real habitual,R$,3341
+2023-05-01,rend_medio,Rendimento médio real habitual,R$,3335
+2023-06-01,rend_medio,Rendimento médio real habitual,R$,3350
+2023-07-01,rend_medio,Rendimento médio real habitual,R$,3362
+2023-08-01,rend_medio,Rendimento médio real habitual,R$,3372
+2023-09-01,rend_medio,Rendimento médio real habitual,R$,3405
+2023-10-01,rend_medio,Rendimento médio real habitual,R$,3417
+2023-11-01,rend_medio,Rendimento médio real habitual,R$,3446
+2023-12-01,rend_medio,Rendimento médio real habitual,R$,3432
+2024-01-01,rend_medio,Rendimento médio real habitual,R$,3470
+2024-02-01,rend_medio,Rendimento médio real habitual,R$,3485
+2024-03-01,rend_medio,Rendimento médio real habitual,R$,3482
+2024-04-01,rend_medio,Rendimento médio real habitual,R$,3498
+2024-05-01,rend_medio,Rendimento médio real habitual,R$,3519
+2024-06-01,rend_medio,Rendimento médio real habitual,R$,3542
+2024-07-01,rend_medio,Rendimento médio real habitual,R$,3521
+2024-08-01,rend_medio,Rendimento médio real habitual,R$,3540
+2024-09-01,rend_medio,Rendimento médio real habitual,R$,3528
+2024-10-01,rend_medio,Rendimento médio real habitual,R$,3547
+2024-11-01,rend_medio,Rendimento médio real habitual,R$,3563
+2024-12-01,rend_medio,Rendimento médio real habitual,R$,3577
+2025-01-01,rend_medio,Rendimento médio real habitual,R$,3594
+2025-02-01,rend_medio,Rendimento médio real habitual,R$,3608
+2025-03-01,rend_medio,Rendimento médio real habitual,R$,3619
+2025-04-01,rend_medio,Rendimento médio real habitual,R$,3607
+2025-05-01,rend_medio,Rendimento médio real habitual,R$,3623
+2025-06-01,rend_medio,Rendimento médio real habitual,R$,3657
+2025-07-01,rend_medio,Rendimento médio real habitual,R$,3656
+2025-08-01,rend_medio,Rendimento médio real habitual,R$,3655
+2025-09-01,rend_medio,Rendimento médio real habitual,R$,3667
+2025-10-01,rend_medio,Rendimento médio real habitual,R$,3684
+2025-11-01,rend_medio,Rendimento médio real habitual,R$,3723
+2025-12-01,rend_medio,Rendimento médio real habitual,R$,3757
+2026-01-01,rend_medio,Rendimento médio real habitual,R$,3787
+2026-02-01,rend_medio,Rendimento médio real habitual,R$,3798
+2026-03-01,rend_medio,Rendimento médio real habitual,R$,3819
+2026-04-01,rend_medio,Rendimento médio real habitual,R$,3800
+2026-05-01,rend_medio,Rendimento médio real habitual,R$,3766
+2026-06-01,rend_medio,Rendimento médio real habitual,R$,3761
+2026-07-01,rend_medio,Rendimento médio real habitual,R$,3775
+2026-08-01,rend_medio,Rendimento médio real habitual,R$,3792
+2026-09-01,rend_medio,Rendimento médio real habitual,R$,3798
+2026-10-01,rend_medio,Rendimento médio real habitual,R$,3812
+2012-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,270918
+2012-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,273802
+2012-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,274072
+2012-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,275073
+2012-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,276848
+2012-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278646
+2012-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279069
+2012-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279450
+2012-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279602
+2012-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,278994
+2013-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279179
+2013-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,279647
+2013-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,280554
+2013-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282393
+2013-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283877
+2013-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287117
+2013-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289885
+2013-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292392
+2013-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293114
+2013-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294535
+2013-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294426
+2013-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292504
+2014-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291152
+2014-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293537
+2014-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296478
+2014-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297125
+2014-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297302
+2014-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296290
+2014-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295585
+2014-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297643
+2014-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,299909
+2014-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302142
+2014-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300758
+2014-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301023
+2015-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300466
+2015-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298347
+2015-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297247
+2015-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,297238
+2015-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295845
+2015-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,296801
+2015-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294682
+2015-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293090
+2015-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293302
+2015-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292907
+2015-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,290701
+2015-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289630
+2016-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288892
+2016-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285645
+2016-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285429
+2016-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283680
+2016-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285307
+2016-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282172
+2016-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281373
+2016-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283070
+2016-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,281969
+2016-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,282540
+2016-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283765
+2016-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285197
+2017-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284613
+2017-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283787
+2017-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284029
+2017-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283710
+2017-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284715
+2017-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285374
+2017-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286581
+2017-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287309
+2017-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289533
+2017-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291639
+2017-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294084
+2017-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294835
+2018-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294618
+2018-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294013
+2018-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292456
+2018-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294014
+2018-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,294600
+2018-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295022
+2018-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,295444
+2018-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298054
+2018-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298445
+2018-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,299876
+2018-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301142
+2018-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302706
+2019-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302882
+2019-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302554
+2019-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301099
+2019-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301477
+2019-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,300945
+2019-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,302078
+2019-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,301984
+2019-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,303681
+2019-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,304553
+2019-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,307794
+2019-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,310484
+2019-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,309917
+2020-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,309484
+2020-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,308288
+2020-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,305668
+2020-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298964
+2020-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,292194
+2020-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287450
+2020-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285977
+2020-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284818
+2020-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,287805
+2020-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,289911
+2020-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,291149
+2020-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288984
+2021-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288167
+2021-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285922
+2021-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285970
+2021-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283969
+2021-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285803
+2021-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285318
+2021-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286758
+2021-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286017
+2021-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284849
+2021-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283776
+2021-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283075
+2021-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,283321
+2022-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,285057
+2022-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,284797
+2022-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,286071
+2022-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,288911
+2022-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,293900
+2022-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,298579
+2022-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,303972
+2022-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,307773
+2022-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,312967
+2022-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316108
+2022-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,319438
+2022-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,319213
+2023-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,318471
+2023-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316694
+2023-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316440
+2023-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316020
+2023-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,316725
+2023-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,319629
+2023-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,322346
+2023-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,324287
+2023-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,328095
+2023-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,330409
+2023-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,334406
+2023-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,334857
+2024-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,337343
+2024-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,337610
+2024-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,337187
+2024-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,340907
+2024-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,344846
+2024-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,348744
+2024-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,347329
+2024-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,350789
+2024-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,351479
+2024-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,355459
+2024-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,358182
+2024-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,359254
+2025-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,357978
+2025-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,358231
+2025-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,359029
+2025-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,360602
+2025-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,364377
+2025-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,369429
+2025-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,369662
+2025-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,369515
+2025-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,370806
+2025-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,373062
+2025-11-01,massa_rend,Massa de rendimento real habitual,R$ milhões,378852
+2025-12-01,massa_rend,Massa de rendimento real habitual,R$ milhões,382131
+2026-01-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383984
+2026-02-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383081
+2026-03-01,massa_rend,Massa de rendimento real habitual,R$ milhões,384505
+2026-04-01,massa_rend,Massa de rendimento real habitual,R$ milhões,383920
+2026-05-01,massa_rend,Massa de rendimento real habitual,R$ milhões,381881
+2026-06-01,massa_rend,Massa de rendimento real habitual,R$ milhões,382652
+2026-07-01,massa_rend,Massa de rendimento real habitual,R$ milhões,384812
+2026-08-01,massa_rend,Massa de rendimento real habitual,R$ milhões,387065
+2026-09-01,massa_rend,Massa de rendimento real habitual,R$ milhões,388312
+2026-10-01,massa_rend,Massa de rendimento real habitual,R$ milhões,390272
 2012-03-01,tx_partic,Taxa de participação,%,62.3
 2012-04-01,tx_partic,Taxa de participação,%,62.7
 2012-05-01,tx_partic,Taxa de participação,%,62.9
@@ -1749,3 +1758,4 @@ data,indicador,nome,unidade,valor
 2026-07-01,tx_partic,Taxa de participação,%,62.2
 2026-08-01,tx_partic,Taxa de participação,%,62.2
 2026-09-01,tx_partic,Taxa de participação,%,62.2
+2026-10-01,tx_partic,Taxa de participação,%,62.1

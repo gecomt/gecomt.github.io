@@ -1,75 +1,75 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://gecomt.github.io/producao.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/equipe/alexsandro-prado.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/blog/posts/2024-08-14-treinamento-r-rstudio/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.801Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/blog/posts/2024-08-11-contador-mercado-trabalho/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.801Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datacaged/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.802Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.801Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/sobre.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/pacotes/datarais.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/pacotes/datacaged.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/participe.html</loc>
-    <lastmod>2026-11-22T05:52:34.871Z</lastmod>
-  </url>
-  <url>
-    <loc>https://gecomt.github.io/blog/posts/2024-08-11-boas-praticas-r/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.800Z</lastmod>
+    <loc>https://gecomt.github.io/blog/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.649Z</lastmod>
   </url>
   <url>
     <loc>https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datarais/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.803Z</lastmod>
+    <lastmod>2026-11-30T22:39:34.653Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2024-08-11-boas-praticas-r/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2026-11-13-conheca-o-datacaged/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.652Z</lastmod>
   </url>
   <url>
     <loc>https://gecomt.github.io/blog/posts/2026-11-13-microdados-novo-caged/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.804Z</lastmod>
+    <lastmod>2026-11-30T22:39:34.654Z</lastmod>
   </url>
   <url>
-    <loc>https://gecomt.github.io/blog/posts/2026-11-13-boas-vindas/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.802Z</lastmod>
+    <loc>https://gecomt.github.io/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
   </url>
   <url>
-    <loc>https://gecomt.github.io/blog/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.800Z</lastmod>
+    <loc>https://gecomt.github.io/pacotes/datacaged.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
   </url>
   <url>
-    <loc>https://gecomt.github.io/dashboard/index.html</loc>
-    <lastmod>2026-11-22T05:52:34.830Z</lastmod>
+    <loc>https://gecomt.github.io/equipe/alexsandro-prado.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/producao.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
   </url>
   <url>
     <loc>https://gecomt.github.io/equipe.html</loc>
-    <lastmod>2026-11-22T05:52:34.870Z</lastmod>
+    <lastmod>2026-11-30T22:39:34.725Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/sobre.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/dashboard/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.682Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/pacotes/datarais.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/participe.html</loc>
+    <lastmod>2026-11-30T22:39:34.726Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2024-08-14-treinamento-r-rstudio/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.651Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2024-08-11-instalacao-r-rstudio-rtools/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2024-08-11-contador-mercado-trabalho/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.650Z</lastmod>
+  </url>
+  <url>
+    <loc>https://gecomt.github.io/blog/posts/2026-11-13-boas-vindas/index.html</loc>
+    <lastmod>2026-11-30T22:39:34.652Z</lastmod>
   </url>
 </urlset>
